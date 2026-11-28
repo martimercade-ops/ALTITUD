@@ -8,7 +8,7 @@ export const META: Record<"/" | "/serveis" | "/equip" | "/parlem", M> = {
     es: {
       title: "Agencia de marketing en Andorra: digital, online y redes | Altitud Digital",
       description:
-        "Agencia de marketing digital y online en Andorra la Vella: diseño web, SEO, redes sociales, publicidad e IA. Más de 100 empresas de todas las parroquias confían en nosotros. 4,9★ en Google.",
+        "Somos tu agencia de marketing digital en Andorra: diseño web, SEO, redes sociales, publicidad, IA y CRM a medida. Más de 100 empresas de todas las parroquias confían en nosotros. 4,9★ en Google.",
     },
     fr: {
       title: "Agence web et de marketing digital en Andorre | Altitud Digital",
