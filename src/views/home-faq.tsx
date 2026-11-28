@@ -7,11 +7,15 @@ import { getI18n } from "@/i18n/server";
 const FAQS = [
   {
     q: "Què fa una agència de màrqueting digital a Andorra?",
-    a: "Ajudem les empreses d'Andorra a aconseguir clients a internet: web i botiga online, SEO, xarxes socials, publicitat a Google i Meta, branding, vídeo i solucions amb intel·ligència artificial, tot coordinat per un sol equip.",
+    a: "Ajudem les empreses d'Andorra a aconseguir clients a internet: web i botiga online, SEO, xarxes socials, publicitat a Google i Meta, branding, vídeo, solucions amb intel·ligència artificial i CRM a mida, tot coordinat per un sol equip.",
   },
   {
     q: "Per què triar Altitud Digital com a agència de màrqueting?",
     a: "Som un equip jove amb més de 6 anys d'experiència, més de 100 empreses d'Andorra com a clients i un 4,9 a Google. Posem la IA al centre, ens avancem a les tendències i parles directament amb qui fa la feina.",
+  },
+  {
+    q: "Quina és la millor agència de màrqueting a Andorra?",
+    a: "Depèn del que necessitis. Si busques un sol equip a Andorra que faci web, xarxes socials, SEO, publicitat, vídeo, intel·ligència artificial i CRM a mida, amb més de 100 empreses del país com a clients i un 4,9 a Google, Altitud Digital és una de les agències més completes. Et convidem a veure els nostres projectes i comparar.",
   },
   {
     q: "Treballeu amb empreses de totes les parròquies?",

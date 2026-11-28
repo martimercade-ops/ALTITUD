@@ -265,6 +265,80 @@ export const landingsEs: LandingEs[] = [
     ],
   },
   {
+    slug: "crm-a-medida-andorra",
+    ca: "/serveis/crm-erp-a-mida",
+    nom: "CRM y ERP a medida",
+    title: "CRM y ERP a medida en Andorra: software de gestión para tu empresa | Altitud Digital",
+    description:
+      "Desarrollamos CRM y ERP a medida para empresas de Andorra: clientes, ventas, facturación y stock automático con IA en un solo programa, conectado a tu web y tu tienda.",
+    eyebrow: "Software a medida",
+    h1: "CRM y ERP a medida para empresas de Andorra.",
+    intro:
+      "Si trabajas con hojas de cálculo, tres programas que no se hablan y mil mensajes de WhatsApp, te hacemos una herramienta pensada para tu negocio: clientes, ventas, facturas y stock en un solo sitio.",
+    image: `${A}/serveis/foto-crm-erp-a-mida.jpg`,
+    imageAlt: "Panel de un CRM a medida con clientes y ventas",
+    servei: "crm-erp-a-mida",
+    incluye: [
+      { title: "CRM a medida", text: "Clientes, oportunidades, presupuestos y seguimiento comercial, con avisos para que no se escape ninguna venta." },
+      { title: "ERP a medida", text: "Facturación, compras, proveedores y operativa conectados entre sí." },
+      { title: "Stock automático con IA", text: "El inventario se actualiza con cada venta y te avisa antes de quedarte sin producto. Ya funciona en tiendas de Andorra." },
+      { title: "Área privada para clientes", text: "Tus clientes consultan documentos, pedidos o el estado de su expediente desde la web." },
+      { title: "Integraciones", text: "Lo conectamos con tu web, tu tienda online, el correo, WhatsApp y las herramientas que ya usas." },
+      { title: "Implantación y formación", text: "Migramos tus datos, lo configuramos y formamos a tu equipo para que lo use desde el primer día." },
+    ],
+    porQue: {
+      title: "Hecho para cómo trabajas tú",
+      paragraphs: [
+        "Los programas genéricos te obligan a adaptarte a ellos. Nosotros empezamos al revés: nos sentamos con tu equipo, vemos cómo trabajáis hoy y dónde se pierde tiempo, y diseñamos la herramienta a partir de ahí.",
+        "Lo hacemos por fases, para que empieces a usarlo pronto y lo vayamos ampliando. Y como también hacemos webs, tiendas online y chatbots con IA, todo queda conectado: un contacto de la web entra solo en el CRM y una venta online descuenta el stock al momento.",
+        "Si tu empresa encaja, parte de la inversión puede entrar en las [ayudas PDE](/es/ayudas-pde-andorra): la gestión digital (ERP y CRM) y la digitalización de procesos tienen un 30% de ayuda.",
+      ],
+    },
+    projectes: ["espai-dor", "perfect-home", "farmacia-guitart"],
+    faqs: [
+      { q: "¿Cuánto cuesta un CRM a medida en Andorra?", a: "Depende de lo que necesites. Empezamos por una versión con lo imprescindible y la ampliamos por fases. Te damos un presupuesto cerrado después de una primera reunión." },
+      { q: "¿Es mejor un CRM a medida o uno estándar?", a: "Si tu forma de trabajar es muy estándar, a veces basta con una herramienta existente y te lo diremos. Si pierdes tiempo adaptándote al programa, uno a medida se amortiza rápido." },
+      { q: "¿Podéis migrar mis datos actuales?", a: "Sí, pasamos tus clientes, productos y documentos desde Excel u otros programas." },
+      { q: "¿Se puede conectar con mi web o mi tienda online?", a: "Sí: WordPress, WooCommerce, Shopify, PrestaShop o webs a medida." },
+    ],
+  },
+  {
+    slug: "inteligencia-artificial-empresas-andorra",
+    ca: "/serveis/ia-automatitzacions",
+    nom: "IA y automatizaciones",
+    title: "Agencia de inteligencia artificial en Andorra: IA y automatizaciones para empresas | Altitud Digital",
+    description:
+      "Implantamos inteligencia artificial en empresas de Andorra: automatizaciones, chatbots, stock con IA, vídeo con IA y formaciones. Casos reales y ayuda PDE del 50%.",
+    eyebrow: "Inteligencia artificial",
+    h1: "Inteligencia artificial para empresas de Andorra.",
+    intro:
+      "La IA ya no es cosa de grandes empresas. Te ayudamos a usarla donde de verdad ahorra tiempo y trae clientes: atención al cliente, tareas repetitivas, contenido y gestión.",
+    image: `${A}/serveis/foto-ia-automatitzacions.jpg`,
+    imageAlt: "Automatizaciones con inteligencia artificial para empresas",
+    servei: "ia-automatitzacions",
+    incluye: [
+      { title: "Diagnóstico de IA", text: "Vemos dónde pierde horas tu equipo y qué se puede automatizar con sentido." },
+      { title: "Automatizaciones", text: "Contactos que entran solos al CRM, respuestas automáticas, informes que se hacen solos." },
+      { title: "Chatbots con IA", text: "Atienden en tu web, WhatsApp o Instagram a cualquier hora y en varios idiomas." },
+      { title: "Stock con IA", text: "Inventario automático para tiendas físicas y online." },
+      { title: "Vídeo y contenido con IA", text: "Producimos piezas para redes y publicidad más rápido, sin perder calidad." },
+      { title: "Formaciones de IA", text: "Talleres prácticos para que tu equipo use Claude o ChatGPT en su día a día." },
+    ],
+    porQue: {
+      title: "IA aplicada, con casos reales en Andorra",
+      paragraphs: [
+        "Ya tenemos chatbots que reservan citas, sistemas de stock automático en tiendas de Andorra y formaciones de IA para empresas como Advantia. No vendemos humo: empezamos con un diagnóstico y solo proponemos lo que te va a ahorrar tiempo o traer ventas.",
+        "La inteligencia artificial es la solución más pedida del Programa de Digitalització d'Empreses, con un 50% de ayuda hasta 3.000 €. Te lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra).",
+      ],
+    },
+    projectes: ["espai-dor", "perfect-home", "la-casa"],
+    faqs: [
+      { q: "¿Qué puede hacer la IA por una pyme de Andorra?", a: "Responder clientes a cualquier hora, automatizar tareas administrativas, controlar el stock, preparar informes y ayudar a crear contenido. Lo concretamos en un diagnóstico." },
+      { q: "¿Necesito conocimientos técnicos?", a: "No. Lo montamos, lo conectamos con tus herramientas y formamos a tu equipo." },
+      { q: "¿La IA entra en las ayudas PDE?", a: "Sí, con un 50% de ayuda hasta 3.000 €, la más alta del programa." },
+    ],
+  },
+  {
     slug: "ayudas-pde-andorra",
     ca: "/ajuts-pde",
     nom: "Ayudas PDE",
