@@ -96,7 +96,7 @@ export const ArticleCaView = ({ a }: { a: ArticleCa }) => {
       dateModified: a.date,
       inLanguage: "ca",
       mainEntityOfPage: url,
-      author: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url },
+      author: { "@type": "Person", name: "Martí Mercadé", jobTitle: "CEO", url: `${siteConfig.url}/marti-mercade`, worksFor: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url } },
       publisher: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url },
     },
     ...(a.faqs?.length
@@ -114,7 +114,7 @@ export const ArticleCaView = ({ a }: { a: ArticleCa }) => {
       <Capcalera eyebrow={`${a.categoria} · ${a.minuts} min`} title={a.h1} intro={a.intro} />
       <article className="mx-auto max-w-3xl px-6 py-16 md:px-10 md:py-24">
         <p className="text-sm text-black/45">
-          <Link href="/blog" className="hover:underline">Blog</Link> · {dataLlarga(a.date)} · Equip d'Altitud Digital
+          <Link href="/blog" className="hover:underline">Blog</Link> · {dataLlarga(a.date)} · <Link href="/marti-mercade" className="hover:underline">Martí Mercadé</Link>, CEO
         </p>
         {a.seccions.map((s) => (
           <section key={s.h2} className="mt-12">

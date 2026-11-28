@@ -13,6 +13,7 @@ const BASE: Record<string, Partial<Record<LangAlt, string>>> = {
   "/parlem": { es: "/es/contacto", fr: "/fr/contact", en: "/en/contact" },
   "/ajuts-pde": { es: "/es/ayudas-pde-andorra", fr: "/fr/aides-pde", en: "/en/pde-grants" },
   "/blog": { es: "/es/blog" },
+  "/marti-mercade": { es: "/es/marti-mercade" },
 };
 
 /** Serveis que en castellà tenen pàgina pròpia per a cerques locals */

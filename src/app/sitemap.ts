@@ -92,6 +92,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: l.slug ? 0.9 : 1,
     })),
+    { url: `${siteConfig.url}/marti-mercade`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
+    { url: `${siteConfig.url}/es/marti-mercade`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
     { url: `${siteConfig.url}/blog`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 },
     ...articlesCa.map((a) => ({
       url: `${siteConfig.url}${articleCaHref(a)}`,

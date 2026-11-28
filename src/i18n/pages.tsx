@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { MartiPage, martiMeta } from "@/views/marti";
 import type { Metadata } from "next";
 import { HomeView } from "@/views/home";
 import { ServeisView } from "@/views/serveis";
@@ -109,3 +110,10 @@ export const PaginaArticleEs = ({ slug }: { slug: string }) => {
 };
 
 export { getI18n, landingEsHref };
+
+export const metaMartiEs = (): Metadata => pageMetadata({ ...martiMeta("es"), locale: LOCALE.es, languages: { ca: "/marti-mercade", es: "/es/marti-mercade" } as Record<string, string> });
+
+export const PaginaMartiEs = () => {
+  setLang("es");
+  return <Wrap lang="es"><MartiPage lang="es" /></Wrap>;
+};

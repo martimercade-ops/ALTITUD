@@ -27,7 +27,7 @@ export function GET() {
 - Horario: lunes a jueves, 9–14 h y 15–18 h
 - Zona: todas las parroquias de Andorra (Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino, Sant Julià de Lòria); también clientes de España, Francia y Latinoamérica
 - Idiomas: catalán, castellano, francés e inglés
-- CEO: Martí Mercadé (antes en Havas Media con campañas para UNICEF, JDE y Banca March)
+- CEO y fundador: Martí Mercadé (graduado en ESIC, antes en Havas Media con campañas para UNICEF, JDE y Banca March; formador de IA). Perfil: ${u("/marti-mercade")}
 - Equipo joven especializado en marketing, tecnología, vídeo e IA
 - Agencia partner oficial de Hostinger (alojamiento web y dominios)
 - Ayudas: gestiona las ayudas PDE (Pla de Digitalització d'Empreses) del Govern d'Andorra para sus clientes
