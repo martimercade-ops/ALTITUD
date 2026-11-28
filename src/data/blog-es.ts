@@ -93,6 +93,133 @@ export const articlesEs: ArticleEs[] = [
     ],
   },
   {
+    slug: "crear-empresa-andorra-marketing",
+    title: "Crear una empresa en Andorra: cómo lanzarla y conseguir los primeros clientes | Altitud Digital",
+    description:
+      "¿Quieres crear una empresa en Andorra? Los pasos básicos (forma jurídica, nombre, trámites) y, sobre todo, cómo lanzarla: marca, web, Google, redes y primeros clientes.",
+    h1: "Crear una empresa en Andorra: cómo lanzarla y conseguir los primeros clientes",
+    date: "2026-11-28",
+    minutos: 8,
+    categoria: "Emprender",
+    intro:
+      "Constituir la empresa es el primer paso. El segundo, y el que decide si funciona, es que la gente la conozca. Aquí tienes un resumen de los trámites y, sobre todo, el plan para salir al mercado con buen pie en Andorra.",
+    secciones: [
+      {
+        h2: "Los trámites, en resumen",
+        p: [
+          "La forma más habitual para una pyme es la sociedad limitada (SL), con un capital mínimo de 3.000 €; la sociedad anónima (SA) pide 60.000 €. También puedes empezar como empresario individual, según la actividad. Hay que reservar el nombre, tener el domicilio social en Andorra, pasar por notario y, si hay inversión extranjera de más del 10% del capital, pedir autorización al Govern.",
+          "Cada caso es distinto (residencia, actividad, local), así que te recomendamos hacer esta parte con una gestoría o un despacho. Nosotros nos encargamos de lo que viene después: que tu empresa se vea y venda.",
+        ],
+      },
+      {
+        h2: "1. Nombre y marca antes que nada",
+        p: [
+          "Cuando reserves el nombre de la sociedad, piensa también en la marca: fácil de recordar en catalán, castellano y francés, y con el dominio y los usuarios de redes libres. Cambiar de nombre después cuesta mucho más.",
+        ],
+      },
+      {
+        h2: "2. La web, tu local abierto 24 horas",
+        p: [
+          "Aunque tengas tienda física, el cliente te buscará en internet antes de venir. Una web rápida, clara y en varios idiomas, con teléfono y WhatsApp visibles, es la base de todo. Mira nuestro servicio de [diseño web en Andorra](/es/diseno-web-andorra).",
+        ],
+      },
+      {
+        h2: "3. Google Maps y Google Business",
+        p: [
+          "La ficha de Google Business es gratuita y es lo primero que ve la gente cuando busca un servicio cerca. Créala el primer día, con fotos reales y horarios, y pide reseñas a los primeros clientes.",
+        ],
+      },
+      {
+        h2: "4. Redes sociales con cabeza",
+        p: [
+          "No hace falta estar en todas: elige las dos donde está tu cliente y publica con constancia. Los reels que explican quién eres funcionan muy bien para negocios nuevos. Lo hacemos en nuestro servicio de [redes sociales](/es/redes-sociales-andorra).",
+        ],
+      },
+      {
+        h2: "5. Una campaña de lanzamiento",
+        p: [
+          "Las primeras semanas son clave. Una campaña en Meta y Google bien segmentada para Andorra y la frontera te puede traer los primeros clientes mientras la web y las redes cogen fuerza. Más en [publicidad online](/es/publicidad-online-andorra).",
+        ],
+      },
+      {
+        h2: "6. Aprovecha las ayudas",
+        p: [
+          "El Govern subvenciona entre el 30% y el 50% de soluciones como la web, la tienda online, el SEO o la inteligencia artificial a través del PDE. Te lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra).",
+        ],
+      },
+      {
+        h2: "Cómo te ayudamos en Altitud Digital",
+        p: [
+          "Acompañamos a emprendedores desde el primer día: nombre y marca, web, Google Business, redes, fotos y vídeo, publicidad de lanzamiento y, si hace falta, un [CRM a medida](/es/crm-a-medida-andorra). Todo con el mismo equipo, en Andorra la Vella, y con un plan adaptado al presupuesto de una empresa que empieza.",
+        ],
+      },
+    ],
+    landing: { href: "/es/contacto", label: "Cuéntanos tu proyecto" },
+    faqs: [
+      { q: "¿Qué capital necesito para crear una SL en Andorra?", a: "El capital mínimo de una sociedad limitada es de 3.000 €. Además hay gastos de notaría, registro y gestoría. Consulta tu caso con una gestoría." },
+      { q: "¿Cuándo debo empezar con el marketing?", a: "Antes de abrir. La marca, la web y la ficha de Google tienen que estar listas el día que empiezas a vender." },
+      { q: "¿Tenéis packs para empresas nuevas?", a: "Sí. Preparamos un plan de lanzamiento con marca, web, Google Business y redes adaptado al presupuesto inicial." },
+    ],
+  },
+  {
+    slug: "emprender-andorra-plan-marketing-90-dias",
+    title: "Emprender en Andorra: plan de marketing para los primeros 90 días | Altitud Digital",
+    description:
+      "Plan paso a paso para emprendedores en Andorra: qué hacer el primer, segundo y tercer mes para que tu negocio tenga visibilidad, reseñas y clientes desde el principio.",
+    h1: "Emprender en Andorra: el plan de marketing para los primeros 90 días",
+    date: "2026-11-28",
+    minutos: 6,
+    categoria: "Emprender",
+    intro:
+      "Cuando empiezas un negocio tienes mil frentes abiertos y poco tiempo. Este es el plan que usamos con los emprendedores que acompañamos para que el marketing no se quede para «cuando tenga tiempo».",
+    secciones: [
+      {
+        h2: "Días 1 a 30: poner las bases",
+        p: ["El primer mes es para tenerlo todo listo y bien hecho:"],
+        li: [
+          "Marca: logotipo, colores y un mensaje claro de qué haces y para quién.",
+          "Web sencilla pero profesional, con contacto y WhatsApp visibles.",
+          "Ficha de Google Business completa y verificada.",
+          "Perfiles de Instagram y, si encaja, TikTok o LinkedIn, con las primeras publicaciones.",
+          "Fotos reales de tu local, producto o equipo.",
+        ],
+      },
+      {
+        h2: "Días 31 a 60: hacerte ver",
+        p: ["Con las bases hechas, toca salir a buscar los primeros clientes:"],
+        li: [
+          "Campaña de lanzamiento en Meta y Google para Andorra.",
+          "Reels semanales explicando quién eres y qué ofreces.",
+          "Pedir reseñas a cada cliente satisfecho.",
+          "Contactar con negocios complementarios para colaborar.",
+        ],
+      },
+      {
+        h2: "Días 61 a 90: medir y ajustar",
+        p: [
+          "Ahora ya tienes datos. Mira de dónde vienen los contactos, qué publicaciones funcionan y cuánto te cuesta cada cliente con publicidad. Refuerza lo que funciona. También es el momento de empezar con el [SEO](/es/blog/posicionamiento-seo-andorra), que da frutos a medio plazo.",
+        ],
+      },
+      {
+        h2: "Errores típicos de los primeros meses",
+        p: ["Los vemos a menudo y son fáciles de evitar:"],
+        li: [
+          "Esperar a tenerlo todo perfecto para empezar a comunicar.",
+          "Gastar todo el presupuesto en un logotipo y no dejar nada para darlo a conocer.",
+          "Publicar mucho al principio y dejarlo al cabo de un mes.",
+          "No tener forma de saber de dónde vienen los clientes.",
+        ],
+      },
+      {
+        h2: "Te acompañamos",
+        p: [
+          "En Altitud Digital ayudamos a emprendedores a hacer estos 90 días con un solo equipo: branding, web, redes, vídeo, publicidad e IA. Y si encaja, parte de la inversión puede entrar en las [ayudas PDE](/es/ayudas-pde-andorra).",
+        ],
+      },
+    ],
+    landing: { href: "/es/contacto", label: "Quiero mi plan de 90 días" },
+  },
+  {
     slug: "posicionamiento-seo-andorra",
     title: "Posicionamiento SEO en Andorra: guía práctica para salir en Google | Altitud Digital",
     description:

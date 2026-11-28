@@ -91,6 +91,183 @@ export const articlesCa: ArticleCa[] = [
     ],
   },
   {
+    slug: "crear-empresa-andorra-marqueting",
+    title: "Crear una empresa a Andorra: com llançar-la i aconseguir els primers clients | Altitud Digital",
+    description:
+      "Vols crear una empresa a Andorra? Els passos bàsics (forma jurídica, nom, tràmits) i, sobretot, com llançar-la: marca, web, Google, xarxes i primers clients. Guia per a emprenedors.",
+    h1: "Crear una empresa a Andorra: com llançar-la i aconseguir els primers clients",
+    date: "2026-11-28",
+    minuts: 8,
+    categoria: "Emprendre",
+    intro:
+      "Constituir l'empresa és el primer pas. El segon, i el que decideix si funciona, és que la gent la conegui. Aquí tens un resum dels tràmits i, sobretot, el pla per sortir al mercat amb bon peu a Andorra.",
+    seccions: [
+      {
+        h2: "Els tràmits, en resum",
+        p: [
+          "La forma més habitual per a una pime és la societat limitada (SL), amb un capital mínim de 3.000 €; la societat anònima (SA) en demana 60.000 €. També pots començar com a empresari individual, segons l'activitat. Cal reservar el nom de la societat, tenir el domicili social a Andorra, passar pel notari i, si hi ha inversió estrangera de més del 10% del capital, demanar l'autorització del Govern.",
+          "Cada cas és diferent (residència, tipus d'activitat, local), així que et recomanem fer aquesta part amb una gestoria o un despatx. Nosaltres ens encarreguem del que ve després: que la teva empresa es vegi i vengui.",
+        ],
+      },
+      {
+        h2: "1. Nom i marca abans que res",
+        p: [
+          "Quan reservis el nom de la societat, pensa també en la marca: que sigui fàcil de recordar i de pronunciar en català, castellà i francès, i que el domini web i els usuaris de xarxes estiguin lliures. Canviar de nom després costa molt més.",
+          "Una bona identitat visual (logotip, colors i tipografia) fa que des del primer dia semblis una empresa consolidada. Ho fem al nostre servei de [branding](/serveis/branding).",
+        ],
+      },
+      {
+        h2: "2. La web, el teu local obert 24 hores",
+        p: [
+          "Encara que tinguis botiga física, el client et buscarà a internet abans de venir. Una web ràpida, clara i en diversos idiomes, amb el teu telèfon i WhatsApp ben visibles, és la base de tot. Si vens online, millor començar amb una botiga senzilla i anar-la ampliant. Mira el nostre servei de [disseny web](/serveis/web-ecommerce).",
+        ],
+      },
+      {
+        h2: "3. Google Maps i Google Business",
+        p: [
+          "La fitxa de Google Business és gratuïta i és el primer que veu la gent quan busca un servei a prop. Crea-la el primer dia, amb fotos reals, horaris i categoria correcta, i demana ressenyes als primers clients.",
+        ],
+      },
+      {
+        h2: "4. Xarxes socials amb cap i peus",
+        p: [
+          "No cal ser a totes: tria les dues on hi ha el teu client i publica amb constància. Els reels que expliquen qui ets i com treballes funcionen molt bé per a negocis nous. Ho expliquem a la guia de [xarxes socials per a empreses d'Andorra](/blog/xarxes-socials-empreses-andorra).",
+        ],
+      },
+      {
+        h2: "5. Una campanya de llançament",
+        p: [
+          "Les primeres setmanes són clau. Una campanya a Meta i Google ben segmentada per Andorra i la frontera et pot portar els primers clients mentre la web i les xarxes agafen força.",
+        ],
+      },
+      {
+        h2: "6. Aprofita els ajuts",
+        p: [
+          "El Govern subvenciona entre el 30% i el 50% de solucions com la web, la botiga online, el SEO o la intel·ligència artificial a través del PDE. T'ho expliquem a la pàgina dels [ajuts PDE](/ajuts-pde).",
+        ],
+      },
+      {
+        h2: "Com t'ajudem a Altitud Digital",
+        p: [
+          "Acompanyem emprenedors des del primer dia: nom i marca, web, Google Business, xarxes, fotos i vídeo, publicitat de llançament i, si cal, un CRM per gestionar els clients. Tot amb el mateix equip, a Andorra la Vella, i amb un pla adaptat al pressupost d'una empresa que comença.",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Explica'ns el teu projecte" },
+    faqs: [
+      { q: "Quin capital necessito per crear una SL a Andorra?", a: "El capital mínim d'una societat limitada és de 3.000 €. A més, hi ha despeses de notari, registre i gestoria. Et recomanem consultar-ho amb una gestoria segons el teu cas." },
+      { q: "Quan he de començar amb el màrqueting?", a: "Abans d'obrir. La marca, la web i la fitxa de Google han d'estar a punt el dia que comences a vendre." },
+      { q: "Feu paquets per a empreses noves?", a: "Sí. Preparem un pla de llançament amb marca, web, Google Business i xarxes adaptat al pressupost inicial." },
+    ],
+  },
+  {
+    slug: "emprendre-andorra-pla-marqueting-90-dies",
+    title: "Emprendre a Andorra: pla de màrqueting per als primers 90 dies | Altitud Digital",
+    description:
+      "Pla pas a pas per a emprenedors d'Andorra: què fer el primer mes, el segon i el tercer perquè el teu negoci tingui visibilitat, ressenyes i clients des del principi.",
+    h1: "Emprendre a Andorra: el pla de màrqueting per als primers 90 dies",
+    date: "2026-11-28",
+    minuts: 6,
+    categoria: "Emprendre",
+    intro:
+      "Quan comences un negoci tens mil fronts oberts i poc temps. Aquest és el pla que fem servir amb els emprenedors que acompanyem perquè el màrqueting no es quedi per a «quan tingui temps».",
+    seccions: [
+      {
+        h2: "Dies 1 a 30: posar les bases",
+        p: ["El primer mes és per tenir-ho tot a punt i ben fet:"],
+        li: [
+          "Marca: logotip, colors i un missatge clar de què fas i per a qui.",
+          "Web senzilla però professional, amb contacte i WhatsApp visibles.",
+          "Fitxa de Google Business completa i verificada.",
+          "Perfils d'Instagram i, si escau, TikTok o LinkedIn, amb les primeres publicacions.",
+          "Fotos reals del teu local, producte o equip.",
+        ],
+      },
+      {
+        h2: "Dies 31 a 60: fer-te veure",
+        p: ["Amb les bases fetes, toca sortir a buscar els primers clients:"],
+        li: [
+          "Campanya de llançament a Meta i Google per a Andorra.",
+          "Reels setmanals explicant qui ets i què ofereixes.",
+          "Demanar ressenyes a cada client satisfet.",
+          "Contactar amb negocis complementaris per col·laborar.",
+        ],
+      },
+      {
+        h2: "Dies 61 a 90: mesurar i ajustar",
+        p: [
+          "Ara ja tens dades. Mira d'on venen els contactes, quines publicacions funcionen i quant et costa cada client amb publicitat. Reforça el que funciona i deixa el que no. També és el moment de començar amb el [SEO](/blog/posicionament-seo-andorra) i el contingut, que donen fruits a mitjà termini.",
+        ],
+      },
+      {
+        h2: "Errors típics dels primers mesos",
+        p: ["Els veiem sovint i són fàcils d'evitar:"],
+        li: [
+          "Esperar a tenir-ho tot perfecte per començar a comunicar.",
+          "Gastar tot el pressupost en un logotip i no deixar res per fer-lo conèixer.",
+          "Publicar molt al principi i deixar-ho al cap d'un mes.",
+          "No tenir cap manera de saber d'on venen els clients.",
+        ],
+      },
+      {
+        h2: "T'acompanyem",
+        p: [
+          "A Altitud Digital ajudem emprenedors a fer aquests 90 dies amb un sol equip: branding, web, xarxes, vídeo, publicitat i IA. I si encaixa, part de la inversió pot entrar als [ajuts PDE](/ajuts-pde).",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Vull el meu pla de 90 dies" },
+  },
+  {
+    slug: "llancar-marca-andorra-branding-web-xarxes",
+    title: "Llançar una marca nova a Andorra: branding, web i xarxes des de zero | Altitud Digital",
+    description:
+      "Com crear i llançar una marca nova a Andorra: nom, logotip, identitat visual, web i xarxes socials. Què necessites de debò i en quin ordre per començar amb bon peu.",
+    h1: "Llançar una marca nova a Andorra: branding, web i xarxes des de zero",
+    date: "2026-11-28",
+    minuts: 5,
+    categoria: "Emprendre",
+    intro:
+      "Una marca no és només un logotip. És com et veuen, com parles i què recorden de tu. Així ho treballem amb les empreses que comencen.",
+    seccions: [
+      {
+        h2: "Primer, el missatge",
+        p: [
+          "Abans de dissenyar res, cal tenir clar què fas, per a qui i per què t'haurien de triar a tu. Aquesta frase guiarà la web, les xarxes i els anuncis.",
+        ],
+      },
+      {
+        h2: "La identitat visual",
+        p: ["Un bon punt de partida inclou:"],
+        li: [
+          "Logotip en diverses versions (horitzontal, icona, en blanc i negre).",
+          "Paleta de colors i tipografies.",
+          "Plantilles per a xarxes i documents.",
+          "Aplicacions: targetes, rètols, packaging o uniformes si cal.",
+        ],
+      },
+      {
+        h2: "Web i xarxes amb la mateixa veu",
+        p: [
+          "La web i les xarxes han de semblar de la mateixa marca: mateixos colors, mateix to i mateixes fotos. Això genera confiança i fa que et recordin. Si ho fa el mateix equip, és molt més fàcil que tot encaixi.",
+        ],
+      },
+      {
+        h2: "Fotos i vídeo propis",
+        p: [
+          "Les imatges de banc no expliquen la teva història. Unes bones fotos i uns quants reels del teu equip i el teu producte marquen la diferència des del primer dia. Ho fem al nostre servei d'[audiovisual](/serveis/audiovisual).",
+        ],
+      },
+      {
+        h2: "Com ho fem",
+        p: [
+          "A Altitud Digital hem creat i llançat marques de restauració, estètica, immobiliàries, comerç i serveis a Andorra. Pots veure'n exemples a [projectes](/projectes) i el nostre servei de [branding](/serveis/branding).",
+        ],
+      },
+    ],
+    crida: { href: "/serveis/branding", label: "Veure el servei de branding" },
+  },
+  {
     slug: "com-triar-agencia-marketing-digital-andorra",
     title: "Com triar una agència de màrqueting digital a Andorra (guia 2026) | Altitud Digital",
     description:
