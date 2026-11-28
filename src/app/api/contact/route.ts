@@ -3,6 +3,14 @@ import { z } from "zod";
 
 import { getServerEnv } from "@/env";
 import { ApiError, handle } from "@/lib/api";
+import {
+  analitzaContingut,
+  LLINDAR_SPAM,
+  limitSuperat,
+  MIDA_MAXIMA,
+  origenValid,
+  TEMPS_MINIM_MS,
+} from "@/lib/antispam";
 import { dbConfigurada } from "@/lib/panell/db";
 import { creaLead } from "@/lib/panell/leads";
 
@@ -21,7 +29,9 @@ const contactSchema = z.object({
   newsletter: z.boolean().optional().default(false),
   source: z.string().max(80).optional().default(""),
   /** Camp trampa: les persones no l'omplen, els robots sí. */
-  company_url: z.string().max(0).optional(),
+  company_url: z.string().max(2000).optional().default(""),
+  /** Mil·lisegons des que es va obrir la pàgina fins a enviar */
+  ms: z.number().nonnegative().max(1e10).optional(),
 });
 
 type Contact = z.infer<typeof contactSchema>;
@@ -50,7 +60,35 @@ const escape = (s: string) =>
   s.replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
 
 export const POST = handle(async (req) => {
-  const input = contactSchema.parse(await req.json());
+  if (!origenValid(req.headers)) {
+    throw new ApiError(403, "forbidden", "Enviament no permès.");
+  }
+  const cos = await req.text();
+  if (cos.length > MIDA_MAXIMA) {
+    throw new ApiError(413, "too_large", "El missatge és massa llarg.");
+  }
+  const input = contactSchema.parse(JSON.parse(cos));
+  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "?";
+
+  // Robot: li diem que s'ha enviat (perquè no ho torni a provar) però no fem res
+  const sospita = analitzaContingut(input);
+  const motiuRobot = input.company_url
+    ? "camp trampa"
+    : input.ms === undefined || input.ms < TEMPS_MINIM_MS
+      ? "massa ràpid"
+      : sospita.punts >= LLINDAR_SPAM
+        ? sospita.motius.join(", ")
+        : null;
+  if (motiuRobot) {
+    console.warn(`[api/contact] spam descartat · ${ip} · ${input.email} · ${motiuRobot}`);
+    return { sent: true, ref: crypto.randomUUID().slice(0, 8) };
+  }
+
+  if (limitSuperat(ip, input.email)) {
+    console.warn(`[api/contact] límit superat · ${ip} · ${input.email}`);
+    throw new ApiError(429, "too_many", "Massa enviaments seguits. Torna-ho a provar més tard o truca'ns.");
+  }
+
   const env = getServerEnv();
   const text = toText(input);
   const ref = crypto.randomUUID().slice(0, 8);
@@ -93,7 +131,7 @@ export const POST = handle(async (req) => {
         from: `"Web Altitud Digital" <${env.SMTP_FROM ?? env.SMTP_USER}>`,
         to: env.CONTACT_TO ?? "marti.mercade@altitudigital.com",
         replyTo: { name: `${input.name} ${input.surname}`.trim(), address: input.email },
-        subject: input.subject || `Nova sol·licitud de ${input.name} ${input.surname}`.trim(),
+        subject: (input.subject || `Nova sol·licitud de ${input.name} ${input.surname}`.trim()).replace(/[\r\n]+/g, " "),
         text,
         html: `<pre style="font-family:inherit;font-size:14px;line-height:1.6">${escape(text)}</pre>`,
       });
