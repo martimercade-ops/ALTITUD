@@ -45,7 +45,8 @@ export async function sendContact(
 ): Promise<"sent" | "mailto"> {
   await apiFetch("/api/contact", {
     method: "POST",
-    body: JSON.stringify(payload),
+    // Temps des que s'ha obert la pàgina: els robots envien en mil·lisegons
+    body: JSON.stringify({ ...payload, ms: Math.round(performance.now()) }),
   });
   return "sent";
 }
