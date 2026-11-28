@@ -93,6 +93,45 @@ export const articlesEs: ArticleEs[] = [
     ],
   },
   {
+    slug: "ciberseguridad-wordpress-empresas-andorra",
+    title: "Ciberseguridad en Andorra: cómo proteger tu WordPress y tu empresa | Altitud Digital",
+    description:
+      "Guía de ciberseguridad para empresas de Andorra: cómo proteger WordPress, la tienda online, el correo y las cuentas de redes. Señales de alerta, qué hacer si te hackean y ayudas PDE.",
+    h1: "Ciberseguridad en Andorra: cómo proteger tu WordPress y tu empresa",
+    date: "2026-11-28",
+    minutos: 7,
+    categoria: "Ciberseguridad",
+    intro:
+      "Cada semana nos llegan empresas de Andorra con la web hackeada, el correo suplantado o la cuenta de Instagram perdida. Casi siempre se podía haber evitado. Esta es la lista de lo que revisamos.",
+    secciones: [
+      { h2: "Por qué atacan las webs de pymes", p: ["No hace falta ser una gran empresa: los ataques son automáticos y buscan webs con puntos débiles, sobre todo WordPress sin actualizar. Quieren la web para enviar spam, redirigir visitas a webs fraudulentas o robar datos de clientes."] },
+      { h2: "WordPress, punto por punto", p: ["Si tu web es WordPress, esto es lo mínimo:"], li: [
+        "WordPress, tema y plugins siempre actualizados.",
+        "Borrar los plugins y temas que no usas.",
+        "Contraseñas largas y doble factor para todos los administradores.",
+        "Un cortafuegos (Wordfence o Cloudflare) que bloquee ataques e intentos de acceso.",
+        "Certificado SSL activo y toda la web en https.",
+        "Copias de seguridad automáticas guardadas fuera del servidor.",
+      ] },
+      { h2: "Correo y cuentas: donde empiezan la mayoría de engaños", p: ["La suplantación de correo es el fraude más habitual: alguien envía facturas o cambios de cuenta bancaria haciéndose pasar por ti o por un proveedor. Configurar SPF, DKIM y DMARC en el dominio, activar el doble factor en Google Workspace o Microsoft 365 y en las redes, y formar al equipo para detectar el phishing reduce mucho el riesgo."] },
+      { h2: "Señales de que tu web puede estar infectada", p: ["Si ves alguna de estas cosas, hay que actuar ya:"], li: [
+        "La web redirige a páginas extrañas, sobre todo desde el móvil.",
+        "Google muestra un aviso de «sitio peligroso» o resultados en idiomas raros.",
+        "Aparecen usuarios administradores que no conoces.",
+        "El hosting te avisa de envío masivo de correos o de un consumo disparado.",
+      ] },
+      { h2: "Qué hacer si te hackean", p: ["No borres nada a lo loco. Cambia las contraseñas, avisa a tu hosting y escribe a quien te lleva la web. Hay que hacer una copia del estado actual, limpiar el código malicioso, cerrar la puerta por donde entraron y pedir a Google que revise la web. Si hay datos de clientes afectados, la ley andorrana de protección de datos te puede obligar a comunicarlo."] },
+      { h2: "Ayudas para la ciberseguridad", p: ["La ciberseguridad tiene un 50% de ayuda (hasta 1.000 €) en el Programa de Digitalització d'Empreses. Lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra)."] },
+      { h2: "Cómo lo hacemos en Altitud Digital", p: ["Protegemos WordPress, tiendas online, correo, cuentas y los sistemas de la oficina: auditoría, limpieza de malware, copias, cortafuegos, vigilancia 24/7 y formación del equipo. Mira nuestro servicio de [ciberseguridad en Andorra](/es/ciberseguridad-andorra)."] },
+    ],
+    landing: { href: "/es/ciberseguridad-andorra", label: "Revisa la seguridad de tu web" },
+    faqs: [
+      { q: "¿Cuánto cuesta proteger un WordPress?", a: "Depende de la web y de si ya está infectada. Hay revisiones puntuales y planes de mantenimiento mensuales con actualizaciones, copias y vigilancia." },
+      { q: "¿Mi hosting ya me protege?", a: "El hosting protege el servidor, pero no actualiza tus plugins ni controla quién entra en la web. Esa parte es responsabilidad tuya o de quien te lleve la web." },
+      { q: "¿Me pueden robar la cuenta de Instagram?", a: "Sí, sobre todo con enlaces falsos que parecen de Meta. Activa el doble factor y no introduzcas nunca la contraseña desde un enlace recibido por mensaje." },
+    ],
+  },
+  {
     slug: "crear-empresa-andorra-marketing",
     title: "Crear una empresa en Andorra: cómo lanzarla y conseguir los primeros clientes | Altitud Digital",
     description:

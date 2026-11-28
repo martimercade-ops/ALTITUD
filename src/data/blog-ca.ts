@@ -91,6 +91,78 @@ export const articlesCa: ArticleCa[] = [
     ],
   },
   {
+    slug: "ciberseguretat-wordpress-empreses-andorra",
+    title: "Ciberseguretat a Andorra: com protegir el teu WordPress i la teva empresa | Altitud Digital",
+    description:
+      "Guia de ciberseguretat per a empreses d'Andorra: com protegir el WordPress, la botiga online, el correu i els comptes de xarxes. Senyals d'alerta, què fer si et pirategen i ajuts PDE.",
+    h1: "Ciberseguretat a Andorra: com protegir el teu WordPress i la teva empresa",
+    date: "2026-11-28",
+    minuts: 7,
+    categoria: "Ciberseguretat",
+    intro:
+      "Cada setmana ens arriben empreses d'Andorra amb la web piratejada, el correu suplantat o el compte d'Instagram perdut. Quasi sempre es podia haver evitat. Aquesta és la llista del que revisem.",
+    seccions: [
+      {
+        h2: "Per què ataquen les webs de pimes",
+        p: [
+          "No cal ser una gran empresa: els atacs són automàtics i busquen webs amb punts febles, sobretot WordPress desactualitzats. Volen la web per enviar correu brossa, redirigir visites a webs fraudulentes o robar dades de clients.",
+        ],
+      },
+      {
+        h2: "El WordPress, punt per punt",
+        p: ["Si la teva web és WordPress, això és el mínim:"],
+        li: [
+          "WordPress, tema i plugins sempre actualitzats.",
+          "Esborrar els plugins i temes que no fas servir.",
+          "Contrasenyes llargues i doble factor per a tots els administradors.",
+          "Un tallafoc (Wordfence o Cloudflare) que bloquegi atacs i intents d'accés.",
+          "Certificat SSL actiu i tota la web en https.",
+          "Còpies de seguretat automàtiques guardades fora del servidor.",
+        ],
+      },
+      {
+        h2: "Correu i comptes: on comencen la majoria d'enganys",
+        p: [
+          "La suplantació de correu és el frau més habitual: algú envia factures o canvis de compte bancari fent-se passar per tu o per un proveïdor. Configurar SPF, DKIM i DMARC al domini, activar el doble factor a Google Workspace o Microsoft 365 i als comptes de xarxes, i formar l'equip per detectar el phishing redueix molt el risc.",
+        ],
+      },
+      {
+        h2: "Senyals que la teva web pot estar infectada",
+        p: ["Si veus alguna d'aquestes coses, cal actuar ja:"],
+        li: [
+          "La web redirigeix a pàgines estranyes, sobretot des del mòbil.",
+          "Google mostra un avís de «lloc perillós» o resultats en idiomes estranys.",
+          "Apareixen usuaris administradors que no coneixes.",
+          "El hosting t'avisa d'enviament massiu de correus o de consum disparat.",
+        ],
+      },
+      {
+        h2: "Què fer si et pirategen",
+        p: [
+          "No esborris res a corre-cuita. Canvia les contrasenyes d'accés, avisa el teu hosting i escriu a qui et porta la web. Cal fer una còpia de l'estat actual, netejar el codi maliciós, tancar la porta per on van entrar i demanar a Google que revisi la web. Si hi ha dades de clients afectades, la llei andorrana de protecció de dades et pot obligar a comunicar-ho.",
+        ],
+      },
+      {
+        h2: "Ajuts per a la ciberseguretat",
+        p: [
+          "La ciberseguretat té un 50% d'ajut (fins a 1.000 €) al Programa de Digitalització d'Empreses. Ho expliquem a la pàgina dels [ajuts PDE](/ajuts-pde).",
+        ],
+      },
+      {
+        h2: "Com ho fem a Altitud Digital",
+        p: [
+          "Protegim WordPress, botigues online, correu, comptes i els sistemes de l'oficina: auditoria, neteja de malware, còpies, tallafoc, vigilància 24/7 i formació de l'equip. Mira el nostre servei de [ciberseguretat](/serveis/ciberseguretat).",
+        ],
+      },
+    ],
+    crida: { href: "/serveis/ciberseguretat", label: "Revisa la seguretat de la teva web" },
+    faqs: [
+      { q: "Quant costa protegir un WordPress?", a: "Depèn de la web i de si ja està infectada. Hi ha revisions puntuals i plans de manteniment mensuals amb actualitzacions, còpies i vigilància." },
+      { q: "El meu hosting ja em protegeix?", a: "El hosting protegeix el servidor, però no actualitza els teus plugins ni controla qui entra a la web. Aquesta part és responsabilitat teva o de qui et porti la web." },
+      { q: "Em poden robar el compte d'Instagram?", a: "Sí, sobretot per enllaços falsos que semblen de Meta. Activa el doble factor i no introdueixis mai la contrasenya des d'un enllaç rebut per missatge." },
+    ],
+  },
+  {
     slug: "crear-empresa-andorra-marqueting",
     title: "Crear una empresa a Andorra: com llançar-la i aconseguir els primers clients | Altitud Digital",
     description:

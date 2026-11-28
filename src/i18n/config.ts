@@ -25,6 +25,7 @@ export const SERVEI_ES: Record<string, string> = {
   "chatbots-ia": "chatbots-ia-andorra",
   "formacions-ia": "cursos-marketing-digital-andorra",
   "crm-erp-a-mida": "crm-a-medida-andorra",
+  ciberseguretat: "ciberseguridad-andorra",
   "ia-automatitzacions": "inteligencia-artificial-empresas-andorra",
 };
 

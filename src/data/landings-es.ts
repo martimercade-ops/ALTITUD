@@ -339,6 +339,44 @@ export const landingsEs: LandingEs[] = [
     ],
   },
   {
+    slug: "ciberseguridad-andorra",
+    ca: "/serveis/ciberseguretat",
+    nom: "Ciberseguridad",
+    title: "Ciberseguridad en Andorra: protegemos tu WordPress, tu web y tus sistemas | Altitud Digital",
+    description:
+      "Ciberseguridad para empresas de Andorra: protegemos tu WordPress y tu tienda online, correo, cuentas y sistemas. Auditoría, limpieza de malware, copias y vigilancia. Ayuda PDE del 50%.",
+    eyebrow: "Ciberseguridad",
+    h1: "Ciberseguridad en Andorra: protegemos tu WordPress y tus sistemas.",
+    intro:
+      "Una web hackeada, un correo suplantado o una cuenta de Instagram perdida pueden parar tu negocio de un día para otro. Revisamos, reforzamos y vigilamos tu seguridad digital para que no te pase.",
+    image: `${A}/serveis/foto-ciberseguretat.jpg`,
+    imageAlt: "Ciberseguridad para empresas de Andorra",
+    servei: "ciberseguretat",
+    incluye: [
+      { title: "Protección de WordPress", text: "Actualizaciones, plugins seguros, cortafuegos, bloqueo de ataques y accesos con doble factor." },
+      { title: "Limpieza de malware", text: "Si tu web ya está infectada o redirige a otra página, la limpiamos y cerramos la puerta por donde entraron." },
+      { title: "Copias de seguridad", text: "Copias automáticas fuera del servidor para recuperar la web en minutos." },
+      { title: "Correo y cuentas", text: "SPF, DKIM y DMARC contra la suplantación, doble factor en Google Workspace, Microsoft 365 y redes." },
+      { title: "Auditoría de sistemas", text: "Revisamos ordenadores, contraseñas, accesos y la red de la oficina para encontrar los puntos débiles." },
+      { title: "Vigilancia y formación", text: "Monitorizamos la web 24/7 y enseñamos al equipo a detectar el phishing." },
+    ],
+    porQue: {
+      title: "Seguridad sin tecnicismos, con un equipo cerca",
+      paragraphs: [
+        "La mayoría de webs que vemos hackeadas en Andorra son WordPress sin actualizar, con plugins abandonados o contraseñas débiles. Son problemas fáciles de evitar si alguien los vigila. Nosotros lo hacemos por ti y te explicamos cada cosa en tu idioma.",
+        "Trabajamos con Cloudflare, Wordfence, Hostinger, Google Workspace y Microsoft 365, y te dejamos un plan claro para que tu empresa esté protegida también en el día a día.",
+        "La ciberseguridad tiene un 50% de ayuda (hasta 1.000 €) en el Programa de Digitalització d'Empreses. Te lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra).",
+      ],
+    },
+    projectes: ["espai-dor", "henkan", "perfect-home"],
+    faqs: [
+      { q: "Me han hackeado la web, ¿qué hago?", a: "Escríbenos cuanto antes. Hacemos una copia del estado actual, limpiamos el malware, cambiamos accesos y cerramos la vulnerabilidad. Después dejamos la web vigilada." },
+      { q: "¿Cada cuánto hay que actualizar WordPress?", a: "Las actualizaciones de seguridad conviene aplicarlas en cuanto salen. Con un plan de mantenimiento nos encargamos nosotros y probamos que todo siga funcionando." },
+      { q: "¿Protegéis también el correo y los ordenadores de la oficina?", a: "Sí: correo, cuentas, contraseñas, ordenadores y red. Empezamos con una auditoría para ver qué hace falta." },
+      { q: "¿La ciberseguridad entra en las ayudas PDE?", a: "Sí, con un 50% de ayuda hasta 1.000 €." },
+    ],
+  },
+  {
     slug: "ayudas-pde-andorra",
     ca: "/ajuts-pde",
     nom: "Ayudas PDE",

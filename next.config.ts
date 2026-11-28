@@ -63,6 +63,7 @@ const nextConfig: NextConfig = {
       { source: "/es/servicios/xarxes-socials", destination: "/es/redes-sociales-andorra", permanent: true },
       { source: "/es/servicios/branding", destination: "/es/branding-andorra", permanent: true },
       { source: "/es/servicios/chatbots-ia", destination: "/es/chatbots-ia-andorra", permanent: true },
+      { source: "/es/servicios/ciberseguretat", destination: "/es/ciberseguridad-andorra", permanent: true },
       { source: "/es/servicios/crm-erp-a-mida", destination: "/es/crm-a-medida-andorra", permanent: true },
       { source: "/es/servicios/ia-automatitzacions", destination: "/es/inteligencia-artificial-empresas-andorra", permanent: true },
       { source: "/es/servicios/formacions-ia", destination: "/es/cursos-marketing-digital-andorra", permanent: true },

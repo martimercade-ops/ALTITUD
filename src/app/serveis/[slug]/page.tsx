@@ -14,6 +14,7 @@ export function generateStaticParams() {
 const TITOLS: Record<string, string> = {
   "seo-sem": "Agència SEO i SEM a Andorra: posicionament web i Google Ads | Altitud Digital",
   "web-ecommerce": "Disseny web a Andorra: pàgines web i botigues online a mida | Altitud Digital",
+  ciberseguretat: "Ciberseguretat a Andorra: protegim el teu WordPress, la web i els teus sistemes | Altitud Digital",
   "crm-erp-a-mida": "CRM i ERP a mida a Andorra: programari de gestió per a empreses | Altitud Digital",
   "ia-automatitzacions": "Agència d'intel·ligència artificial a Andorra: IA i automatitzacions | Altitud Digital",
   "xarxes-socials": "Agència de xarxes socials a Andorra: Instagram, TikTok i reels | Altitud Digital",
