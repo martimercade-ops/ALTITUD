@@ -1,6 +1,3 @@
-const a = {
-  b: [1, 2],
-};
 /**
  * Antispam dels formularis de contacte (parlem, PDE, landings /es).
  *
