@@ -83,7 +83,7 @@ export const landingsEs: LandingEs[] = [
     eyebrow: "Diseño web · Tiendas online",
     h1: "Diseño y desarrollo web en Andorra.",
     intro:
-      "Diseñamos y programamos webs y tiendas online para empresas de Andorra: rápidas, fáciles de actualizar y pensadas para que la visita acabe en una llamada, una reserva o una venta.",
+      "Diseñamos y programamos webs y tiendas online para empresas de Andorra: rápidas, fáciles de actualizar y pensadas para que la visita acabe en una llamada, una reserva o una venta. Trabajamos con WordPress, WooCommerce, Shopify, PrestaShop o desarrollo a medida.",
     image: `${A}/serveis/foto-web-ecommerce.jpg`,
     imageAlt: "Diseño de una página web en pantalla",
     servei: "web-ecommerce",

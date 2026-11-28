@@ -58,10 +58,10 @@ export const SERVEIS: Entrades = {
   // Web
   "Web & e-commerce": ["Web y e-commerce", "Web & e-commerce", "Web & e-commerce"],
   "Webs que treballen per al teu negoci.": ["Webs que trabajan para tu negocio.", "Des sites qui travaillent pour votre entreprise.", "Websites that work for your business."],
-  "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb manteniment inclòs perquè no t'hagis de preocupar de res.": [
-    "Diseñamos y desarrollamos webs y tiendas online rápidas, fáciles de gestionar y pensadas para convertir. Desde una web corporativa hasta un e-commerce completo, con mantenimiento incluido para que no tengas que preocuparte de nada.",
-    "Nous concevons et développons des sites et boutiques en ligne rapides, faciles à gérer et pensés pour convertir. Du site vitrine à l'e-commerce complet, avec la maintenance incluse pour que vous n'ayez à vous soucier de rien.",
-    "We design and build fast online shops and websites that are easy to manage and built to convert. From a company website to a full e-commerce store, with maintenance included so you don't have to worry about a thing.",
+  "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb WordPress, WooCommerce, Shopify, PrestaShop o a mida, i manteniment inclòs perquè no t'hagis de preocupar de res.": [
+    "Diseñamos y desarrollamos webs y tiendas online rápidas, fáciles de gestionar y pensadas para convertir. Desde una web corporativa hasta un e-commerce completo, con WordPress, WooCommerce, Shopify, PrestaShop o a medida, y mantenimiento incluido para que no tengas que preocuparte de nada.",
+    "Nous concevons et développons des sites et boutiques en ligne rapides, faciles à gérer et pensés pour convertir. Du site vitrine à l'e-commerce complet, sous WordPress, WooCommerce, Shopify, PrestaShop ou sur mesure, avec la maintenance incluse pour que vous n'ayez à vous soucier de rien.",
+    "We design and build fast online shops and websites that are easy to manage and built to convert. From a company website to a full e-commerce store, on WordPress, WooCommerce, Shopify, PrestaShop or custom-built, with maintenance included so you don't have to worry about a thing.",
   ],
   "Webs corporatives": ["Webs corporativas", "Sites vitrines", "Company websites"],
   "Una imatge professional que transmet confiança des del primer clic.": ["Una imagen profesional que transmite confianza desde el primer clic.", "Une image professionnelle qui inspire confiance dès le premier clic.", "A professional image that builds trust from the first click."],

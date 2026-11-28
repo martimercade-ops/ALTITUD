@@ -113,7 +113,7 @@ export const services: Service[] = [
     short: "Webs que converteixen visites en clients.",
     headline: "Webs que treballen per al teu negoci.",
     intro:
-      "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb manteniment inclòs perquè no t'hagis de preocupar de res.",
+      "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb WordPress, WooCommerce, Shopify, PrestaShop o a mida, i manteniment inclòs perquè no t'hagis de preocupar de res.",
     image: `${A}/serveis/foto-web-ecommerce.jpg`,
     includes: [
       { title: "Webs corporatives", text: "Una imatge professional que transmet confiança des del primer clic." },
