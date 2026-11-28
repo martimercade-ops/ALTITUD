@@ -49,6 +49,7 @@ const siteNav: SiteNavContent = {
       children: services.map((s) => ({ label: s.name, href: serviceHref(s.slug), group: s.group })),
     },
     { label: "Projectes", href: "/projectes" },
+    { label: "Blog", href: "/blog" },
     { label: "PDE", href: "/ajuts-pde" },
   ],
   cta: contacte,

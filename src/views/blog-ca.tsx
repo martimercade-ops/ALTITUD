@@ -7,6 +7,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { articleCaHref, articlesCa, type ArticleCa } from "@/data/blog-ca";
 import { siteConfig } from "@/lib/site";
+import { BlogHero } from "@/views/blog-hero";
 
 const dataLlarga = (iso: string) =>
   new Date(iso).toLocaleDateString("ca-ES", { day: "numeric", month: "long", year: "numeric" });
@@ -59,17 +60,32 @@ const Capcalera = ({ eyebrow, title, intro }: { eyebrow: string; title: string; 
 
 export const BlogIndexCa = () => (
   <Marc>
-    <Capcalera
-      eyebrow="Blog"
-      title="Màrqueting digital, SEO i IA per a empreses d'Andorra."
-      intro="Guies pràctiques escrites per l'equip d'Altitud Digital: el que aprenem cada dia amb els nostres clients, explicat sense tecnicismes."
+    <BlogHero
+      eyebrow="Blog d'Altitud Digital"
+      titleA="Idees que fan créixer"
+      titleB="empreses a Andorra."
+      intro="Guies pràctiques de màrqueting, SEO, xarxes socials i intel·ligència artificial. El que aprenem cada dia amb els nostres clients, explicat sense tecnicismes."
+      temes={[...new Set(articlesCa.map((a) => a.categoria))]}
+      destacat={{
+        href: articleCaHref(articlesCa[0]),
+        etiqueta: "Destacat",
+        categoria: articlesCa[0].categoria,
+        titol: articlesCa[0].h1,
+        meta: `${dataLlarga(articlesCa[0].date)} · ${articlesCa[0].minuts} min de lectura · Martí Mercadé`,
+        cta: "Llegeix la guia",
+      }}
+      stats={[
+        { n: String(articlesCa.length), l: "Guies" },
+        { n: "+100", l: "Clients" },
+        { n: "4,9★", l: "Google" },
+      ]}
     />
     <section className="mx-auto max-w-5xl px-6 py-20 md:px-10 md:py-28">
       <ul className="grid gap-5 md:grid-cols-2">
-        {articlesCa.map((a) => (
+        {articlesCa.map((a, i) => (
           <li key={a.slug}>
             <Link href={articleCaHref(a)} className="group flex h-full flex-col rounded-3xl border border-black/[0.08] bg-white p-8 transition-shadow hover:shadow-[0_20px_60px_rgb(0_0_0/0.08)]">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#2f5bff]">{a.categoria}</span>
+              <span className="flex items-center justify-between text-xs font-semibold uppercase tracking-[0.2em] text-[#2f5bff]">{a.categoria}<span className="text-2xl font-light tracking-normal text-black/15 transition-colors group-hover:text-[#2f5bff]">{String(i + 1).padStart(2, "0")}</span></span>
               <h2 className="mt-4 text-[1.45rem] font-light leading-snug tracking-tight">{a.h1}</h2>
               <p className="mt-4 flex-1 text-[15px] leading-relaxed text-black/60">{a.description}</p>
               <span className="mt-6 text-sm text-black/45">

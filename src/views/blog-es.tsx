@@ -7,6 +7,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { articleEsHref, articlesEs, type ArticleEs } from "@/data/blog-es";
 import { siteConfig } from "@/lib/site";
+import { BlogHero } from "@/views/blog-hero";
 
 const dataLlarga = (iso: string) =>
   new Date(iso).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" });
@@ -59,17 +60,32 @@ const Capcalera = ({ eyebrow, title, intro }: { eyebrow: string; title: string; 
 
 export const BlogIndexEs = () => (
   <Marc>
-    <Capcalera
-      eyebrow="Blog"
-      title="Marketing digital, SEO e IA para empresas de Andorra."
-      intro="Guías prácticas escritas por el equipo de Altitud Digital: lo que aprendemos cada día con nuestros clientes, explicado sin tecnicismos."
+    <BlogHero
+      eyebrow="Blog de Altitud Digital"
+      titleA="Ideas que hacen crecer"
+      titleB="empresas en Andorra."
+      intro="Guías prácticas de marketing, SEO, redes sociales e inteligencia artificial. Lo que aprendemos cada día con nuestros clientes, explicado sin tecnicismos."
+      temes={[...new Set(articlesEs.map((a) => a.categoria))]}
+      destacat={{
+        href: articleEsHref(articlesEs[0].slug),
+        etiqueta: "Destacado",
+        categoria: articlesEs[0].categoria,
+        titol: articlesEs[0].h1,
+        meta: `${dataLlarga(articlesEs[0].date)} · ${articlesEs[0].minutos} min de lectura · Martí Mercadé`,
+        cta: "Leer la guía",
+      }}
+      stats={[
+        { n: String(articlesEs.length), l: "Guías" },
+        { n: "+100", l: "Clientes" },
+        { n: "4,9★", l: "Google" },
+      ]}
     />
     <section className="mx-auto max-w-5xl px-6 py-20 md:px-10 md:py-28">
       <ul className="grid gap-5 md:grid-cols-2">
-        {articlesEs.map((a) => (
+        {articlesEs.map((a, i) => (
           <li key={a.slug}>
             <Link href={articleEsHref(a.slug)} className="group flex h-full flex-col rounded-3xl border border-black/[0.08] bg-white p-8 transition-shadow hover:shadow-[0_20px_60px_rgb(0_0_0/0.08)]">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#2f5bff]">{a.categoria}</span>
+              <span className="flex items-center justify-between text-xs font-semibold uppercase tracking-[0.2em] text-[#2f5bff]">{a.categoria}<span className="text-2xl font-light tracking-normal text-black/15 transition-colors group-hover:text-[#2f5bff]">{String(i + 1).padStart(2, "0")}</span></span>
               <h2 className="mt-4 text-[1.45rem] font-light leading-snug tracking-tight">{a.h1}</h2>
               <p className="mt-4 flex-1 text-[15px] leading-relaxed text-black/60">{a.description}</p>
               <span className="mt-6 text-sm text-black/45">
