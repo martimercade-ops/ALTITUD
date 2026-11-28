@@ -91,6 +91,60 @@ export const articlesCa: ArticleCa[] = [
     ],
   },
   {
+    slug: "podcast-youtube-tiktok-empreses-andorra",
+    title: "Pòdcast, YouTube i TikTok per a empreses d'Andorra: com produir vídeo que porta clients | Altitud Digital",
+    description:
+      "Com fer un pòdcast d'empresa, un canal de YouTube o vídeos per a TikTok a Andorra: formats, equip, edició i com treure contingut per a setmanes d'un sol dia de gravació.",
+    h1: "Pòdcast, YouTube i TikTok per a empreses d'Andorra",
+    date: "2026-11-28",
+    minuts: 6,
+    categoria: "Producció",
+    intro:
+      "El vídeo és el format que més abast dona avui. Però no cal ser youtuber: amb un bon pla, un dia de gravació et pot donar contingut per a tot el mes. Així ho fem amb les marques que acompanyem.",
+    seccions: [
+      {
+        h2: "Un pòdcast d'empresa: autoritat i contingut per a setmanes",
+        p: [
+          "Un pòdcast et posiciona com a referent del teu sector. Convides clients, proveïdors o experts, parles del que saps i, d'una hora de conversa, en surten l'episodi complet per a YouTube i Spotify i deu o quinze talls curts per a TikTok i reels.",
+          "Venim amb càmeres, micròfons i llums al teu local o oficina, gravem i ens encarreguem de tota l'edició.",
+        ],
+      },
+      {
+        h2: "YouTube: el segon cercador del món",
+        p: [
+          "Molta gent busca a YouTube com es fa alguna cosa o quina empresa triar. Vídeos que responen preguntes del teu client, amb un bon títol i una bona miniatura, et porten visites durant anys.",
+        ],
+      },
+      {
+        h2: "TikTok i reels: arribar a qui encara no et coneix",
+        p: ["El vídeo curt és el que més abast orgànic dona. El que funciona:"],
+        li: [
+          "Un ganxo clar als primers dos segons.",
+          "Subtítols, perquè molts el miren sense so.",
+          "Persones reals de l'empresa, no només producte.",
+          "Constància: millor tres vídeos a la setmana sostinguts que deu un sol dia.",
+        ],
+      },
+      {
+        h2: "I si ja graves tu?",
+        p: [
+          "Si prefereixes gravar amb el mòbil, també ens podem encarregar només de l'edició: muntatge, subtítols, color, so i format per a cada xarxa. Tu graves, nosaltres editem.",
+        ],
+      },
+      {
+        h2: "Com ho fem a Altitud Digital",
+        p: [
+          "La producció és un servei propi, amb la seva proposta, que pots combinar amb la nostra [gestió de xarxes socials](/serveis/xarxes-socials). Mira el servei de [producció audiovisual](/serveis/audiovisual) i els reels que hem fet a [projectes](/projectes).",
+        ],
+      },
+    ],
+    crida: { href: "/serveis/audiovisual", label: "Veure el servei de producció" },
+    faqs: [
+      { q: "Quant costa fer un pòdcast d'empresa?", a: "Depèn del nombre d'episodis, de càmeres i de si inclou talls per a xarxes. Ho pressupostem per episodi o per temporada." },
+      { q: "Graveu a les nostres instal·lacions?", a: "Sí, anem amb l'equip a qualsevol parròquia." },
+    ],
+  },
+  {
     slug: "ciberseguretat-wordpress-empreses-andorra",
     title: "Ciberseguretat a Andorra: com protegir el teu WordPress i la teva empresa | Altitud Digital",
     description:

@@ -194,6 +194,44 @@ export const landingsEs: LandingEs[] = [
     ],
   },
   {
+    slug: "produccion-audiovisual-andorra",
+    ca: "/serveis/audiovisual",
+    nom: "Producción audiovisual",
+    title: "Producción audiovisual en Andorra: vídeo, podcast, YouTube y TikTok | Altitud Digital",
+    description:
+      "Productora audiovisual en Andorra: grabamos y editamos vídeos para YouTube, TikTok e Instagram, podcasts de empresa, fotografía y vídeo corporativo. Y si grabas tú, editamos nosotros.",
+    eyebrow: "Producción audiovisual",
+    h1: "Producción de vídeo, podcast y fotografía en Andorra.",
+    intro:
+      "Grabamos y editamos el contenido de tu marca: reels para TikTok e Instagram, vídeos para YouTube, podcasts, vídeo corporativo y fotografía. Es un servicio propio, independiente de la gestión de redes, con su propia propuesta.",
+    image: `${A}/cafe-balanzen.jpg`,
+    imageAlt: "Producción de fotografía y vídeo para marcas en Andorra",
+    servei: "audiovisual",
+    incluye: [
+      { title: "Producción de podcast", text: "Grabación en vídeo y audio con cámaras y micrófonos profesionales, edición y publicación en YouTube y Spotify." },
+      { title: "Vídeos para YouTube", text: "Guion, grabación, edición, miniaturas y títulos pensados para que tu canal crezca." },
+      { title: "TikTok y reels", text: "Vídeo vertical con gancho en los primeros segundos, subtítulos y música, listo para publicar." },
+      { title: "Vídeo corporativo y anuncios", text: "Presenta tu empresa o lanza una campaña con piezas que rinden." },
+      { title: "Fotografía", text: "Producto, equipo y espacios para la web, el catálogo y las redes." },
+      { title: "Solo edición", text: "Tú grabas con el móvil o tu cámara y nosotros lo montamos: cortes, subtítulos, color y sonido." },
+    ],
+    porQue: {
+      title: "Un equipo que graba, edita y sabe qué funciona en redes",
+      paragraphs: [
+        "Hemos producido más de 30 cuentas de reels para empresas de Andorra: restaurantes, inmobiliarias, centros de estética, deportistas y federaciones. Sabemos qué formatos funcionan en TikTok, Instagram y YouTube porque los medimos cada mes.",
+        "Un podcast de empresa es una de las mejores formas de ganar autoridad: de cada episodio sacamos el vídeo largo para YouTube, el audio para Spotify y varios cortes para TikTok y reels. Un solo día de grabación da contenido para semanas.",
+        "Puedes contratar la producción sola o combinarla con nuestra [gestión de redes sociales](/es/redes-sociales-andorra).",
+      ],
+    },
+    projectes: ["la-casa", "la-llotja", "claudia-moncau"],
+    faqs: [
+      { q: "¿Cuánto cuesta producir un podcast en Andorra?", a: "Depende del número de episodios, cámaras y si incluye cortes para redes. Te hacemos un presupuesto por episodio o por temporada." },
+      { q: "¿Grabáis en nuestras instalaciones?", a: "Sí, venimos con el equipo a tu local u oficina en cualquier parroquia." },
+      { q: "¿Podéis editar solo vídeos que grabamos nosotros?", a: "Sí. Nos pasas el material y te lo devolvemos editado, con subtítulos y listo para publicar." },
+      { q: "¿Gestionáis también el canal de YouTube o TikTok?", a: "Sí, como servicio aparte de gestión de redes: publicación, títulos, miniaturas y seguimiento." },
+    ],
+  },
+  {
     slug: "branding-andorra",
     ca: "/serveis/branding",
     nom: "Branding",
