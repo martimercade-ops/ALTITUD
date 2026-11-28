@@ -171,6 +171,7 @@ export const landingsEs: LandingEs[] = [
     imageAlt: "Panel de resultados de una campaña de publicidad online",
     servei: "seo-sem",
     incluye: [
+      { title: "Bing Ads", text: "Campañas en Microsoft Advertising para llegar también a quien busca desde Bing, Edge y Windows." },
       { title: "Google Ads", text: "Anuncios en el buscador, en Google Maps y en YouTube para captar a quien ya te está buscando." },
       { title: "Meta Ads", text: "Campañas en Instagram y Facebook para darte a conocer y llenar tu agenda o tu tienda." },
       { title: "Segmentación local", text: "Andorra, Alt Urgell, Cerdanya, el sur de Francia o los turistas que vienen: decidimos a quién y dónde." },
