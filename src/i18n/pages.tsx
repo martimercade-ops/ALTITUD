@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { FinancaPage, financaMeta } from "@/views/financa";
 import { MartiPage, martiMeta } from "@/views/marti";
 import type { Metadata } from "next";
 import { HomeView } from "@/views/home";
@@ -116,4 +117,11 @@ export const metaMartiEs = (): Metadata => pageMetadata({ ...martiMeta("es"), lo
 export const PaginaMartiEs = () => {
   setLang("es");
   return <Wrap lang="es"><MartiPage lang="es" /></Wrap>;
+};
+
+export const metaFinancaEs = (): Metadata => pageMetadata({ ...financaMeta("es"), locale: LOCALE.es, languages: { ca: "/financament", es: "/es/financiacion" } as Record<string, string> });
+
+export const PaginaFinancaEs = () => {
+  setLang("es");
+  return <Wrap lang="es"><FinancaPage lang="es" /></Wrap>;
 };

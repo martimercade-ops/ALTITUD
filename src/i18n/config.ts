@@ -14,6 +14,7 @@ const BASE: Record<string, Partial<Record<LangAlt, string>>> = {
   "/ajuts-pde": { es: "/es/ayudas-pde-andorra", fr: "/fr/aides-pde", en: "/en/pde-grants" },
   "/blog": { es: "/es/blog" },
   "/marti-mercade": { es: "/es/marti-mercade" },
+  "/financament": { es: "/es/financiacion" },
 };
 
 /** Serveis que en castellà tenen pàgina pròpia per a cerques locals */

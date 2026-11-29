@@ -80,6 +80,7 @@ export const footerContent: FooterContent = {
       { label: "Projectes", href: "/projectes" },
       { label: "Ajuts PDE", href: "/ajuts-pde" },
       { label: "Blog", href: "/blog" },
+      { label: "Finançament 0%", href: "/financament" },
       { label: "Màrqueting de continguts", href: "/marqueting-de-continguts-andorra" },
       { label: "Parlem", href: "/parlem" },
     ],
