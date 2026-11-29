@@ -96,6 +96,7 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
       alumniOf: { "@type": "CollegeOrUniversity", name: "ESIC Business & Marketing School" },
       knowsAbout: ["Màrqueting digital", "SEO", "Xarxes socials", "Google Ads", "Meta Ads", "Intel·ligència artificial", "CRM"],
       workLocation: { "@type": "Place", name: "Andorra la Vella, Andorra" },
+      subjectOf: { "@type": "Quotation", text: "Escucha inteligente, aporta, propone con fundamento, y arriesga.", creator: { "@type": "Person", name: "Jordi Paris Fernández", jobTitle: "CEO & Founder, JP Consultoria & Asesoría Turística" } },
     },
   };
   return (
@@ -139,6 +140,20 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
               ))}
             </ul>
           </div>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 pb-16 md:px-10">
+          <figure className="relative overflow-hidden rounded-[2rem] bg-[#0b1424] p-8 text-white md:p-14">
+            <span aria-hidden="true" className="absolute right-8 top-2 text-[9rem] font-serif leading-none text-accent-lime/20 md:right-12 md:text-[12rem]">“</span>
+            <p className="relative text-xs font-semibold uppercase tracking-[0.3em] text-accent-lime">{lang === "ca" ? "Recomanació a LinkedIn" : "Recomendación en LinkedIn"}</p>
+            <blockquote lang="es" className="relative mt-6 max-w-4xl text-[1.35rem] font-light leading-relaxed md:text-[1.75rem]">
+              “He conocido a Martí recientemente. Me ha gustado muchísimo su actitud con el cliente, con el proyecto, y me ha impresionado muchísimo más su trabajo. Escucha inteligente, aporta, propone con fundamento, y arriesga.”
+            </blockquote>
+            <figcaption className="relative mt-8">
+              <span className="block font-semibold">Jordi Paris Fernández</span>
+              <span className="text-sm text-white/60">{lang === "ca" ? "CEO i fundador de JP Consultoria & Assessoria Turística · President de la Unió Hotelera de les Valls d'Andorra" : "CEO y fundador de JP Consultoria & Asesoría Turística · Presidente de la Unión Hotelera de los Valles de Andorra"}</span>
+            </figcaption>
+          </figure>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 pb-16 md:px-10">
