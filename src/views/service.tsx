@@ -10,6 +10,9 @@ import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { SERVICE_GROUP_LABEL, serviceHref, services, type Service } from "@/data/mocks/services";
 
+/** Serveis de projecte que es poden finançar */
+const FINANCABLES = new Set(["web-ecommerce", "disseny-ux-ui", "branding", "audiovisual", "chatbots-ia", "crm-erp-a-mida", "ia-automatitzacions", "ciberseguretat", "marketing-immobiliari"]);
+
 export interface ServiceViewProps {
   service: Service;
 }
@@ -112,6 +115,16 @@ export const ServiceView = ({ service: serviceCa }: ServiceViewProps) => {
               )}
             </div>
           </section>
+        )}
+
+        {FINANCABLES.has(service.slug) && (
+          <aside className="mx-auto -mt-16 max-w-6xl px-6 pb-24 md:-mt-20 md:px-10">
+            <Link href={h("/financament")} className="group flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl bg-[#f2f7e3] px-5 py-4 text-[15px] text-black/75 transition-colors hover:bg-[#e8f2cc]">
+              <span className="rounded-full bg-accent-lime px-2.5 py-0.5 text-xs font-semibold text-black">{t("Finançament 0%")}</span>
+              <span>{t("Paga aquest projecte en fins a 12 mesos sense interessos.")}</span>
+              <span className="font-semibold text-black transition-transform group-hover:translate-x-0.5">{t("Més informació →")}</span>
+            </Link>
+          </aside>
         )}
 
         {/* Feina recent */}
