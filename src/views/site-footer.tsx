@@ -223,7 +223,7 @@ export const SiteFooter = ({ content }: SiteFooterProps) => {
         </div>
       </nav>
 
-      <div className="-mx-6 mt-10 flex flex-col items-center gap-4 border-t border-footer-fg/15 px-6 pt-6 text-center text-xs text-footer-fg/55 md:mt-12 md:items-stretch md:text-left md:-mx-10 md:flex-row md:items-center md:justify-between md:px-10 lg:-mx-12 lg:px-12">
+      <div data-nosnippet className="-mx-6 mt-10 flex flex-col items-center gap-4 border-t border-footer-fg/15 px-6 pt-6 text-center text-xs text-footer-fg/55 md:mt-12 md:items-stretch md:text-left md:-mx-10 md:flex-row md:items-center md:justify-between md:px-10 lg:-mx-12 lg:px-12">
         <div className="flex flex-col items-center gap-4 md:flex-row md:gap-5">
           <p>
             {content.copyright} NRT F-222591-D
