@@ -14,19 +14,19 @@ const TX = {
     ruta: "/financament",
     title: "Finançament sense interessos fins a 12 mesos: web, botiga online i CRM | Altitud Digital",
     description:
-      "Paga la teva web, botiga online, CRM a mida o projecte digital en fins a 12 quotes mensuals, sense interessos i sense bancs. Finançament directe d'Altitud Digital per a empreses d'Andorra.",
+      "Paga la teva web, botiga online, CRM a mida o projecte digital en fins a 12 quotes mensuals, sense interessos sense préstecs bancaris. Per contracte i gir bancari. Finançament directe d'Altitud Digital per a empreses d'Andorra.",
     eyebrow: "Finançament 0%",
     h1a: "El teu projecte ara,",
     h1b: "fins a 12 mesos sense interessos.",
     intro:
-      "No cal que esperis a tenir tot el pressupost per fer la web nova, la botiga online o el CRM que necessites. Ho finances directament amb nosaltres, en fins a 12 quotes mensuals, sense interessos i sense passar pel banc.",
+      "No cal que esperis a tenir tot el pressupost per fer la web nova, la botiga online o el CRM que necessites. Ho finances directament amb nosaltres, en fins a 12 quotes mensuals, sense interessos i sense préstecs bancaris. Tot queda per contracte i les quotes es cobren per gir bancari.",
     cta: "Demana el teu pla de pagament",
     ctaHref: "/parlem",
     punts: [
       ["0% d'interessos", "Pagues el mateix preu que al comptat, repartit en quotes."],
-      ["Sense bancs", "El finançament és directe amb Altitud Digital: res de papers ni estudis de risc."],
+      ["Tot per contracte", "Signem un contracte amb l'import, les quotes i les dates: sense sorpreses per a ningú."],
       ["Fins a 12 mesos", "Tries entre 2 i 12 quotes mensuals, segons el projecte i el teu flux de caixa."],
-      ["Comença ja", "Arrenquem el projecte des de la primera quota."],
+      ["Gir bancari", "Les quotes es cobren cada mes per gir bancari al teu compte, sense haver de recordar-te'n."],
     ] as [string, string][],
     queH: "Què pots finançar",
     que: [
@@ -41,8 +41,8 @@ const TX = {
     com: [
       ["Ens expliques el projecte", "Fem una reunió i et preparem el pressupost tancat."],
       ["Triem les quotes", "Tries en quants mesos ho vols pagar, fins a 12, sense interessos."],
-      ["Comencem a treballar", "Amb la primera quota posem el projecte en marxa."],
-      ["Pagues mes a mes", "Fins a completar l'import, sense sorpreses."],
+      ["Signem el contracte", "Hi consta l'import, les quotes i el compte per al gir bancari. Amb la primera quota posem el projecte en marxa."],
+      ["Gir mensual", "Cada mes es cobra la quota per gir bancari fins a completar l'import."],
     ] as [string, string][],
     pdeH: "I si a més tens l'ajut PDE?",
     pdeP: "Els ajuts del Programa de Digitalització d'Empreses cobreixen entre el 30% i el 50% de solucions com la web, el SEO o la IA. Pots finançar amb nosaltres la part que no cobreix l'ajut i pagar-la poc a poc.",
@@ -52,7 +52,7 @@ const TX = {
     faq: [
       ["Té algun cost el finançament?", "No. És sense interessos: pagues el mateix que pagaries al comptat, repartit en quotes mensuals."],
       ["En quants mesos ho puc pagar?", "Fins a 12 mesos. El nombre de quotes l'acordem amb tu en preparar el pressupost."],
-      ["Necessito anar al banc?", "No. El finançament és directe amb Altitud Digital."],
+      ["Com es paga?", "Tot queda per contracte i les quotes es cobren cada mes per gir bancari al compte de la teva empresa. No has de demanar cap préstec: el finançament és directe amb Altitud Digital."],
       ["Puc finançar serveis mensuals com les xarxes socials?", "Els serveis mensuals ja es paguen mes a mes. El finançament és per a projectes amb un import inicial, com una web, una botiga o un CRM."],
     ] as [string, string][],
   },
@@ -60,19 +60,19 @@ const TX = {
     ruta: "/es/financiacion",
     title: "Financiación sin intereses hasta 12 meses: web, tienda online y CRM | Altitud Digital",
     description:
-      "Paga tu web, tienda online, CRM a medida o proyecto digital en hasta 12 cuotas mensuales, sin intereses y sin bancos. Financiación directa de Altitud Digital para empresas de Andorra.",
+      "Paga tu web, tienda online, CRM a medida o proyecto digital en hasta 12 cuotas mensuales, sin intereses sin préstamos bancarios. Por contrato y giro bancario. Financiación directa de Altitud Digital para empresas de Andorra.",
     eyebrow: "Financiación 0%",
     h1a: "Tu proyecto ahora,",
     h1b: "hasta 12 meses sin intereses.",
     intro:
-      "No hace falta esperar a tener todo el presupuesto para hacer la web nueva, la tienda online o el CRM que necesitas. Lo financias directamente con nosotros, en hasta 12 cuotas mensuales, sin intereses y sin pasar por el banco.",
+      "No hace falta esperar a tener todo el presupuesto para hacer la web nueva, la tienda online o el CRM que necesitas. Lo financias directamente con nosotros, en hasta 12 cuotas mensuales, sin intereses y sin préstamos bancarios. Todo queda por contrato y las cuotas se cobran por giro bancario.",
     cta: "Pide tu plan de pago",
     ctaHref: "/es/contacto",
     punts: [
       ["0% de intereses", "Pagas el mismo precio que al contado, repartido en cuotas."],
-      ["Sin bancos", "La financiación es directa con Altitud Digital: nada de papeles ni estudios de riesgo."],
+      ["Todo por contrato", "Firmamos un contrato con el importe, las cuotas y las fechas: sin sorpresas para nadie."],
       ["Hasta 12 meses", "Eliges entre 2 y 12 cuotas mensuales, según el proyecto y tu flujo de caja."],
-      ["Empieza ya", "Arrancamos el proyecto desde la primera cuota."],
+      ["Giro bancario", "Las cuotas se cobran cada mes por giro bancario en tu cuenta, sin tener que acordarte."],
     ] as [string, string][],
     queH: "Qué puedes financiar",
     que: [
@@ -87,8 +87,8 @@ const TX = {
     com: [
       ["Nos cuentas el proyecto", "Hacemos una reunión y te preparamos el presupuesto cerrado."],
       ["Elegimos las cuotas", "Eliges en cuántos meses lo quieres pagar, hasta 12, sin intereses."],
-      ["Empezamos a trabajar", "Con la primera cuota ponemos el proyecto en marcha."],
-      ["Pagas mes a mes", "Hasta completar el importe, sin sorpresas."],
+      ["Firmamos el contrato", "Incluye el importe, las cuotas y la cuenta para el giro bancario. Con la primera cuota ponemos el proyecto en marcha."],
+      ["Giro mensual", "Cada mes se cobra la cuota por giro bancario hasta completar el importe."],
     ] as [string, string][],
     pdeH: "¿Y si además tienes la ayuda PDE?",
     pdeP: "Las ayudas del Programa de Digitalització d'Empreses cubren entre el 30% y el 50% de soluciones como la web, el SEO o la IA. Puedes financiar con nosotros la parte que no cubre la ayuda y pagarla poco a poco.",
@@ -98,7 +98,7 @@ const TX = {
     faq: [
       ["¿Tiene algún coste la financiación?", "No. Es sin intereses: pagas lo mismo que pagarías al contado, repartido en cuotas mensuales."],
       ["¿En cuántos meses lo puedo pagar?", "Hasta 12 meses. El número de cuotas lo acordamos contigo al preparar el presupuesto."],
-      ["¿Tengo que ir al banco?", "No. La financiación es directa con Altitud Digital."],
+      ["¿Cómo se paga?", "Todo queda por contrato y las cuotas se cobran cada mes por giro bancario en la cuenta de tu empresa. No tienes que pedir ningún préstamo: la financiación es directa con Altitud Digital."],
       ["¿Puedo financiar servicios mensuales como las redes sociales?", "Los servicios mensuales ya se pagan mes a mes. La financiación es para proyectos con un importe inicial, como una web, una tienda o un CRM."],
     ] as [string, string][],
   },
