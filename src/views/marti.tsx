@@ -146,8 +146,10 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
           <figure className="relative overflow-hidden rounded-[2rem] bg-[#0b1424] p-8 text-white md:p-14">
             <span aria-hidden="true" className="absolute right-8 top-2 text-[9rem] font-serif leading-none text-accent-lime/20 md:right-12 md:text-[12rem]">“</span>
             <p className="relative text-xs font-semibold uppercase tracking-[0.3em] text-accent-lime">{lang === "ca" ? "Recomanació a LinkedIn" : "Recomendación en LinkedIn"}</p>
-            <blockquote lang="es" className="relative mt-6 max-w-4xl text-[1.35rem] font-light leading-relaxed md:text-[1.75rem]">
-              “He conocido a Martí recientemente. Me ha gustado muchísimo su actitud con el cliente, con el proyecto, y me ha impresionado muchísimo más su trabajo. Escucha inteligente, aporta, propone con fundamento, y arriesga.”
+            <blockquote lang={lang} className="relative mt-6 max-w-4xl text-[1.35rem] font-light leading-relaxed md:text-[1.75rem]">
+              {lang === "ca"
+                ? "“He conegut el Martí fa poc. M'ha agradat moltíssim la seva actitud amb el client i amb el projecte, i encara m'ha impressionat més la seva feina. Escolta amb intel·ligència, aporta, proposa amb fonament i arrisca.”"
+                : "“He conocido a Martí recientemente. Me ha gustado muchísimo su actitud con el cliente, con el proyecto, y me ha impresionado muchísimo más su trabajo. Escucha inteligente, aporta, propone con fundamento, y arriesga.”"}
             </blockquote>
             <figcaption className="relative mt-8">
               <span className="block font-semibold">Jordi Paris Fernández</span>

@@ -19,6 +19,7 @@ import { homeContent, preloaderContent, type HomeContent } from "@/data/mocks/ho
 import { Preloader } from "@/components/common/preloader";
 import { RobotProvider, RobotView } from "@/components/common/robot-view";
 import { getI18n } from "@/i18n/server";
+import { HomeReferent } from "@/views/home-referent";
 
 export interface HomeViewProps {
   content?: HomeContent;
@@ -47,6 +48,7 @@ export const HomeView = ({ content = homeContent, robot = false }: HomeViewProps
       <Method content={T(methodContent)} />
       <Agencia360 />
       <Team content={team} />
+      <HomeReferent />
       <HomeFaq />
       <div className="relative">
         <ContactForm content={T(contactContent)} />
