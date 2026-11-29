@@ -25,7 +25,7 @@ const TX = {
     punts: [
       ["0% d'interessos", "Pagues el mateix preu que al comptat, repartit en quotes."],
       ["Tot per contracte", "Signem un contracte amb l'import, les quotes i les dates: sense sorpreses per a ningú."],
-      ["Fins a 12 mesos", "Tries entre 2 i 12 quotes mensuals, segons el projecte i el teu flux de caixa."],
+      ["Fins a 12 mesos", "Tries entre 3 i 12 quotes mensuals, segons el projecte i el teu flux de caixa."],
       ["Gir bancari", "Les quotes es cobren cada mes per gir bancari al teu compte, sense haver de recordar-te'n."],
     ] as [string, string][],
     queH: "Què pots finançar",
@@ -48,11 +48,23 @@ const TX = {
     pdeP: "Els ajuts del Programa de Digitalització d'Empreses cobreixen entre el 30% i el 50% de solucions com la web, el SEO o la IA. Pots finançar amb nosaltres la part que no cobreix l'ajut i pagar-la poc a poc.",
     pdeLink: "Veure els ajuts PDE",
     pdeHref: "/ajuts-pde",
+    condH: "Condicions",
+    cond: [
+      "Per a projectes a partir de 600 € (IVA/IGI no inclòs).",
+      "De 3 a 12 quotes mensuals iguals, sense interessos ni comissions d'obertura.",
+      "La primera quota es paga en signar el contracte i les següents per gir bancari el dia 5 de cada mes.",
+      "Contracte de finançament signat per les dues parts, amb l'import, el calendari de quotes i les dades bancàries.",
+      "Pots avançar el pagament quan vulguis, sense cap penalització.",
+      "Per a empreses i autònoms amb activitat a Andorra. La concessió està subjecta a la nostra aprovació.",
+      "La propietat del projecte (dominis, codi, accessos) es transfereix en completar el pagament.",
+    ],
     faqH: "Preguntes freqüents",
     faq: [
       ["Té algun cost el finançament?", "No. És sense interessos: pagues el mateix que pagaries al comptat, repartit en quotes mensuals."],
-      ["En quants mesos ho puc pagar?", "Fins a 12 mesos. El nombre de quotes l'acordem amb tu en preparar el pressupost."],
+      ["En quants mesos ho puc pagar?", "De 3 a 12 mesos, en quotes iguals. Ho acordem amb tu en preparar el pressupost."],
       ["Com es paga?", "Tot queda per contracte i les quotes es cobren cada mes per gir bancari al compte de la teva empresa. No has de demanar cap préstec: el finançament és directe amb Altitud Digital."],
+      ["Hi ha import mínim?", "Sí, el finançament és per a projectes a partir de 600 €."],
+      ["Puc pagar abans d'hora?", "Sí, pots avançar quotes o liquidar l'import pendent quan vulguis, sense penalització."],
       ["Puc finançar serveis mensuals com les xarxes socials?", "Els serveis mensuals ja es paguen mes a mes. El finançament és per a projectes amb un import inicial, com una web, una botiga o un CRM."],
     ] as [string, string][],
   },
@@ -71,7 +83,7 @@ const TX = {
     punts: [
       ["0% de intereses", "Pagas el mismo precio que al contado, repartido en cuotas."],
       ["Todo por contrato", "Firmamos un contrato con el importe, las cuotas y las fechas: sin sorpresas para nadie."],
-      ["Hasta 12 meses", "Eliges entre 2 y 12 cuotas mensuales, según el proyecto y tu flujo de caja."],
+      ["Hasta 12 meses", "Eliges entre 3 y 12 cuotas mensuales, según el proyecto y tu flujo de caja."],
       ["Giro bancario", "Las cuotas se cobran cada mes por giro bancario en tu cuenta, sin tener que acordarte."],
     ] as [string, string][],
     queH: "Qué puedes financiar",
@@ -94,11 +106,23 @@ const TX = {
     pdeP: "Las ayudas del Programa de Digitalització d'Empreses cubren entre el 30% y el 50% de soluciones como la web, el SEO o la IA. Puedes financiar con nosotros la parte que no cubre la ayuda y pagarla poco a poco.",
     pdeLink: "Ver las ayudas PDE",
     pdeHref: "/es/ayudas-pde-andorra",
+    condH: "Condiciones",
+    cond: [
+      "Para proyectos a partir de 600 € (IVA/IGI no incluido).",
+      "De 3 a 12 cuotas mensuales iguales, sin intereses ni comisiones de apertura.",
+      "La primera cuota se paga al firmar el contrato y las siguientes por giro bancario el día 5 de cada mes.",
+      "Contrato de financiación firmado por ambas partes, con el importe, el calendario de cuotas y los datos bancarios.",
+      "Puedes adelantar el pago cuando quieras, sin ninguna penalización.",
+      "Para empresas y autónomos con actividad en Andorra. La concesión está sujeta a nuestra aprobación.",
+      "La propiedad del proyecto (dominios, código, accesos) se transfiere al completar el pago.",
+    ],
     faqH: "Preguntas frecuentes",
     faq: [
       ["¿Tiene algún coste la financiación?", "No. Es sin intereses: pagas lo mismo que pagarías al contado, repartido en cuotas mensuales."],
-      ["¿En cuántos meses lo puedo pagar?", "Hasta 12 meses. El número de cuotas lo acordamos contigo al preparar el presupuesto."],
+      ["¿En cuántos meses lo puedo pagar?", "De 3 a 12 meses, en cuotas iguales. Lo acordamos contigo al preparar el presupuesto."],
       ["¿Cómo se paga?", "Todo queda por contrato y las cuotas se cobran cada mes por giro bancario en la cuenta de tu empresa. No tienes que pedir ningún préstamo: la financiación es directa con Altitud Digital."],
+      ["¿Hay importe mínimo?", "Sí, la financiación es para proyectos a partir de 600 €."],
+      ["¿Puedo pagar antes?", "Sí, puedes adelantar cuotas o liquidar el importe pendiente cuando quieras, sin penalización."],
       ["¿Puedo financiar servicios mensuales como las redes sociales?", "Los servicios mensuales ya se pagan mes a mes. La financiación es para proyectos con un importe inicial, como una web, una tienda o un CRM."],
     ] as [string, string][],
   },
@@ -188,6 +212,18 @@ export const FinancaPage = ({ lang = "ca" }: { lang?: L }) => {
               {x.pdeLink} →
             </Link>
           </div>
+        </section>
+
+        <section className="mx-auto max-w-4xl px-6 pb-16 md:px-10">
+          <h2 className="text-[1.75rem] font-light tracking-tight md:text-[2.25rem]">{x.condH}</h2>
+          <ul className="mt-6 space-y-3 rounded-3xl border border-black/[0.08] p-8">
+            {x.cond.map((c) => (
+              <li key={c} className="flex gap-3 text-[15px] leading-relaxed text-black/70">
+                <span aria-hidden="true" className="mt-[0.1em] text-[#2f5bff]">✓</span>
+                {c}
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="mx-auto max-w-4xl px-6 pb-24 md:px-10">
