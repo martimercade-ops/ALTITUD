@@ -6,7 +6,7 @@ type M = Record<LangAlt, { title: string; description: string }>;
 export const META: Record<"/" | "/serveis" | "/equip" | "/parlem", M> = {
   "/": {
     es: {
-      title: "Agencia de marketing en Andorra: digital, online y redes | Altitud Digital",
+      title: "Agencia de marketing digital en Andorra | Altitud Digital",
       description:
         "Somos tu agencia de marketing digital en Andorra: diseño web, SEO, redes sociales, publicidad, IA y CRM a medida. Más de 100 empresas de todas las parroquias confían en nosotros. 4,9★ en Google.",
     },
