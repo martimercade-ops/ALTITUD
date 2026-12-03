@@ -119,6 +119,10 @@ export const db = async (): Promise<Pool> => {
       charset: "utf8mb4",
       timezone: "Z",
       dateStrings: true,
+      // mysql2 ≥ 3.26 no demana la clau pública del servidor sense TLS. La base de dades
+      // és al mateix servidor (127.0.0.1), així que ningú pot interceptar la connexió:
+      // ho permetem perquè el panell no es quedi sense accés després d'un reinici de MySQL.
+      allowPublicKeyRetrieval: true,
     });
     // Tot en UTC (CURRENT_TIMESTAMP inclòs), es mostra en hora d'Andorra al navegador
     pool.on("connection", (c) => {
