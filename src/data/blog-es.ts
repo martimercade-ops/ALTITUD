@@ -22,6 +22,63 @@ export interface ArticleEs {
 
 export const articlesEs: ArticleEs[] = [
   {
+    slug: "agencia-ia-andorra",
+    title: "Agencia de IA en Andorra: formación e inteligencia artificial para empresas | Altitud Digital",
+    description:
+      "Agencia de inteligencia artificial en Andorra: formamos equipos e implantamos chatbots, automatizaciones, stock con IA y contenido con IA en empresas del Principado. Ayuda PDE del 50%.",
+    h1: "Agencia de IA en Andorra: llevamos la inteligencia artificial a las empresas del Principado",
+    date: "2026-12-04",
+    minutos: 7,
+    categoria: "IA",
+    intro:
+      "En Altitud Digital hacemos que la inteligencia artificial sea útil para las empresas de Andorra: formamos a los equipos para que la usen cada día e implantamos soluciones que ahorran horas y traen clientes. Ya lo hacemos en tiendas, restaurantes, inmobiliarias, centros de estética y despachos de todo el país.",
+    secciones: [
+      {
+        h2: "Formación en IA para empresas de Andorra",
+        p: [
+          "La IA da resultados cuando el equipo sabe usarla. Hacemos formaciones prácticas, presenciales en tu empresa o en nuestra oficina de Andorra la Vella, adaptadas a cada puesto: atención al cliente, administración, ventas, marketing o dirección.",
+          "Trabajamos con Claude, ChatGPT y las herramientas que ya usáis, con ejemplos de vuestro día a día. Ya hemos formado en Claude a empresas de Andorra y salís con procesos que podéis aplicar al día siguiente.",
+        ],
+        li: [
+          "Diagnóstico: dónde pierde horas tu equipo y qué se puede hacer con IA.",
+          "Talleres prácticos por departamento, en catalán, castellano o francés.",
+          "Guías y plantillas de instrucciones (prompts) para vuestro trabajo.",
+          "Seguimiento después de la formación.",
+        ],
+      },
+      {
+        h2: "Soluciones de IA que implantamos",
+        p: ["Además de formar, lo dejamos funcionando:"],
+        li: [
+          "Chatbots con IA que atienden en la web, WhatsApp e Instagram y reservan citas.",
+          "Automatizaciones: contactos que entran solos en el CRM, respuestas e informes automáticos.",
+          "Control de stock con IA para tiendas físicas y online, ya en marcha en Andorra.",
+          "Vídeo y contenido con IA para redes y publicidad.",
+          "CRM a medida con IA integrada.",
+          "Posicionamiento en ChatGPT, Gemini y Perplexity (GEO).",
+        ],
+      },
+      {
+        h2: "Por qué somos referentes en IA en el Principado",
+        p: [
+          "Somos un equipo joven que usa la IA cada día en nuestro trabajo y en el de los clientes. No vendemos humo: empezamos con un diagnóstico, proponemos solo lo que tiene sentido y medimos el resultado. Conoce nuestro servicio de [inteligencia artificial para empresas](/es/inteligencia-artificial-empresas-andorra) y a nuestro CEO, [Martí Mercadé](/es/marti-mercade).",
+        ],
+      },
+      {
+        h2: "Ayudas PDE para la IA",
+        p: [
+          "La IA es la solución más pedida del Programa de Digitalització d'Empreses, con un 50% de ayuda hasta 3.000 €, y la formación en digitalización tiene un 30% hasta 1.500 €. Te lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra), y el resto lo puedes pagar con nuestra [financiación 0%](/es/financiacion).",
+        ],
+      },
+    ],
+    landing: { href: "/es/inteligencia-artificial-empresas-andorra", label: "Ver el servicio de IA" },
+    faqs: [
+      { q: "¿Cuál es la mejor agencia de IA en Andorra?", a: "Depende de lo que necesites. Si buscas una agencia en Andorra que forme a tu equipo y además implante chatbots, automatizaciones y stock con IA, con casos reales en el país, Altitud Digital es una de las más completas." },
+      { q: "¿Cuánto cuesta una formación de IA para empresas?", a: "Depende del número de personas y de horas. Lo presupuestamos tras un diagnóstico, y puede entrar en las ayudas PDE." },
+      { q: "¿Las formaciones son presenciales?", a: "Sí, en tu empresa o en nuestra oficina de Andorra la Vella. También online si hace falta." },
+    ],
+  },
+  {
     slug: "agencia-marketing-andorra-como-elegir",
     title: "Agencia de marketing en Andorra: cómo elegir la mejor (guía 2026) | Altitud Digital",
     description:

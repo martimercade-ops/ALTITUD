@@ -82,6 +82,7 @@ export const footerContent: FooterContent = {
       { label: "Blog", href: "/blog" },
       { label: "Finançament 0%", href: "/financament" },
       { label: "Màrqueting de continguts", href: "/marqueting-de-continguts-andorra" },
+      { label: "Agència d'IA", href: "/agencia-ia-andorra" },
       { label: "Parlem", href: "/parlem" },
     ],
   },

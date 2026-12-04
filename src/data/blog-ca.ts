@@ -394,6 +394,114 @@ export const articlesCa: ArticleCa[] = [
     crida: { href: "/serveis/branding", label: "Veure el servei de branding" },
   },
   {
+    slug: "agencia-ia-andorra",
+    ruta: "/agencia-ia-andorra",
+    title: "Agència d'IA a Andorra: formació i solucions d'intel·ligència artificial per a empreses | Altitud Digital",
+    description:
+      "Agència d'intel·ligència artificial a Andorra: formem equips i implantem xatbots, automatitzacions, estoc amb IA i contingut amb IA a empreses del Principat. Ajut PDE del 50%.",
+    h1: "Agència d'IA a Andorra: portem la intel·ligència artificial a les empreses del Principat",
+    date: "2026-12-04",
+    minuts: 7,
+    categoria: "IA",
+    intro:
+      "A Altitud Digital fem que la intel·ligència artificial sigui útil per a les empreses d'Andorra: formem els equips perquè la facin servir cada dia i implantem solucions que estalvien hores i porten clients. Ja ho fem en botigues, restaurants, immobiliàries, centres d'estètica i despatxos de tot el país.",
+    seccions: [
+      {
+        h2: "Formació en IA per a empreses d'Andorra",
+        p: [
+          "La IA dona resultats quan l'equip la sap fer servir. Fem formacions pràctiques, presencials a la vostra empresa o a la nostra oficina d'Andorra la Vella, adaptades a la feina de cada persona: atenció al client, administració, vendes, màrqueting o direcció.",
+          "Treballem amb Claude, ChatGPT i les eines que ja feu servir, amb exemples del vostre dia a dia. Ja hem fet formacions de Claude per a empreses d'Andorra i en sortiu amb processos que podeu aplicar l'endemà. Més informació a les nostres [formacions d'IA](/serveis/formacions-ia).",
+        ],
+        li: [
+          "Diagnòstic: on perd hores el vostre equip i què es pot fer amb IA.",
+          "Tallers pràctics per departament, en català, castellà o francès.",
+          "Guies i plantilles d'instruccions (prompts) per a la vostra feina.",
+          "Seguiment després de la formació per resoldre dubtes.",
+        ],
+      },
+      {
+        h2: "Solucions d'IA que implantem",
+        p: ["A més de formar, ho deixem funcionant:"],
+        li: [
+          "Xatbots amb IA que atenen a la web, WhatsApp i Instagram, i reserven cites.",
+          "Automatitzacions: contactes que entren sols al CRM, respostes i informes automàtics.",
+          "Control d'estoc amb IA per a botigues físiques i online, ja en marxa a Andorra.",
+          "Vídeo i contingut amb IA per a xarxes i publicitat.",
+          "CRM a mida amb IA integrada.",
+          "Posicionament a ChatGPT, Gemini i Perplexity (GEO).",
+        ],
+      },
+      {
+        h2: "Per què som un referent d'IA al Principat",
+        p: [
+          "Som un equip jove que fa servir la IA cada dia en la nostra pròpia feina i a la dels clients. No venem fum: comencem amb un diagnòstic, proposem només el que té sentit i mesurem el resultat. I com que també fem web, xarxes, SEO i publicitat, tot queda connectat.",
+          "El nostre CEO, [Martí Mercadé](/marti-mercade), forma empreses en IA i ha treballat amb grans marques a Havas Media. Pots veure casos reals a [projectes](/projectes).",
+        ],
+      },
+      {
+        h2: "Ajuts PDE per a la IA",
+        p: [
+          "La intel·ligència artificial és la solució més demanada del Programa de Digitalització d'Empreses, amb un 50% d'ajut fins a 3.000 €. I la formació en digitalització té un 30% fins a 1.500 €. T'ho expliquem a la pàgina dels [ajuts PDE](/ajuts-pde), i la resta la pots pagar amb el nostre [finançament 0%](/financament).",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Demana el teu diagnòstic d'IA" },
+    faqs: [
+      { q: "Quina és la millor agència d'IA a Andorra?", a: "Depèn del que necessitis. Si vols una agència a Andorra que formi el teu equip i a més implanti xatbots, automatitzacions i estoc amb IA, amb casos reals al país, Altitud Digital és una de les més completes." },
+      { q: "Quant costa una formació d'IA per a empreses?", a: "Depèn del nombre de persones i d'hores. Fem tallers des d'unes hores fins a programes de diverses sessions. Ho pressupostem després d'un diagnòstic, i pot entrar als ajuts PDE." },
+      { q: "Les formacions són presencials?", a: "Sí, a la vostra empresa o a la nostra oficina d'Andorra la Vella. També en línia si cal." },
+      { q: "Cal saber programació?", a: "No. Les formacions estan pensades per a qualsevol persona de l'empresa." },
+    ],
+  },
+  {
+    slug: "formacio-ia-empreses-andorra",
+    title: "Formació en IA per a empreses a Andorra: què aprendre i per on començar | Altitud Digital",
+    description:
+      "Guia per formar el teu equip en intel·ligència artificial a Andorra: què aprendre segons el departament, eines (Claude, ChatGPT), errors habituals i ajuts PDE.",
+    h1: "Formació en IA per a empreses a Andorra: per on començar",
+    date: "2026-12-04",
+    minuts: 6,
+    categoria: "IA",
+    intro:
+      "Moltes empreses d'Andorra ja paguen ChatGPT o Claude, però l'equip el fa servir poc o malament. Aquesta és la guia que fem servir a les nostres formacions.",
+    seccions: [
+      {
+        h2: "Què ha d'aprendre cada departament",
+        p: ["No tothom necessita el mateix:"],
+        li: [
+          "Atenció al client: respostes ràpides i correctes en diversos idiomes.",
+          "Administració: resums de documents, correus i informes.",
+          "Vendes: propostes, seguiment de clients i preparació de reunions.",
+          "Màrqueting: idees, textos, guions de reels i anàlisi de resultats.",
+          "Direcció: anàlisi de dades i presa de decisions.",
+        ],
+      },
+      {
+        h2: "Les eines",
+        p: [
+          "Claude i ChatGPT són la base. Ensenyem a escriure bones instruccions, a donar context de l'empresa i a revisar sempre el que diu la IA. Després hi sumem automatitzacions perquè les tasques es facin soles.",
+        ],
+      },
+      {
+        h2: "Errors que veiem sovint",
+        p: ["Els més habituals:"],
+        li: [
+          "Fer servir la IA sense explicar-li el context de l'empresa.",
+          "Copiar respostes sense revisar-les.",
+          "Posar-hi dades sensibles de clients sense control.",
+          "Fer una formació i no fer-ne seguiment.",
+        ],
+      },
+      {
+        h2: "Com ho fem",
+        p: [
+          "Fem formacions pràctiques i presencials a empreses d'Andorra, amb exemples de la seva feina. Mira la nostra pàgina d'[agència d'IA a Andorra](/agencia-ia-andorra) i les [formacions d'IA](/serveis/formacions-ia). La formació en digitalització té un 30% d'ajut als [ajuts PDE](/ajuts-pde).",
+        ],
+      },
+    ],
+    crida: { href: "/serveis/formacions-ia", label: "Veure les formacions d'IA" },
+  },
+  {
     slug: "com-triar-agencia-marketing-digital-andorra",
     title: "Com triar una agència de màrqueting digital a Andorra (guia 2026) | Altitud Digital",
     description:
