@@ -16,6 +16,7 @@ const BASE: Record<string, Partial<Record<LangAlt, string>>> = {
   "/marti-mercade": { es: "/es/marti-mercade" },
   "/financament": { es: "/es/financiacion" },
   "/agencia-ia-andorra": { es: "/es/blog/agencia-ia-andorra" },
+  "/botigues-online-andorra": { es: "/es/tienda-online-andorra" },
 };
 
 /** Serveis que en castellà tenen pàgina pròpia per a cerques locals */

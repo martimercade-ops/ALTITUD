@@ -394,6 +394,62 @@ export const articlesCa: ArticleCa[] = [
     crida: { href: "/serveis/branding", label: "Veure el servei de branding" },
   },
   {
+    slug: "botigues-online-andorra",
+    ruta: "/botigues-online-andorra",
+    title: "Botigues online a Andorra: especialistes en Shopify, WooCommerce i PrestaShop | Altitud Digital",
+    description:
+      "Creem botigues online per a empreses d'Andorra: especialistes en Shopify, WooCommerce i PrestaShop. Pagaments, enviaments, estoc amb IA, SEO i manteniment. Ajuts PDE i finançament 0%.",
+    h1: "Botigues online a Andorra: especialistes en Shopify, WooCommerce i PrestaShop",
+    date: "2026-12-04",
+    minuts: 6,
+    categoria: "E-commerce",
+    intro:
+      "Creem, migrem i fem créixer botigues online d'empreses d'Andorra. Triem amb tu la plataforma que millor encaixa, la deixem a punt per vendre i després t'ajudem a portar-hi vendes amb SEO, publicitat i xarxes.",
+    seccions: [
+      {
+        h2: "Shopify, WooCommerce o PrestaShop: quina et convé",
+        p: ["No ens casem amb cap plataforma. Et recomanem la que et va bé segons el catàleg, el pressupost i qui la gestionarà:"],
+        li: [
+          "Shopify: senzilla i ràpida, ideal per començar a vendre sense preocupar-te del servidor.",
+          "WooCommerce: la botiga dins de WordPress, flexible, sense quotes per venda i amb molt bon SEO.",
+          "PrestaShop: per a catàlegs grans i molts productes amb variants. També millorem i mantenim botigues PrestaShop que ja funcionen.",
+        ],
+      },
+      {
+        h2: "Què inclou una botiga online feta per nosaltres",
+        p: ["Una botiga llesta per vendre des del primer dia:"],
+        li: [
+          "Disseny a mida, pensat per al mòbil i per convertir.",
+          "Pagaments amb targeta i Bizum, enviaments a Andorra, Espanya i França, IGI i IVA ben configurats.",
+          "Control d'estoc amb IA entre la botiga física i l'online.",
+          "Xatbot amb IA que respon i ven 24 hores.",
+          "SEO, velocitat i analítica configurats abans de publicar.",
+          "Migracions entre plataformes sense perdre productes ni posicions a Google.",
+          "Manteniment, seguretat i còpies de seguretat.",
+        ],
+      },
+      {
+        h2: "Per què som especialistes en e-commerce a Andorra",
+        p: [
+          "Hem fet i mantenim botigues online de joieries com Espai d'Or, farmàcies com Farmàcia Guitart i comerços de tot el país, i hem implantat xatbots amb IA a moltes botigues. Coneixem el que té de particular vendre des d'Andorra: enviaments, duanes, IGI i idiomes.",
+          "I com que també fem SEO, Google Ads, Meta Ads, Bing Ads i email marketing, la botiga no es queda sola un cop publicada. Mira el servei de [web i e-commerce](/serveis/web-ecommerce) i els nostres [projectes](/projectes).",
+        ],
+      },
+      {
+        h2: "Ajuts PDE i finançament",
+        p: [
+          "Les botigues online entren als [ajuts PDE](/ajuts-pde) del Govern, i la resta la pots pagar amb el nostre [finançament 0%](/financament) fins a 12 mesos.",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Parlem de la teva botiga online" },
+    faqs: [
+      { q: "Shopify, WooCommerce o PrestaShop: quina és millor?", a: "Depèn del negoci. Shopify per senzillesa, WooCommerce si ja tens WordPress o vols molt de contingut i SEO, PrestaShop per a catàlegs grans. T'ho recomanem després de veure el teu cas." },
+      { q: "Quant costa una botiga online a Andorra?", a: "Depèn del nombre de productes, els idiomes i les integracions. Et donem un pressupost tancat després d'una primera reunió gratuïta, i pot entrar als ajuts PDE." },
+      { q: "Podeu millorar una botiga que ja tinc?", a: "Sí. Revisem botigues Shopify, WooCommerce i PrestaShop existents: velocitat, SEO, conversió, seguretat i manteniment." },
+    ],
+  },
+  {
     slug: "agencia-ia-andorra",
     ruta: "/agencia-ia-andorra",
     title: "Agència d'IA a Andorra: formació i solucions d'intel·ligència artificial per a empreses | Altitud Digital",
@@ -621,6 +677,7 @@ export const articlesCa: ArticleCa[] = [
     ],
     crida: { href: "/serveis/seo-sem", label: "Veure el servei de SEO" },
     faqs: [
+      { q: "Quin és el millor SEO a Andorra?", a: "El que et demostra resultats reals a Andorra, treballa diversos idiomes i el SEO local, i et dona accés a les teves dades. Et proposem una auditoria gratuïta perquè ho comprovis." },
       { q: "Quant costa el SEO a Andorra?", a: "Depèn del sector i de la competència. Hi ha projectes puntuals d'optimització i serveis mensuals. Fem un diagnòstic gratuït abans de pressupostar." },
       { q: "El SEO entra als ajuts PDE?", a: "Sí, el posicionament web (SEO i SEM) és una de les solucions del PDE, amb un 30% d'ajut fins a 500 €." },
     ],

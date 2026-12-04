@@ -189,6 +189,7 @@ export const HOME: Entrades = {
   "Mapa del lloc": ["Mapa del sitio", "Plan du site", "Sitemap"],
   "Ajuts PDE": ["Ayudas PDE", "Aides PDE", "PDE grants"],
   "Finançament 0%": ["Financiación 0%", "Financement 0 %", "0% financing"],
+  "Botigues online": ["Tiendas online", "Boutiques en ligne", "Online stores"],
   "Agència d'IA": ["Agencia de IA", "Agence IA", "AI agency"],
   "Màrqueting de continguts": ["Marketing de contenidos", "Marketing de contenu", "Content marketing"],
   "Contacte": ["Contacto", "Contact", "Contact"],

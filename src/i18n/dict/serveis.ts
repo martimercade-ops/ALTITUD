@@ -66,7 +66,7 @@ export const SERVEIS: Entrades = {
   "Webs corporatives": ["Webs corporativas", "Sites vitrines", "Company websites"],
   "Una imatge professional que transmet confiança des del primer clic.": ["Una imagen profesional que transmite confianza desde el primer clic.", "Une image professionnelle qui inspire confiance dès le premier clic.", "A professional image that builds trust from the first click."],
   "Botigues online": ["Tiendas online", "Boutiques en ligne", "Online shops"],
-  "E-commerce preparat per vendre, amb pagaments i gestió d'estoc.": ["E-commerce preparado para vender, con pagos y gestión de stock.", "Un e-commerce prêt à vendre, avec paiements et gestion des stocks.", "E-commerce ready to sell, with payments and stock management."],
+  "Especialistes en Shopify, WooCommerce i PrestaShop: e-commerce preparat per vendre, amb pagaments i gestió d'estoc.": ["Especialistas en Shopify, WooCommerce y PrestaShop: e-commerce preparado para vender, con pagos y gestión de stock.", "Spécialistes de Shopify, WooCommerce et PrestaShop : un e-commerce prêt à vendre, avec paiements et gestion des stocks.", "Shopify, WooCommerce and PrestaShop specialists: e-commerce ready to sell, with payments and stock management."],
   "Disseny a mida": ["Diseño a medida", "Design sur mesure", "Custom design"],
   "Res de plantilles genèriques: cada web reflecteix la teva marca.": ["Nada de plantillas genéricas: cada web refleja tu marca.", "Pas de modèles génériques : chaque site reflète votre marque.", "No generic templates: every website reflects your brand."],
   "Optimització i velocitat": ["Optimización y velocidad", "Optimisation et vitesse", "Speed & optimisation"],

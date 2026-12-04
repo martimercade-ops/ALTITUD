@@ -37,7 +37,7 @@ export const landingsEs: LandingEs[] = [
     nom: "Agencia SEO",
     title: "Agencia SEO en Andorra: posicionamiento web, SEO local y GEO | Altitud Digital",
     description:
-      "Posicionamiento SEO en Andorra: auditoría, SEO técnico, contenidos, Google Maps y posicionamiento en IA (GEO) para que tu empresa salga arriba. Agencia SEO en Andorra la Vella.",
+      "El mejor SEO en Andorra para tu empresa: auditoría, SEO técnico, contenidos, Google Maps y posicionamiento en IA (GEO) para salir arriba. Agencia SEO en Andorra la Vella.",
     eyebrow: "SEO · Posicionamiento en Google",
     h1: "Agencia SEO y posicionamiento web en Andorra.",
     intro:
@@ -65,6 +65,7 @@ export const landingsEs: LandingEs[] = [
     },
     projectes: ["espai-dor", "auro-jardiners", "henkan"],
     faqs: [
+      { q: "¿Cuál es la mejor agencia SEO en Andorra?", a: "La que te enseña resultados reales en Andorra y te da acceso a tus datos. Nosotros posicionamos webs de clientes del país en Google y en las respuestas con IA, en varios idiomas, y te lo explicamos cada mes con Search Console. Te invitamos a comprobarlo con una auditoría gratuita." },
       { q: "¿Cuánto tarda el SEO en dar resultados?", a: "Las mejoras técnicas suelen notarse en pocas semanas. Para posicionarse de forma estable en búsquedas competidas hay que contar con 3 a 6 meses de trabajo constante." },
       { q: "¿Qué diferencia hay entre SEO y SEM?", a: "El SEO trabaja los resultados orgánicos de Google, que no se pagan por clic. El SEM son los anuncios de Google Ads: resultados inmediatos mientras inviertes. Lo ideal suele ser combinarlos." },
       { q: "¿Hacéis SEO en catalán, castellano y francés?", a: "Sí. En Andorra es habitual que los clientes busquen en varios idiomas, así que planteamos el SEO según los idiomas de tu público." },
@@ -109,6 +110,44 @@ export const landingsEs: LandingEs[] = [
       { q: "¿Cuánto se tarda en hacer una web?", a: "Una web corporativa suele estar lista en 4 a 8 semanas. Una tienda online o una web con desarrollos a medida puede llevar algo más." },
       { q: "¿Podré modificar la web yo mismo?", a: "Sí. Te formamos para que puedas cambiar textos, fotos, productos o noticias sin depender de nadie." },
       { q: "¿Se puede pagar con las ayudas PDE?", a: "Sí, el diseño web y las tiendas online entran en el Programa de Digitalització d'Empreses del Govern, que cubre entre el 30% y el 50%." },
+    ],
+  },
+  {
+    slug: "tienda-online-andorra",
+    ca: "/botigues-online-andorra",
+    nom: "Tiendas online",
+    title: "Tienda online en Andorra: especialistas en Shopify, WooCommerce y PrestaShop | Altitud Digital",
+    description:
+      "Creamos tiendas online para empresas de Andorra: especialistas en Shopify, WooCommerce y PrestaShop. Pagos, envíos, stock con IA, SEO y mantenimiento. Ayudas PDE y financiación 0%.",
+    eyebrow: "E-commerce · Shopify · WooCommerce · PrestaShop",
+    h1: "Tiendas online en Andorra: especialistas en Shopify, WooCommerce y PrestaShop.",
+    intro:
+      "Creamos, migramos y hacemos crecer tiendas online de empresas de Andorra. Elegimos contigo la plataforma que mejor encaja (Shopify, WooCommerce o PrestaShop), la dejamos lista para vender con pagos, envíos y stock conectados, y después te ayudamos a traer ventas con SEO, publicidad y redes.",
+    image: `${A}/serveis/foto-web-ecommerce.jpg`,
+    imageAlt: "Tienda online en pantalla",
+    servei: "web-ecommerce",
+    incluye: [
+      { title: "Shopify", text: "Tiendas rápidas y fáciles de gestionar, ideales para empezar a vender sin preocuparte del servidor." },
+      { title: "WooCommerce", text: "Tu tienda dentro de WordPress, flexible y sin cuotas por venta, con blog y SEO muy potentes." },
+      { title: "PrestaShop", text: "Para catálogos grandes y muchas variantes de producto. También mejoramos y mantenemos tiendas PrestaShop existentes." },
+      { title: "Pagos y envíos", text: "Pasarela de pago, Bizum o tarjeta, envíos a Andorra, España y Francia, impuestos (IGI e IVA) bien configurados." },
+      { title: "Stock con IA y chatbot", text: "Control de stock automático entre tienda física y online, y chatbot con IA que responde y vende 24 horas." },
+      { title: "Migraciones y mantenimiento", text: "Pasamos tu tienda de una plataforma a otra sin perder productos ni posiciones en Google, y la mantenemos segura y actualizada." },
+    ],
+    porQue: {
+      title: "Por qué somos especialistas en e-commerce en Andorra",
+      paragraphs: [
+        "Hemos hecho y mantenemos tiendas online de joyerías como Espai d'Or, farmacias como Farmàcia Guitart y comercios de todo el país, y hemos implantado chatbots con IA en muchas tiendas online. Conocemos lo que tiene de particular vender desde Andorra: envíos, aduanas, IGI e idiomas.",
+        "No nos casamos con ninguna plataforma: te recomendamos la que te conviene según tu catálogo, tu presupuesto y quién la va a gestionar. Y como también hacemos SEO, Google Ads, Meta Ads y email marketing, la tienda no se queda sola después de publicarla.",
+        "Las tiendas online entran en las ayudas PDE del Govern, y el resto lo puedes pagar con nuestra financiación sin intereses hasta 12 meses.",
+      ],
+    },
+    projectes: ["espai-dor", "farmacia-guitart", "la-casa"],
+    faqs: [
+      { q: "¿Shopify, WooCommerce o PrestaShop: cuál me conviene?", a: "Shopify si quieres sencillez y no preocuparte del servidor; WooCommerce si ya tienes WordPress o quieres mucho contenido y SEO; PrestaShop para catálogos grandes. Te lo recomendamos después de ver tu negocio." },
+      { q: "¿Cuánto cuesta una tienda online en Andorra?", a: "Depende del número de productos, los idiomas y las integraciones. Te damos un presupuesto cerrado después de una primera reunión gratuita, y puede entrar en las ayudas PDE." },
+      { q: "¿Podéis mejorar una tienda que ya tengo?", a: "Sí. Revisamos tiendas Shopify, WooCommerce y PrestaShop existentes: velocidad, SEO, conversión, seguridad y mantenimiento." },
+      { q: "¿Se pueden hacer envíos desde Andorra a España y Francia?", a: "Sí. Configuramos los envíos, los impuestos y los textos legales para vender desde Andorra a la Unión Europea." },
     ],
   },
   {

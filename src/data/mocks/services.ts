@@ -117,7 +117,7 @@ export const services: Service[] = [
     image: `${A}/serveis/foto-web-ecommerce.jpg`,
     includes: [
       { title: "Webs corporatives", text: "Una imatge professional que transmet confiança des del primer clic." },
-      { title: "Botigues online", text: "E-commerce preparat per vendre, amb pagaments i gestió d'estoc." },
+      { title: "Botigues online", text: "Especialistes en Shopify, WooCommerce i PrestaShop: e-commerce preparat per vendre, amb pagaments i gestió d'estoc." },
       { title: "Disseny a mida", text: "Res de plantilles genèriques: cada web reflecteix la teva marca." },
       { title: "Optimització i velocitat", text: "Webs ràpides, adaptades al mòbil i preparades per al SEO." },
       { title: "Manteniment", text: "Actualitzacions, seguretat i canvis quan els necessitis." },

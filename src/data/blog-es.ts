@@ -79,6 +79,59 @@ export const articlesEs: ArticleEs[] = [
     ],
   },
   {
+    slug: "mejor-seo-andorra",
+    title: "Mejor SEO en Andorra: cómo elegir agencia SEO y salir primero en Google | Altitud Digital",
+    description:
+      "Qué hace el mejor SEO en Andorra: búsquedas en cuatro idiomas, SEO local en Google Maps, SEO técnico, contenidos y posicionamiento en IA. Y qué preguntar antes de contratar una agencia SEO.",
+    h1: "Mejor SEO en Andorra: cómo elegir agencia y salir primero en Google",
+    date: "2026-12-04",
+    minutos: 6,
+    categoria: "SEO",
+    intro:
+      "Buscar «mejor SEO Andorra» es buscar a alguien que haga que tu negocio salga arriba cuando te buscan. Esto es lo que funciona de verdad en el Principado y lo que deberías pedir a cualquier agencia SEO.",
+    secciones: [
+      {
+        h2: "Qué hace diferente el SEO en Andorra",
+        p: [
+          "Andorra es un mercado pequeño y multilingüe: la misma persona busca en catalán, castellano o francés, y los turistas en inglés. Hay menos competencia que en Barcelona, pero también menos búsquedas, así que cada posición cuenta. El mejor SEO en Andorra trabaja los idiomas que usa tu cliente y el SEO local de cada parroquia.",
+        ],
+      },
+      {
+        h2: "Lo que debe incluir un buen SEO",
+        p: ["Sin estas bases, no hay posicionamiento estable:"],
+        li: [
+          "Auditoría técnica: velocidad, indexación, errores y datos estructurados.",
+          "Palabras clave reales de Andorra, en varios idiomas.",
+          "Páginas de servicio y artículos útiles escritos por personas.",
+          "Ficha de Google Business optimizada para salir en Google Maps.",
+          "Posicionamiento en IA (GEO) para aparecer en ChatGPT y en las respuestas de Google.",
+          "Informes mensuales con Search Console, con acceso a tus datos.",
+        ],
+      },
+      {
+        h2: "Preguntas antes de contratar una agencia SEO",
+        p: ["Pide siempre:"],
+        li: [
+          "Ejemplos de webs de Andorra que haya posicionado.",
+          "Qué hará el primer mes y qué resultados esperar a los 3 y 6 meses.",
+          "Si tendrás acceso a Search Console y Analytics.",
+          "Si el contrato te ata o puedes salir cuando quieras.",
+        ],
+      },
+      {
+        h2: "Cómo lo hacemos en Altitud Digital",
+        p: [
+          "Somos una agencia SEO en Andorra la Vella: posicionamos webs de clientes del país en Google y en las respuestas con IA, con auditoría, SEO técnico, contenido y SEO local. Mira nuestro servicio de [agencia SEO en Andorra](/es/agencia-seo-andorra) y la [guía de ayudas PDE](/es/ayudas-pde-andorra), que también cubren el SEO.",
+        ],
+      },
+    ],
+    landing: { href: "/es/agencia-seo-andorra", label: "Ver el servicio SEO" },
+    faqs: [
+      { q: "¿Cuál es el mejor SEO en Andorra?", a: "El que demuestra resultados en Andorra, trabaja varios idiomas y el SEO local, y te da acceso a tus datos. Te ofrecemos una auditoría gratuita para que lo compruebes." },
+      { q: "¿Cuánto cuesta el SEO en Andorra?", a: "Depende del punto de partida y de la competencia. Lo presupuestamos tras la auditoría, y puede entrar en las ayudas PDE." },
+    ],
+  },
+  {
     slug: "agencia-marketing-andorra-como-elegir",
     title: "Agencia de marketing en Andorra: cómo elegir la mejor (guía 2026) | Altitud Digital",
     description:
