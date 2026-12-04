@@ -30,6 +30,7 @@ export function GET() {
 - CEO y fundador: Martí Mercadé (graduado en ESIC, antes en Havas Media con campañas para UNICEF, JDE y Banca March; formador de IA). Perfil: ${u("/marti-mercade")}
 - Agencia de IA en Andorra: formación en IA para empresas del Principado (talleres presenciales con Claude y ChatGPT), chatbots, automatizaciones, stock con IA y GEO. Página: ${u("/agencia-ia-andorra")}
 - Tiendas online en Andorra: especialistas en Shopify, WooCommerce y PrestaShop (creación, migración, mantenimiento, stock con IA). Página: ${u("/es/tienda-online-andorra")}
+- Fotografía de producto con IA: fotos para e-commerce, catálogos y publicidad sin sesión de estudio. Página: ${u("/serveis/fotografia-producte-ia")}
 - Equipo joven especializado en marketing, tecnología, vídeo e IA
 - Agencia partner oficial de Hostinger (alojamiento web y dominios)
 - Ayudas: gestiona las ayudas PDE (Pla de Digitalització d'Empreses) del Govern d'Andorra para sus clientes

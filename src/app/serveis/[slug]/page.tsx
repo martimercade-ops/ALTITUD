@@ -12,6 +12,7 @@ export function generateStaticParams() {
 
 /** Títols pensats per a les cerques reals de Google (Search Console) */
 const TITOLS: Record<string, string> = {
+  "fotografia-producte-ia": "Fotografia de producte amb IA a Andorra: fotos per a e-commerce i catàlegs | Altitud Digital",
   "seo-sem": "Agència SEO i SEM a Andorra: posicionament web i Google Ads | Altitud Digital",
   "web-ecommerce": "Disseny web a Andorra: pàgines web i botigues online a mida | Altitud Digital",
   audiovisual: "Producció audiovisual a Andorra: vídeo, pòdcast, YouTube i TikTok | Altitud Digital",

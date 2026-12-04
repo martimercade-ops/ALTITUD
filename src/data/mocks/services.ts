@@ -355,6 +355,28 @@ export const services: Service[] = [
     steps: STEPS_IA,
   },
   {
+    slug: "fotografia-producte-ia",
+    group: "ia",
+    name: "Fotografia de producte amb IA",
+    prefix: "Fotografia",
+    suffix: "de producte amb IA",
+    short: "Fotos de catàleg sense sessió d'estudi.",
+    headline: "Les fotos del teu producte, creades amb IA.",
+    intro:
+      "Creem fotografies de producte amb intel·ligència artificial per a botigues online, catàlegs i publicitat. A partir d'unes fotos senzilles del teu producte, el posem sobre fons nets o en escenes reals, amb llum i acabat professional i sense haver de muntar cap sessió d'estudi.",
+    image: `${A}/serveis/grandalla.jpg`,
+    includes: [
+      { title: "Fotos per a e-commerce", text: "Fons blanc o de color, totes iguals, a punt per a Shopify, WooCommerce, PrestaShop o Amazon." },
+      { title: "Escenes i ambients", text: "El teu producte en una cuina, un bany, una botiga o a la muntanya, sense moure'l de lloc." },
+      { title: "Variants de color i acabat", text: "Totes les versions d'un producte sense fotografiar-les una per una." },
+      { title: "Catàlegs i fullets", text: "Imatges coherents per a catàlegs en paper o digitals." },
+      { title: "Publicitat i xarxes", text: "Peces per a anuncis de Meta i Google i per a Instagram, en tots els formats." },
+      { title: "Revisió humana", text: "Cada imatge la revisa el nostre equip perquè el producte sigui fidel al real." },
+    ],
+    tools: ["Midjourney", "Photoshop", "Firefly", "Flux", "Lightroom"],
+    steps: STEPS_IA,
+  },
+  {
     slug: "chatbots-ia",
     group: "ia",
     name: "Chatbots amb IA",
