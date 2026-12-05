@@ -53,6 +53,14 @@ const RELEASE_AT = 0.35;
 
 const DECORATIVE_TEXT = "before:content-[attr(data-text)]";
 
+/** En mòbil (o amb estalvi de dades) no hi ha introducció: la web surt de seguida */
+const MOBIL = "(max-width: 767px)";
+const introLleugera = () => {
+  if (window.matchMedia(MOBIL).matches) return true;
+  const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  return Boolean(conn?.saveData);
+};
+
 const CARD_SLOT =
   "h-[16.25rem] w-[13.25rem] md:h-[22rem] md:w-[18rem] lg:h-[25rem] lg:w-[20.625rem]";
 
@@ -76,7 +84,7 @@ export const Preloader = ({
       vist = sessionStorage.getItem("altitud-intro") === "1";
       sessionStorage.setItem("altitud-intro", "1");
     } catch {}
-    if (!isRobotView() && !vist) return;
+    if (!isRobotView() && !vist && !introLleugera()) return;
     markHandoff();
     setGone(true);
   }, []);
@@ -234,6 +242,9 @@ export const Preloader = ({
   useEffect(() => {
     let cancelled = false;
     let handle = 0;
+
+    // En mòbil no es descarreguen per avançat totes les imatges: estalvia dades i bateria
+    if (introLleugera()) return;
 
     const begin = () => {
       if (cancelled) return;
@@ -544,7 +555,6 @@ const DeckCard = ({ src, tilt, shown, cleared }: DeckCardProps) => {
         src={src}
         alt=""
         fill
-        priority
         quality={85}
         sizes="(max-width: 767px) 60vw, 24vw"
         className="object-cover"

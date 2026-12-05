@@ -124,6 +124,7 @@ export const Hero = ({ content }: HeroProps) => {
     startWhen: preloaderDone,
   });
   const revealStyle = (i: number) => ({
+    ["--i" as string]: 30 + i * 8,
     opacity: rp.to((v) => revealProg(v, i)),
     transform: rp.to((v) => `translateY(${REVEAL_RISE * (1 - revealProg(v, i))}px)`),
     filter: rp.to((v) => `blur(${REVEAL_BLUR * (1 - revealProg(v, i))}px)`),
@@ -215,7 +216,7 @@ export const Hero = ({ content }: HeroProps) => {
                 <animated.li
                   key={s.label}
                   style={revealStyle(i)}
-                  className="border-l border-white pl-5 [will-change:transform,opacity]"
+                  className="border-l border-white pl-5 hero-lletra [will-change:transform,opacity]"
                 >
                   <span className="block text-[2.25rem] font-light leading-none sm:text-5xl">
                     {s.value}
@@ -231,19 +232,19 @@ export const Hero = ({ content }: HeroProps) => {
             <div className="max-w-lg">
               <animated.p
                 style={revealStyle(3)}
-                className="text-xl font-medium leading-snug lg:text-2xl [will-change:transform,opacity]"
+                className="text-xl font-medium leading-snug lg:text-2xl hero-lletra [will-change:transform,opacity]"
               >
                 {insightTitle}
               </animated.p>
               <animated.p
                 style={revealStyle(4)}
-                className="mt-4 hidden text-base leading-relaxed text-white/80 sm:block [will-change:transform,opacity]"
+                className="mt-4 hidden text-base leading-relaxed text-white/80 sm:block hero-lletra [will-change:transform,opacity]"
               >
                 {insightBody}
               </animated.p>
               <animated.div
                 style={revealStyle(5)}
-                className="mt-8 flex items-center gap-6 [will-change:transform,opacity]"
+                className="mt-8 flex items-center gap-6 hero-lletra [will-change:transform,opacity]"
               >
                 <a
                   href={cta.href}
