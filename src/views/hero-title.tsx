@@ -90,8 +90,10 @@ export const HeroTitle = ({ lines, className, as: Tag = "h1" }: HeroTitleProps) 
                 {word.map(({ ch, alpha, i }, ci) => (
                   <animated.span
                     key={ci}
-                    className="inline-block text-white [will-change:transform,opacity]"
+                    className="hero-lletra inline-block text-white [will-change:transform,opacity]"
                     style={{
+                      ["--a" as string]: alpha,
+                      ["--i" as string]: i,
                       opacity: p.to((v) => alpha * localProg(v, i)),
                       transform: p.to(
                         (v) => `translateY(${RISE * (1 - localProg(v, i))}px)`,

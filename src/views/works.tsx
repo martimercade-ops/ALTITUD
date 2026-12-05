@@ -130,7 +130,7 @@ export const Works = ({ content }: WorksProps) => {
                 src={item.image}
                 alt=""
                 fill
-                sizes="60vw"
+                sizes="240px"
                 quality={30}
                 className="object-cover blur-2xl"
               />
