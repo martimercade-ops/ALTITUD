@@ -48,7 +48,7 @@
     "@typescript-eslint/typescript-estree/minimatch": "^11.0.1",
     "**/zod": "4.6.7",
     "**/@typescript-eslint/**/minimatch": "^11.0.1",
-    "**/cross-spawn": "7.1.0",
+    "**/cross-spawn": "7.1.1",
     "**/flatted": "3.5.0"
   }
 }
