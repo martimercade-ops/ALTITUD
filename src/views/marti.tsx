@@ -96,6 +96,7 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
       jobTitle: x.rol,
       image: `${siteConfig.url}/assets/altitud/equip/marti.jpg`,
       email: "marti.mercade@altitudigital.com",
+      sameAs: ["https://www.linkedin.com/in/martimercade/"],
       worksFor: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: "Altitud Digital", url: siteConfig.url },
       alumniOf: { "@type": "CollegeOrUniversity", name: "ESIC Business & Marketing School" },
       knowsAbout: ["Màrqueting digital", "Màrqueting a Andorra", "Estratègia digital", "SEO", "Xarxes socials", "Google Ads", "Meta Ads", "Intel·ligència artificial", "CRM"],
@@ -120,6 +121,7 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href={x.ctaHref} className="rounded-full bg-[#0b1424] px-6 py-3 text-sm font-semibold text-white">{x.cta}</Link>
               <Link href={x.equipHref} className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">{x.equip}</Link>
+              <a href="https://www.linkedin.com/in/martimercade/" target="_blank" rel="me noopener" className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">LinkedIn ↗</a>
             </div>
           </div>
         </section>
