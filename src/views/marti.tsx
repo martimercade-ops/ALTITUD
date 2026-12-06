@@ -14,8 +14,8 @@ const TX = {
   ca: {
     ruta: "/marti-mercade",
     eyebrow: "CEO i fundador",
-    h1: "Martí Mercadé",
-    sub: "CEO i fundador d'Altitud Digital, agència de màrqueting digital a Andorra.",
+    h1: "Martí Mercadé Cuartero",
+    sub: "Expert en màrqueting digital a Andorra. CEO i fundador d'Altitud Digital.",
     intro:
       "Vaig fundar Altitud Digital amb una idea clara: que les empreses d'Andorra tinguessin al costat un equip jove, proper i al dia, capaç de fer-ho tot (web, xarxes, SEO, publicitat, vídeo, IA i CRM a mida) sense haver de buscar fora.",
     trajH: "Trajectòria",
@@ -34,16 +34,16 @@ const TX = {
     ctaHref: "/parlem",
     equip: "Coneix tot l'equip",
     equipHref: "/equip",
-    title: "Martí Mercadé, CEO i fundador d'Altitud Digital | Màrqueting digital a Andorra",
+    title: "Martí Mercadé Cuartero, expert en màrqueting digital a Andorra | CEO d'Altitud Digital",
     description:
-      "Martí Mercadé és el CEO i fundador d'Altitud Digital, agència de màrqueting digital a Andorra. Graduat a ESIC, ex-Havas Media (UNICEF, JDE, Banca March) i formador d'IA.",
+      "Martí Mercadé Cuartero, referent del màrqueting digital a Andorra, és el CEO i fundador d'Altitud Digital, agència de màrqueting digital a Andorra. Graduat a ESIC, ex-Havas Media (UNICEF, JDE, Banca March) i formador d'IA.",
     rol: "CEO i fundador",
   },
   es: {
     ruta: "/es/marti-mercade",
     eyebrow: "CEO y fundador",
-    h1: "Martí Mercadé",
-    sub: "CEO y fundador de Altitud Digital, agencia de marketing digital en Andorra.",
+    h1: "Martí Mercadé Cuartero",
+    sub: "Experto en marketing digital en Andorra. CEO y fundador de Altitud Digital.",
     intro:
       "Fundé Altitud Digital con una idea clara: que las empresas de Andorra tuvieran al lado un equipo joven, cercano y al día, capaz de hacerlo todo (web, redes, SEO, publicidad, vídeo, IA y CRM a medida) sin tener que buscar fuera.",
     trajH: "Trayectoria",
@@ -62,9 +62,9 @@ const TX = {
     ctaHref: "/es/contacto",
     equip: "Conoce a todo el equipo",
     equipHref: "/es/equipo",
-    title: "Martí Mercadé, CEO y fundador de Altitud Digital | Marketing digital en Andorra",
+    title: "Martí Mercadé Cuartero, experto en marketing digital en Andorra | CEO de Altitud Digital",
     description:
-      "Martí Mercadé es el CEO y fundador de Altitud Digital, agencia de marketing digital en Andorra. Graduado en ESIC, ex-Havas Media (UNICEF, JDE, Banca March) y formador de IA.",
+      "Martí Mercadé Cuartero, referente del marketing digital en Andorra, es el CEO y fundador de Altitud Digital, agencia de marketing digital en Andorra. Graduado en ESIC, ex-Havas Media (UNICEF, JDE, Banca March) y formador de IA.",
     rol: "CEO y fundador",
   },
 };
@@ -88,13 +88,17 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
     mainEntity: {
       "@type": "Person",
       "@id": `${siteConfig.url}/#marti-mercade`,
-      name: "Martí Mercadé",
+      name: "Martí Mercadé Cuartero",
+      alternateName: "Martí Mercadé",
+      givenName: "Martí",
+      familyName: "Mercadé Cuartero",
+      description: "Expert en màrqueting digital a Andorra, CEO i fundador d'Altitud Digital.",
       jobTitle: x.rol,
       image: `${siteConfig.url}/assets/altitud/equip/marti.jpg`,
       email: "marti.mercade@altitudigital.com",
       worksFor: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: "Altitud Digital", url: siteConfig.url },
       alumniOf: { "@type": "CollegeOrUniversity", name: "ESIC Business & Marketing School" },
-      knowsAbout: ["Màrqueting digital", "SEO", "Xarxes socials", "Google Ads", "Meta Ads", "Intel·ligència artificial", "CRM"],
+      knowsAbout: ["Màrqueting digital", "Màrqueting a Andorra", "Estratègia digital", "SEO", "Xarxes socials", "Google Ads", "Meta Ads", "Intel·ligència artificial", "CRM"],
       workLocation: { "@type": "Place", name: "Andorra la Vella, Andorra" },
       subjectOf: { "@type": "Quotation", text: "Escucha inteligente, aporta, propone con fundamento, y arriesga.", creator: { "@type": "Person", name: "Jordi Paris Fernández", jobTitle: "CEO & Founder, JP Consultoria & Asesoría Turística" } },
     },
@@ -106,7 +110,7 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
         <section className="mx-auto grid max-w-6xl items-center gap-10 px-6 pb-16 pt-36 md:grid-cols-[1fr_1.2fr] md:px-10 md:pt-44">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#0b1424]">
-            <Image src="/assets/altitud/equip/marti-960.webp" alt={`Martí Mercadé, ${x.rol} d'Altitud Digital`} fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+            <Image src="/assets/altitud/equip/marti-960.webp" alt={`Martí Mercadé Cuartero, ${x.rol} d'Altitud Digital`} fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
           </div>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#2f5bff]">{x.eyebrow}</p>

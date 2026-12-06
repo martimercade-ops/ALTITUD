@@ -20,7 +20,7 @@ export function getSiteStructuredData() {
         url: siteConfig.url,
         logo: `${siteConfig.url}/icon-512.png`,
         sameAs: SAME_AS,
-        founder: { "@type": "Person", "@id": `${siteConfig.url}/#marti-mercade`, name: "Martí Mercadé", jobTitle: "CEO", url: `${siteConfig.url}/marti-mercade` },
+        founder: { "@type": "Person", "@id": `${siteConfig.url}/#marti-mercade`, name: "Martí Mercadé Cuartero", alternateName: "Martí Mercadé", jobTitle: "CEO", url: `${siteConfig.url}/marti-mercade` },
         email: "info@altitudigital.com",
         telephone: "+376 670 222",
       },

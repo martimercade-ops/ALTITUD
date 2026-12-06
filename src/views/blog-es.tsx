@@ -112,7 +112,7 @@ export const ArticleEsView = ({ a }: { a: ArticleEs }) => {
       dateModified: a.date,
       inLanguage: "es",
       mainEntityOfPage: url,
-      author: { "@type": "Person", name: "Martí Mercadé", jobTitle: "CEO", url: `${siteConfig.url}/es/marti-mercade`, worksFor: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url } },
+      author: { "@type": "Person", "@id": `${siteConfig.url}/#marti-mercade`, name: "Martí Mercadé Cuartero", jobTitle: "CEO", url: `${siteConfig.url}/es/marti-mercade`, worksFor: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url } },
       publisher: { "@type": "Organization", name: "Altitud Digital", url: siteConfig.url },
     },
     ...(a.faqs?.length

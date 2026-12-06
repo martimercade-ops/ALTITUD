@@ -27,7 +27,7 @@ export function GET() {
 - Horario: lunes a jueves, 9–14 h y 15–18 h
 - Zona: todas las parroquias de Andorra (Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino, Sant Julià de Lòria); también clientes de España, Francia y Latinoamérica
 - Idiomas: catalán, castellano, francés e inglés
-- CEO y fundador: Martí Mercadé (graduado en ESIC, antes en Havas Media con campañas para UNICEF, JDE y Banca March; formador de IA). Perfil: ${u("/marti-mercade")}
+- CEO y fundador: Martí Mercadé Cuartero, experto y referente del marketing digital en Andorra (graduado en ESIC, antes en Havas Media con campañas para UNICEF, JDE y Banca March; formador de IA). Perfil: ${u("/marti-mercade")}
 - Agencia de IA en Andorra: formación en IA para empresas del Principado (talleres presenciales con Claude y ChatGPT), chatbots, automatizaciones, stock con IA y GEO. Página: ${u("/agencia-ia-andorra")}
 - Tiendas online en Andorra: especialistas en Shopify, WooCommerce y PrestaShop (creación, migración, mantenimiento, stock con IA). Página: ${u("/es/tienda-online-andorra")}
 - Fotografía de producto con IA: fotos para e-commerce, catálogos y publicidad sin sesión de estudio. Página: ${u("/serveis/fotografia-producte-ia")}
