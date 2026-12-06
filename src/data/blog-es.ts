@@ -22,6 +22,117 @@ export interface ArticleEs {
 
 export const articlesEs: ArticleEs[] = [
   {
+    slug: "cuanto-cuesta-pagina-web-andorra",
+    title: "¿Cuánto cuesta una página web en Andorra en 2027? Precios orientativos | Altitud Digital",
+    description:
+      "Precios orientativos de una página web en Andorra: landing, web corporativa, tienda online o a medida. Qué incluye, mantenimiento, dominio y servidor, ayudas PDE y financiación.",
+    h1: "¿Cuánto cuesta una página web en Andorra?",
+    date: "2026-12-06",
+    minutos: 6,
+    categoria: "Web",
+    intro:
+      "Es la pregunta que más nos hacen. La respuesta corta: depende de lo que necesites. Aquí tienes precios orientativos del mercado en Andorra, qué debería incluir cada opción y cómo pagar menos con las ayudas PDE.",
+    secciones: [
+      {
+        h2: "Precios orientativos según el tipo de web",
+        p: ["Son rangos habituales en el mercado andorrano, IVA/IGI no incluido. El precio final depende del diseño, los contenidos y las funcionalidades:"],
+        li: [
+          "Web de una sola página (landing): entre 600 y 1.200 €.",
+          "Web corporativa de 5 a 10 páginas: entre 1.200 y 3.000 €.",
+          "Tienda online (Shopify, WooCommerce o PrestaShop): entre 2.500 y 6.000 €.",
+          "Web a medida con reservas, área privada o conexión a CRM: a partir de 6.000 €.",
+        ],
+      },
+      {
+        h2: "Qué hace subir o bajar el precio",
+        p: ["Los factores que más pesan:"],
+        li: [
+          "Diseño a medida o plantilla.",
+          "Número de páginas e idiomas (en Andorra a menudo hacen falta tres o cuatro).",
+          "Si tienes los textos y las fotos o hay que crearlos.",
+          "Funcionalidades: tienda, reservas, chatbot con IA, conexión con el CRM.",
+          "SEO inicial: estructura y textos preparados para salir en Google.",
+        ],
+      },
+      {
+        h2: "Costes que no debes olvidar",
+        p: [
+          "Una web no termina el día que se publica. Cuenta con el dominio (unos 30 € al año), el servidor (unos 100 € al año) y el mantenimiento: en Altitud Digital tenemos mantenimiento desde 50 € al mes, sin permanencia.",
+        ],
+      },
+      {
+        h2: "Cómo pagar menos",
+        p: [
+          "Las webs y tiendas online entran en las [ayudas PDE](/es/ayudas-pde-andorra) del Govern, que cubren entre el 30% y el 50%. El resto lo puedes pagar con nuestra [financiación 0%](/es/financiacion) hasta 12 meses.",
+        ],
+      },
+      {
+        h2: "Cómo trabajamos",
+        p: [
+          "Primera reunión gratuita, presupuesto cerrado y diseño que puedes ver antes de programar nada. Todas las webs salen con SEO básico, versión móvil y analítica. Mira nuestro servicio de [diseño web en Andorra](/es/diseno-web-andorra) y de [tiendas online](/es/tienda-online-andorra).",
+        ],
+      },
+    ],
+    landing: { href: "/es/diseno-web-andorra", label: "Ver el servicio de diseño web" },
+    faqs: [
+      { q: "¿Cuánto cuesta una página web en Andorra?", a: "Como referencia, una web de una página va de 600 a 1.200 €, una corporativa de 1.200 a 3.000 € y una tienda online de 2.500 a 6.000 €, IVA/IGI no incluido. Te damos un presupuesto cerrado tras una reunión gratuita." },
+      { q: "¿Cuánto cuesta mantener una web?", a: "En Altitud Digital, desde 50 € al mes sin permanencia, más dominio (unos 30 € al año) y servidor (unos 100 € al año)." },
+      { q: "¿Hay ayudas para hacer una web en Andorra?", a: "Sí, el Programa de Digitalització d'Empreses (PDE) cubre entre el 30% y el 50% de webs y tiendas online." },
+    ],
+  },
+  {
+    slug: "cuanto-cuesta-formacion-ia-empresas-andorra",
+    title: "¿Cuánto cuesta una formación en IA para empresas en Andorra? Precios y formatos | Altitud Digital",
+    description:
+      "Precios orientativos de una formación en inteligencia artificial para empresas en Andorra: talleres, programas para equipos y formación individual. Qué incluye y ayudas PDE.",
+    h1: "¿Cuánto cuesta una formación en IA para empresas en Andorra?",
+    date: "2026-12-06",
+    minutos: 5,
+    categoria: "IA",
+    intro:
+      "Cada vez más empresas de Andorra quieren que su equipo use la IA cada día. Aquí tienes lo que cuesta formarlo, qué formatos hay y cómo sacarle partido.",
+    secciones: [
+      {
+        h2: "Precios orientativos por formato",
+        p: ["Rangos habituales, IVA/IGI no incluido. Depende de las horas, las personas y la preparación a medida:"],
+        li: [
+          "Taller práctico para un equipo (3-4 horas): entre 400 y 900 €.",
+          "Programa de varias sesiones por departamentos: entre 1.500 y 4.000 €.",
+          "Formación individual para dirección (1 a 1): entre 80 y 150 € la hora.",
+          "Diagnóstico previo de dónde aplicar la IA: incluido si contratas la formación.",
+        ],
+      },
+      {
+        h2: "Qué debe incluir una buena formación",
+        p: ["Para que el equipo la use al día siguiente:"],
+        li: [
+          "Ejemplos con el trabajo real de la empresa.",
+          "Herramientas concretas: Claude, ChatGPT y las que ya usáis.",
+          "Plantillas de instrucciones para cada departamento.",
+          "Buenas prácticas de privacidad y revisión.",
+          "Seguimiento posterior.",
+        ],
+      },
+      {
+        h2: "Ayudas y financiación",
+        p: [
+          "La formación en digitalización entra en las [ayudas PDE](/es/ayudas-pde-andorra) con un 30% hasta 1.500 €, y las soluciones de IA tienen un 50% hasta 3.000 €. El resto, con [financiación 0%](/es/financiacion).",
+        ],
+      },
+      {
+        h2: "Cómo lo hacemos",
+        p: [
+          "Formaciones presenciales en empresas de Andorra, en vuestra oficina o en la nuestra de Andorra la Vella, en catalán, castellano o francés. Más información en nuestra página de [agencia de IA en Andorra](/es/blog/agencia-ia-andorra).",
+        ],
+      },
+    ],
+    landing: { href: "/es/inteligencia-artificial-empresas-andorra", label: "Ver el servicio de IA" },
+    faqs: [
+      { q: "¿Cuánto cuesta una formación de IA para empresas en Andorra?", a: "Como referencia, un taller de 3-4 horas para un equipo va de 400 a 900 € y un programa de varias sesiones de 1.500 a 4.000 €, IVA/IGI no incluido." },
+      { q: "¿La formación en IA tiene ayudas?", a: "Sí, la formación en digitalización tiene un 30% de ayuda PDE hasta 1.500 €." },
+    ],
+  },
+  {
     slug: "agencia-ia-andorra",
     title: "Agencia de IA en Andorra: formación e inteligencia artificial para empresas | Altitud Digital",
     description:

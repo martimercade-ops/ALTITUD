@@ -394,6 +394,119 @@ export const articlesCa: ArticleCa[] = [
     crida: { href: "/serveis/branding", label: "Veure el servei de branding" },
   },
   {
+    slug: "quant-costa-pagina-web-andorra",
+    title: "Quant costa una pàgina web a Andorra el 2027? Preus orientatius i què inclouen | Altitud Digital",
+    description:
+      "Preus orientatius d'una pàgina web a Andorra: web d'una pàgina, corporativa, botiga online o a mida. Què inclou, manteniment, domini i servidor, ajuts PDE i finançament.",
+    h1: "Quant costa una pàgina web a Andorra?",
+    date: "2026-12-06",
+    minuts: 6,
+    categoria: "Web",
+    intro:
+      "És la pregunta que més ens fan. La resposta curta: depèn de què necessites. Aquí tens preus orientatius del mercat a Andorra, què hauria d'incloure cada opció i com pagar-ne menys amb els ajuts PDE.",
+    seccions: [
+      {
+        h2: "Preus orientatius segons el tipus de web",
+        p: ["Són franges habituals al mercat andorrà, IVA/IGI no inclòs. El preu final depèn del disseny, els continguts i les funcionalitats:"],
+        li: [
+          "Web d'una sola pàgina (landing): entre 600 i 1.200 €.",
+          "Web corporativa de 5 a 10 pàgines: entre 1.200 i 3.000 €.",
+          "Botiga online (Shopify, WooCommerce o PrestaShop): entre 2.500 i 6.000 €.",
+          "Web a mida amb reserves, àrea privada o connexió a CRM: a partir de 6.000 €.",
+        ],
+      },
+      {
+        h2: "Què fa pujar o baixar el preu",
+        p: ["Els factors que més pesen:"],
+        li: [
+          "Disseny a mida o plantilla.",
+          "Nombre de pàgines i d'idiomes (a Andorra sovint en calen tres o quatre).",
+          "Si tens els textos i les fotos o cal crear-los.",
+          "Funcionalitats: botiga, reserves, xatbot amb IA, connexió amb el CRM.",
+          "SEO inicial: estructura i textos preparats per sortir a Google.",
+        ],
+      },
+      {
+        h2: "Costos que no has d'oblidar",
+        p: [
+          "Una web no s'acaba el dia que es publica. Compta amb el domini (uns 30 € l'any), el servidor (uns 100 € l'any) i el manteniment: a Altitud Digital tenim manteniment des de 50 € al mes, sense permanència, i un pla de canvis il·limitats per a qui actualitza sovint.",
+        ],
+      },
+      {
+        h2: "Com pagar-ne menys",
+        p: [
+          "Les webs i botigues online entren als [ajuts PDE](/ajuts-pde) del Govern, que cobreixen entre el 30% i el 50%. I la resta la pots pagar amb el nostre [finançament 0%](/financament) fins a 12 mesos. Nosaltres cobrem el 50% a l'inici i el 50% a l'entrega.",
+        ],
+      },
+      {
+        h2: "Com treballem",
+        p: [
+          "Fem una primera reunió gratuïta, et donem un pressupost tancat i et mostrem el disseny abans de programar res. Totes les webs surten amb SEO bàsic, versió mòbil i analítica. Mira el servei de [disseny web i e-commerce](/serveis/web-ecommerce), les [botigues online](/botigues-online-andorra) i els nostres [projectes](/projectes).",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Demana el pressupost de la teva web" },
+    faqs: [
+      { q: "Quant costa una pàgina web a Andorra?", a: "Com a referència, una web d'una pàgina va de 600 a 1.200 €, una corporativa de 1.200 a 3.000 € i una botiga online de 2.500 a 6.000 €, IVA/IGI no inclòs. Et donem un pressupost tancat després d'una reunió gratuïta." },
+      { q: "Quant costa mantenir una web?", a: "A Altitud Digital, des de 50 € al mes sense permanència, més el domini (uns 30 € l'any) i el servidor (uns 100 € l'any)." },
+      { q: "Hi ha ajuts per fer una web a Andorra?", a: "Sí, el Programa de Digitalització d'Empreses (PDE) del Govern cobreix entre el 30% i el 50% de webs i botigues online." },
+      { q: "Quant es triga a fer una web?", a: "Una web corporativa sol estar llesta en 4 a 8 setmanes; una botiga online o una web a mida, una mica més." },
+    ],
+  },
+  {
+    slug: "quant-costa-formacio-ia-empreses-andorra",
+    title: "Quant costa una formació en IA per a empreses a Andorra? Preus i formats | Altitud Digital",
+    description:
+      "Preus orientatius d'una formació en intel·ligència artificial per a empreses a Andorra: tallers, programes per equips, formació individual. Què inclou i ajuts PDE.",
+    h1: "Quant costa una formació en IA per a empreses a Andorra?",
+    date: "2026-12-06",
+    minuts: 5,
+    categoria: "IA",
+    intro:
+      "Cada vegada més empreses d'Andorra volen que el seu equip faci servir la IA cada dia. Aquí tens què costa formar-lo, quins formats hi ha i com treure'n profit.",
+    seccions: [
+      {
+        h2: "Preus orientatius per format",
+        p: ["Franges habituals, IVA/IGI no inclòs. Depèn de les hores, de les persones i de quanta preparació a mida calgui:"],
+        li: [
+          "Taller pràctic per a un equip (3-4 hores): entre 400 i 900 €.",
+          "Programa de diverses sessions per departaments: entre 1.500 i 4.000 €.",
+          "Formació individual per a direcció (1 a 1): entre 80 i 150 € l'hora.",
+          "Diagnòstic previ d'on aplicar la IA a l'empresa: inclòs si contractes la formació.",
+        ],
+      },
+      {
+        h2: "Què ha d'incloure una bona formació",
+        p: ["Perquè l'equip la faci servir l'endemà:"],
+        li: [
+          "Exemples amb la feina real de l'empresa, no casos genèrics.",
+          "Eines concretes: Claude, ChatGPT i les que ja feu servir.",
+          "Plantilles d'instruccions per a cada departament.",
+          "Bones pràctiques de privacitat i revisió.",
+          "Seguiment després per resoldre dubtes.",
+        ],
+      },
+      {
+        h2: "Ajuts i finançament",
+        p: [
+          "La formació en digitalització entra als [ajuts PDE](/ajuts-pde) amb un 30% fins a 1.500 €, i si després implantes solucions d'IA tenen un 50% fins a 3.000 €. La resta la pots pagar amb el [finançament 0%](/financament).",
+        ],
+      },
+      {
+        h2: "Com ho fem nosaltres",
+        p: [
+          "Fem formacions presencials a empreses d'Andorra, a la vostra oficina o a la nostra d'Andorra la Vella, en català, castellà o francès. Ja hem format equips en Claude. Mira les [formacions d'IA](/serveis/formacions-ia) i la pàgina d'[agència d'IA a Andorra](/agencia-ia-andorra).",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Demana el pressupost de la formació" },
+    faqs: [
+      { q: "Quant costa una formació d'IA per a empreses a Andorra?", a: "Com a referència, un taller de 3-4 hores per a un equip va de 400 a 900 € i un programa de diverses sessions de 1.500 a 4.000 €, IVA/IGI no inclòs. Ho pressupostem després d'un diagnòstic." },
+      { q: "La formació en IA té ajuts?", a: "Sí, la formació en digitalització té un 30% d'ajut PDE fins a 1.500 €." },
+      { q: "Cal tenir coneixements tècnics?", a: "No. Les formacions són per a qualsevol persona de l'empresa." },
+    ],
+  },
+  {
     slug: "botigues-online-andorra",
     ruta: "/botigues-online-andorra",
     title: "Botigues online a Andorra: especialistes en Shopify, WooCommerce i PrestaShop | Altitud Digital",
