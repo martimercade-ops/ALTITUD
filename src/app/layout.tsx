@@ -41,6 +41,12 @@ export default function RootLayout({
     <html suppressHydrationWarning lang="ca">
       <body className={`${inter.variable}`}>
         <script
+          // Idioma correcte a /es, /fr i /en (la plantilla arrel és en català)
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var m=location.pathname.match(/^\\/(es|fr|en)(\\/|$)/);if(m)document.documentElement.lang=m[1];})();`,
+          }}
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(getSiteStructuredData()).replace(/</g, "\\u003c"),
