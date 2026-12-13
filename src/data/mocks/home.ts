@@ -92,6 +92,7 @@ export const homeContent: HomeContent = {
       { name: "Auró Jardiners", src: `${A}/clients/mono/auro-jardiners.webp`, width: 286, height: 240 },
       { name: "Paula Ayet Yoga", src: `${A}/clients/mono/paula-ayet.webp`, width: 1692, height: 240 },
       { name: "Balanzen", src: `${A}/clients/mono/balanzen.webp`, width: 1414, height: 240 },
+      { name: "BellaCenter Andorra", src: `${A}/clients/mono/bellacenter.webp`, width: 540, height: 240 },
       { name: "Brainworks", src: `${A}/clients/mono/brainworks.webp`, width: 350, height: 240 },
       { name: "Ciutadans Compromesos", src: `${A}/clients/mono/ciutadans-compromesos.webp`, width: 262, height: 240 },
       { name: "Claudia Moncau Yoga", src: `${A}/clients/mono/claudia-moncau-yoga.webp`, width: 330, height: 240 },
