@@ -8,6 +8,8 @@ import { Arrels } from "@/views/arrels";
 import { footerContent } from "@/data/mocks/contact";
 import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { methodContent } from "@/data/mocks/method";
+import { AltitudAcronim } from "@/views/altitud-acronim";
+import { metodeAltitud } from "@/data/mocks/altitud";
 
 
 export const MetodologiaView = () => (
@@ -25,6 +27,16 @@ export const MetodologiaView = () => (
           { name: "Estany Negre", alt: 2630, note: "L'última pujada, la de més feina." },
           { name: "Pic de Comapedrosa", alt: 2942, note: "El sostre d'Andorra. I ara, el següent cim." },
         ]}
+      />
+
+      <AltitudAcronim
+        id="metode-altitud"
+        eyebrow="El mètode ALTITUD"
+        titol="Set passos per portar la teva marca al cim."
+        muted="Un per lletra."
+        intro="Dins de les quatre fases hi ha set passos. Els hem batejat amb les lletres del nostre nom perquè són la nostra manera de fer."
+        items={metodeAltitud}
+        tancament="El cim d'avui és el punt de partida de demà."
       />
 
       <Arrels />

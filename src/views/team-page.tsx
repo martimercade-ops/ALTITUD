@@ -7,6 +7,8 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeContent, homeNav } from "@/data/mocks/home";
 import { TeamGrid } from "@/views/team-grid";
 import { Diferencial } from "@/views/diferencial";
+import { AltitudAcronim } from "@/views/altitud-acronim";
+import { valorsAltitud } from "@/data/mocks/altitud";
 
 
 export const TeamPageView = () => {
@@ -36,6 +38,17 @@ export const TeamPageView = () => {
         <section aria-label={t("Membres de l'equip")} className="mx-auto max-w-[88rem] px-5 pb-24 pt-10 md:px-8 md:pt-14">
           <TeamGrid members={members} />
         </section>
+
+        <AltitudAcronim
+          id="valors-title"
+          fosc
+          eyebrow="Els nostres valors"
+          titol="Set lletres que ens defineixen."
+          muted="Les d'ALTITUD."
+          intro="El nostre nom no és casualitat. Cada lletra és una manera de treballar que ens trobaràs a cada projecte."
+          items={valorsAltitud}
+          tancament="Junts formen ALTITUD: la manera com treballem cada dia."
+        />
 
         <Diferencial />
 
