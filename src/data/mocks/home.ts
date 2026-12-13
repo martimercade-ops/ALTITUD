@@ -87,6 +87,7 @@ export const homeContent: HomeContent = {
       { name: "Maisons du Monde", src: `${A}/clients/mono/maisons-du-monde.webp`, width: 804, height: 240 },
       { name: "Princiesport", src: `${A}/clients/mono/princiesport.webp`, width: 2102, height: 240 },
       { name: "ARK Real Estate", src: `${A}/clients/mono/ark-real-estate.webp`, width: 208, height: 240 },
+      { name: "ARA Performance & Recovery", src: `${A}/clients/mono/ara.webp`, width: 451, height: 240 },
       { name: "Ateci", src: `${A}/clients/mono/ateci.webp`, width: 228, height: 240 },
       { name: "Auró Jardiners", src: `${A}/clients/mono/auro-jardiners.webp`, width: 286, height: 240 },
       { name: "Paula Ayet Yoga", src: `${A}/clients/mono/paula-ayet.webp`, width: 1692, height: 240 },
