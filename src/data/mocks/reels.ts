@@ -13,6 +13,8 @@ export type Reel = {
 const R = "/assets/altitud/reels";
 
 export const reels: Reel[] = [
+  { slug: "ara", client: "ARA Performance & Recovery", sector: "Rendiment i recuperació", video: `${R}/ara.mp4`, poster: `${R}/ara.webp`, logo: "ara" },
+  { slug: "bellacenter", client: "BellaCenter Andorra", sector: "Centre d'estètica", video: `${R}/bellacenter.mp4`, poster: `${R}/bellacenter.webp`, logo: "bellacenter" },
   { slug: "balanzen", client: "Balanzen", sector: "Nutrició i esport", video: `${R}/balanzen.mp4`, poster: `${R}/balanzen.webp`, logo: "balanzen-b" },
   { slug: "munchies", client: "Munchies", sector: "Food truck", video: `${R}/munchies.mp4`, poster: `${R}/munchies.webp`, logo: "munchies" },
   { slug: "nou-aire", client: "Nou Aire", sector: "Immobiliària", video: `${R}/nou-aire.mp4`, poster: `${R}/nou-aire.webp`, logo: "nou-aire" },
