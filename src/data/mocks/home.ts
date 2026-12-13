@@ -103,6 +103,7 @@ export const homeContent: HomeContent = {
       { name: "FAE", src: `${A}/clients/mono/fae.webp`, width: 600, height: 240 },
       { name: "Federació Andorrana d'Handbol", src: `${A}/clients/mono/federacio-andorrana-d-handbol.webp`, width: 410, height: 240 },
       { name: "Ferreteria Principat", src: `${A}/clients/mono/ferreteria-principat.webp`, width: 258, height: 240 },
+      { name: "Global House Andorra", src: `${A}/clients/mono/global-house.webp`, width: 258, height: 240 },
       { name: "Hotel Niu", src: `${A}/clients/mono/hotel-niu.webp`, width: 252, height: 240 },
       { name: "Unique Pink Collagen", src: `${A}/clients/mono/unique.webp`, width: 826, height: 240 },
       { name: "Kantar", src: `${A}/clients/mono/kantar.webp`, width: 1216, height: 240 },

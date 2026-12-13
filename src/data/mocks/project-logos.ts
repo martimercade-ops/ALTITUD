@@ -7,6 +7,7 @@ export const LOGOS_COLOR: Record<string, string> = {
 
 export const LOGOS: Record<string, string> = {
   "perfect-home": "perfect-home",
+  "global-house": "global-house",
   "la-llotja": "restaurante-la-llotja",
   "claudia-moncau": "claudia-moncau-yoga",
   "medic-estetic": "medic-estetic",
