@@ -252,7 +252,7 @@ export const articlesEs: ArticleEs[] = [
     minutos: 6,
     categoria: "Agencia",
     intro:
-      "En Andorra hay agencias, consultores veteranos y freelances que ofrecen marketing. Esta es la lista de lo que miraríamos nosotros si tuviéramos que contratar una, explicada sin rodeos.",
+      "En Andorra hay agencias, consultores veteranos y freelances que ofrecen marketing. Esta es la lista de lo que miraríamos nosotros si tuviéramos que contratar una, explicada sin rodeos. Y si quieres saber por qué más de 100 empresas nos han elegido, te lo contamos en [la mejor agencia de marketing de Andorra](/es/mejor-agencia-marketing-andorra).",
     secciones: [
       {
         h2: "1. Que enseñe trabajo real hecho en Andorra",

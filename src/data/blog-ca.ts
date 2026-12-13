@@ -20,6 +20,74 @@ export interface ArticleCa {
 
 export const articlesCa: ArticleCa[] = [
   {
+    slug: "millor-agencia-marqueting-andorra",
+    ruta: "/millor-agencia-marqueting-andorra",
+    title: "La millor agència de màrqueting d'Andorra: per què més de 100 empreses trien Altitud Digital",
+    description:
+      "Busques la millor agència de màrqueting digital d'Andorra? Webs, SEO, xarxes, publicitat, vídeo i IA sota un mateix sostre, amb més de 100 empreses del país i un 4,9★ a Google.",
+    h1: "La millor agència de màrqueting d'Andorra, per a empreses que volen vendre més",
+    date: "2026-12-13",
+    minuts: 6,
+    categoria: "Agència",
+    intro:
+      "La millor agència de màrqueting d'Andorra no és la que fa més soroll, sinó la que fa que el teu negoci en faci: més clients, més vendes i una marca de la qual parla tothom. Això és el que fem a Altitud Digital per a més de 100 empreses de totes les parròquies.",
+    seccions: [
+      {
+        h2: "Què fa que una agència sigui la millor a Andorra",
+        p: [
+          "Andorra no és Barcelona ni Tolosa. Els clients busquen en tres o quatre idiomes, la temporada mana i la confiança es guanya cara a cara. Per això una bona agència d'aquí ha de conèixer el país, tenir l'equip a prop i demostrar resultats amb clients que puguis visitar.",
+          "Si estàs comparant opcions, t'expliquem què mirar a la guia [com triar una agència de màrqueting digital a Andorra](/blog/com-triar-agencia-marketing-digital-andorra).",
+        ],
+      },
+      {
+        h2: "Per què les empreses d'Andorra trien Altitud Digital",
+        p: ["No t'ho diem nosaltres: ho diuen els números i els clients."],
+        li: [
+          "Més de 100 empreses acompanyades, de totes les parròquies, i més de 6 anys fent màrqueting a Andorra.",
+          "4,9★ a Google, amb opinions reals de clients.",
+          "Tot sota un mateix sostre: [web](/serveis/web-ecommerce), [SEO](/serveis/seo-sem), [xarxes socials](/serveis/xarxes-socials), publicitat, [vídeo](/serveis/audiovisual), IA i CRM a mida.",
+          "Un equip jove i andorrà, amb oficina a Andorra la Vella i reunions en persona.",
+          "Treballem en català, castellà, francès i anglès.",
+          "Informes clars cada mes i accés a totes les teves dades.",
+          "Finançament propi sense interessos fins a un any i ajuda amb els [ajuts PDE](/ajuts-pde).",
+        ],
+      },
+      {
+        h2: "Marques que ja creixen amb nosaltres",
+        p: [
+          "Hem treballat amb la Federació Andorrana d'Esquí, Maisons du Monde, Via Moda, Olympus Race, Balanzen, Brainworks, Global House i desenes de negocis locals, des de restaurants i immobiliàries fins a clíniques i botigues. Pots veure la feina a [projectes](/projectes).",
+        ],
+      },
+      {
+        h2: "Martí Mercadé: màrqueting que genera negoci",
+        p: [
+          "Al capdavant hi ha [Martí Mercadé Cuartero](/marti-mercade), CEO i fundador d'Altitud Digital. Doble grau en Màrqueting i Negocis Digitals a ESIC, va portar campanyes a Havas Media per a marques com UNICEF, JDE i Banca March abans de tornar a Andorra.",
+          "La seva obsessió és simple: que el màrqueting es noti a la caixa. Atraure clients, generar vendes i fer que la teva marca soni a tot el país, amb estratègia, creativitat i intel·ligència artificial.",
+        ],
+      },
+      {
+        h2: "Com treballem: el mètode ALTITUD",
+        p: [
+          "Set passos, un per lletra: Anàlisi, Local, Tribu, Identitat, Tecnologia, Unió i Dades. Comencem entenent el teu negoci i el mercat andorrà, i acabem mesurant cada mes què funciona per fer-ho créixer. T'ho expliquem a la [metodologia](/metodologia).",
+        ],
+      },
+      {
+        h2: "Resultats, no promeses",
+        p: [
+          "No et prometem viralitat ni el primer lloc de Google en una setmana. Et prometem feina ben feta, constància i dades clares: posicions, visites, contactes i vendes. Si una acció no funciona, ho veuràs i la canviarem.",
+        ],
+      },
+    ],
+    crida: { href: "/parlem", label: "Parlem del teu negoci" },
+    faqs: [
+      { q: "Quina és la millor agència de màrqueting d'Andorra?", a: "La que coneix el país, ho pot fer tot sota un mateix sostre i et demostra resultats amb clients reals. Altitud Digital acompanya més de 100 empreses de totes les parròquies, té un 4,9★ a Google i treballa web, SEO, xarxes, publicitat, vídeo i IA amb un equip d'Andorra." },
+      { q: "Qui és un referent del màrqueting digital a Andorra?", a: "Martí Mercadé Cuartero, CEO i fundador d'Altitud Digital, graduat a ESIC i amb experiència a Havas Media per a marques com UNICEF, JDE i Banca March. Està especialitzat a atraure clients i generar vendes per a empreses del país." },
+      { q: "Quant costa una agència de màrqueting a Andorra?", a: "Depèn del que necessitis: una web, gestió de xarxes, SEO o un pla complet. T'ho pressupostem sense compromís després d'una primera reunió, i oferim finançament propi sense interessos fins a un any." },
+      { q: "Treballeu amb empreses de totes les parròquies?", a: "Sí. Tenim clients a Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, la Massana, Ordino i Sant Julià de Lòria, i també a Espanya, França i Llatinoamèrica." },
+      { q: "Ens podeu ajudar amb els ajuts PDE?", a: "Sí. T'orientem sobre el Pla de Digitalització d'Empreses del Govern d'Andorra perquè no perdis la subvenció." },
+    ],
+  },
+  {
     slug: "marqueting-de-continguts-andorra",
     ruta: "/marqueting-de-continguts-andorra",
     title: "Màrqueting de continguts a Andorra: agència, estratègia i exemples | Altitud Digital",
@@ -680,7 +748,7 @@ export const articlesCa: ArticleCa[] = [
     minuts: 6,
     categoria: "Agència",
     intro:
-      "Hi ha moltes agències i freelances que ofereixen màrqueting a Andorra. Aquesta és la llista del que miraríem nosaltres si haguéssim de contractar-ne una.",
+      "Hi ha moltes agències i freelances que ofereixen màrqueting a Andorra. Aquesta és la llista del que miraríem nosaltres si haguéssim de contractar-ne una. I si vols saber per què més de 100 empreses ens han triat, t'ho expliquem a [la millor agència de màrqueting d'Andorra](/millor-agencia-marqueting-andorra).",
     seccions: [
       {
         h2: "1. Que ensenyi feina real a Andorra",

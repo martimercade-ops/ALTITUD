@@ -53,7 +53,7 @@ const Capcalera = ({ eyebrow, title, intro }: { eyebrow: string; title: string; 
         {eyebrow}
       </p>
       <h1 className="mt-6 text-[2.2rem] font-light leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">{title}</h1>
-      {intro && <p className="mt-8 text-lg leading-relaxed text-white/80">{intro}</p>}
+      {intro && <p className="mt-8 text-lg leading-relaxed text-white/80 [&_a]:text-white [&_a]:decoration-white/40">{ambEnllacos(intro)}</p>}
     </div>
   </section>
 );

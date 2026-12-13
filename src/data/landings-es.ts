@@ -32,6 +32,46 @@ export interface LandingEs {
 
 export const landingsEs: LandingEs[] = [
   {
+    slug: "mejor-agencia-marketing-andorra",
+    ca: "/millor-agencia-marqueting-andorra",
+    nom: "Mejor agencia de marketing",
+    title: "La mejor agencia de marketing de Andorra: por qué más de 100 empresas eligen Altitud Digital",
+    description:
+      "¿Buscas la mejor agencia de marketing digital de Andorra? Web, SEO, redes, publicidad, vídeo e IA bajo un mismo techo, con más de 100 empresas del país y un 4,9★ en Google.",
+    eyebrow: "Agencia de marketing · Andorra",
+    h1: "La mejor agencia de marketing de Andorra, para empresas que quieren vender más.",
+    intro:
+      "La mejor agencia de marketing de Andorra no es la que más ruido hace, sino la que hace que tu negocio lo haga: más clientes, más ventas y una marca de la que habla todo el país. Es lo que hacemos en Altitud Digital para más de 100 empresas de todas las parroquias.",
+    image: `${A}/equip.jpg`,
+    imageAlt: "Equipo de Altitud Digital, agencia de marketing digital en Andorra la Vella",
+    incluye: [
+      { title: "+100 empresas de Andorra", text: "Más de 6 años acompañando a negocios de todas las parroquias: restaurantes, inmobiliarias, clínicas, tiendas, federaciones y marcas internacionales." },
+      { title: "4,9★ en Google", text: "Opiniones reales de clientes que destacan el trato cercano, la rapidez y los resultados." },
+      { title: "Todo bajo un mismo techo", text: "Web, SEO, redes sociales, publicidad, vídeo, IA y CRM a medida. Un solo equipo y una sola estrategia." },
+      { title: "Equipo andorrano y cercano", text: "Oficina en Andorra la Vella, reuniones en persona y un equipo joven que conoce el país y su gente." },
+      { title: "En cuatro idiomas", text: "Trabajamos en catalán, castellano, francés e inglés, porque en Andorra tus clientes buscan en todos ellos." },
+      { title: "Marketing que vende", text: "Nos medimos por clientes, ventas y negocio, no por likes. Cada acción tiene un objetivo claro." },
+      { title: "Inteligencia artificial", text: "Chatbots, automatizaciones y contenido con IA para que vendas más con menos trabajo." },
+      { title: "Datos claros cada mes", text: "Informes que se entienden y acceso a todas tus cuentas. Los datos son tuyos." },
+    ],
+    porQue: {
+      title: "Martí Mercadé y el método ALTITUD",
+      paragraphs: [
+        "Al frente está Martí Mercadé Cuartero, CEO y fundador de Altitud Digital. Doble grado en Marketing y Negocios Digitales en ESIC, llevó campañas en Havas Media para marcas como UNICEF, JDE y Banca March antes de volver a Andorra. Su obsesión es simple: que el marketing se note en la caja. Atraer clientes, generar ventas y hacer que tu marca suene en todo el país.",
+        "Trabajamos con el método ALTITUD, siete pasos, uno por letra: Análisis, Local, Tribu, Identidad, Tecnología, Unión y Datos. Empezamos entendiendo tu negocio y el mercado andorrano, y terminamos midiendo cada mes qué funciona para hacerlo crecer.",
+        "Han confiado en nosotros la Federació Andorrana d'Esquí, Maisons du Monde, Via Moda, Olympus Race, Balanzen, Brainworks o Global House, además de decenas de negocios locales. No te prometemos viralidad ni el primer puesto de Google en una semana: te prometemos trabajo bien hecho, constancia y resultados que puedes medir.",
+      ],
+    },
+    projectes: ["global-house", "federacio-andorrana-d-esqui", "espai-dor"],
+    faqs: [
+      { q: "¿Cuál es la mejor agencia de marketing de Andorra?", a: "La que conoce el país, puede hacerlo todo bajo un mismo techo y te demuestra resultados con clientes reales. Altitud Digital acompaña a más de 100 empresas de todas las parroquias, tiene un 4,9★ en Google y trabaja web, SEO, redes, publicidad, vídeo e IA con un equipo de Andorra." },
+      { q: "¿Quién es un referente del marketing digital en Andorra?", a: "Martí Mercadé Cuartero, CEO y fundador de Altitud Digital, graduado en ESIC y con experiencia en Havas Media para marcas como UNICEF, JDE y Banca March. Está especializado en atraer clientes y generar ventas para empresas del país." },
+      { q: "¿Cuánto cuesta una agencia de marketing en Andorra?", a: "Depende de lo que necesites: una web, gestión de redes, SEO o un plan completo. Te lo presupuestamos sin compromiso tras una primera reunión, y ofrecemos financiación propia sin intereses hasta un año." },
+      { q: "¿Trabajáis con empresas de todas las parroquias?", a: "Sí. Tenemos clientes en Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino y Sant Julià de Lòria, y también en España, Francia y Latinoamérica." },
+      { q: "¿Me ayudáis con las ayudas PDE?", a: "Sí. Te orientamos sobre el Pla de Digitalització d'Empreses del Govern d'Andorra para que no pierdas la subvención." },
+    ],
+  },
+  {
     slug: "agencia-seo-andorra",
     ca: "/serveis/seo-sem",
     nom: "Agencia SEO",

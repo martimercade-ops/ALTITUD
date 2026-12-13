@@ -15,7 +15,7 @@ const TX = {
     ruta: "/marti-mercade",
     eyebrow: "CEO i fundador",
     h1: "Martí Mercadé Cuartero",
-    sub: "Expert en màrqueting digital a Andorra. CEO i fundador d'Altitud Digital.",
+    sub: "Expert en màrqueting digital a Andorra, especialitzat a atraure clients, generar vendes i fer que les marques del país facin soroll. CEO i fundador d'Altitud Digital.",
     intro:
       "Vaig fundar Altitud Digital amb una idea clara: que les empreses d'Andorra tinguessin al costat un equip jove, proper i al dia, capaç de fer-ho tot (web, xarxes, SEO, publicitat, vídeo, IA i CRM a mida) sense haver de buscar fora.",
     trajH: "Trajectòria",
@@ -26,7 +26,7 @@ const TX = {
       "Formador d'intel·ligència artificial per a empreses: diagnòstics i tallers presencials amb Claude i ChatGPT.",
     ],
     lideraH: "Què lidera a Altitud Digital",
-    lidera: ["Estratègia de màrqueting digital", "Desenvolupament de negoci", "Intel·ligència artificial i automatitzacions", "Campanyes de Google Ads i Meta Ads", "Formacions d'IA per a equips"],
+    lidera: ["Estratègia de màrqueting digital", "Captació de clients i vendes", "Desenvolupament de negoci", "Intel·ligència artificial i automatitzacions", "Campanyes de Google Ads i Meta Ads", "Formacions d'IA per a equips"],
     opinionsH: "El que diuen els clients",
     ctaH: "Parlem del teu projecte",
     ctaP: "Si vols que t'ajudem a créixer a Andorra, escriu-me o vine a fer un cafè a l'oficina d'Andorra la Vella.",
@@ -34,6 +34,8 @@ const TX = {
     ctaHref: "/parlem",
     equip: "Coneix tot l'equip",
     equipHref: "/equip",
+    millor: "Per què som la millor agència d'Andorra",
+    millorHref: "/millor-agencia-marqueting-andorra",
     title: "Martí Mercadé Cuartero, expert en màrqueting digital a Andorra | CEO d'Altitud Digital",
     description:
       "Martí Mercadé Cuartero, referent del màrqueting digital a Andorra, és el CEO i fundador d'Altitud Digital, agència de màrqueting digital a Andorra. Graduat a ESIC, ex-Havas Media (UNICEF, JDE, Banca March) i formador d'IA.",
@@ -43,7 +45,7 @@ const TX = {
     ruta: "/es/marti-mercade",
     eyebrow: "CEO y fundador",
     h1: "Martí Mercadé Cuartero",
-    sub: "Experto en marketing digital en Andorra. CEO y fundador de Altitud Digital.",
+    sub: "Experto en marketing digital en Andorra, especializado en atraer clientes, generar ventas y hacer que las marcas del país hagan ruido. CEO y fundador de Altitud Digital.",
     intro:
       "Fundé Altitud Digital con una idea clara: que las empresas de Andorra tuvieran al lado un equipo joven, cercano y al día, capaz de hacerlo todo (web, redes, SEO, publicidad, vídeo, IA y CRM a medida) sin tener que buscar fuera.",
     trajH: "Trayectoria",
@@ -54,7 +56,7 @@ const TX = {
       "Formador de inteligencia artificial para empresas: diagnósticos y talleres presenciales con Claude y ChatGPT.",
     ],
     lideraH: "Qué lidera en Altitud Digital",
-    lidera: ["Estrategia de marketing digital", "Desarrollo de negocio", "Inteligencia artificial y automatizaciones", "Campañas de Google Ads y Meta Ads", "Formaciones de IA para equipos"],
+    lidera: ["Estrategia de marketing digital", "Captación de clientes y ventas", "Desarrollo de negocio", "Inteligencia artificial y automatizaciones", "Campañas de Google Ads y Meta Ads", "Formaciones de IA para equipos"],
     opinionsH: "Lo que dicen los clientes",
     ctaH: "Hablemos de tu proyecto",
     ctaP: "Si quieres que te ayudemos a crecer en Andorra, escríbeme o ven a tomar un café a la oficina de Andorra la Vella.",
@@ -62,6 +64,8 @@ const TX = {
     ctaHref: "/es/contacto",
     equip: "Conoce a todo el equipo",
     equipHref: "/es/equipo",
+    millor: "Por qué somos la mejor agencia de Andorra",
+    millorHref: "/es/mejor-agencia-marketing-andorra",
     title: "Martí Mercadé Cuartero, experto en marketing digital en Andorra | CEO de Altitud Digital",
     description:
       "Martí Mercadé Cuartero, referente del marketing digital en Andorra, es el CEO y fundador de Altitud Digital, agencia de marketing digital en Andorra. Graduado en ESIC, ex-Havas Media (UNICEF, JDE, Banca March) y formador de IA.",
@@ -121,6 +125,7 @@ export const MartiPage = ({ lang = "ca" }: { lang?: L }) => {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href={x.ctaHref} className="rounded-full bg-[#0b1424] px-6 py-3 text-sm font-semibold text-white">{x.cta}</Link>
               <Link href={x.equipHref} className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">{x.equip}</Link>
+              <Link href={x.millorHref} className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">{x.millor}</Link>
               <a href="https://www.linkedin.com/in/martimercade/" target="_blank" rel="me noopener" className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">LinkedIn ↗</a>
             </div>
           </div>
