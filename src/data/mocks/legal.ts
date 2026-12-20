@@ -10,7 +10,7 @@ export interface LegalPage {
   sections: readonly LegalSection[];
 }
 
-export const LEGAL_UPDATED = "Darrera actualització: 18 de novembre de 2026";
+export const LEGAL_UPDATED = "Darrera actualització: 20 de desembre de 2026";
 
 /** Dades del titular */
 export const TITULAR = {
@@ -111,6 +111,7 @@ export const privacyPolicy: LegalPage = {
         "Respondre la teva consulta, preparar-te un pressupost i, si ens contractes, prestar-te el servei. Base: la teva sol·licitud i, si escau, el contracte.",
         "Avisar-te quan s'obri una nova convocatòria del PDE i ajudar-te a preparar la sol·licitud. Base: el teu consentiment en apuntar-te a la llista d'espera.",
         "Enviar-te novetats, casos d'èxit i consells de màrqueting, només si ho marques expressament al formulari. Base: el teu consentiment, que pots retirar en qualsevol moment.",
+        "Saber com es visita el web, amb Google Analytics, per millorar-lo. Base: el teu consentiment al banner de galetes, que pots retirar en qualsevol moment.",
         "Mantenir el web segur i en funcionament. Base: el nostre interès legítim.",
         "No venem les teves dades ni prenem decisions automatitzades que et puguin afectar.",
       ],
@@ -118,7 +119,7 @@ export const privacyPolicy: LegalPage = {
     {
       heading: "Amb qui compartim les dades",
       body: [
-        "Només amb els proveïdors que necessitem per funcionar, que les tracten per compte nostre i amb les garanties adequades: l'allotjament del web (Hostinger) i el correu electrònic (Google Workspace).",
+        "Només amb els proveïdors que necessitem per funcionar, que les tracten per compte nostre i amb les garanties adequades: l'allotjament del web (Hostinger), el correu electrònic (Google Workspace) i, si ho acceptes, les estadístiques de visites (Google Analytics).",
         "No cedim dades a altres tercers, tret que una llei ens hi obligui. Si algun proveïdor tracta dades fora d'Andorra, ho fem amb les garanties que exigeix la normativa per a les transferències internacionals.",
       ],
     },
@@ -129,6 +130,7 @@ export const privacyPolicy: LegalPage = {
         "Llista d'espera del PDE: fins que es resolgui la convocatòria següent o fins que ens demanis sortir-ne.",
         "Clients: mentre duri la relació i, després, durant els terminis que marqui la llei.",
         "Newsletter: fins que et donis de baixa.",
+        "Estadístiques de visites de cada usuari a Google Analytics: com a màxim 14 mesos.",
       ],
     },
     {
@@ -159,13 +161,13 @@ export const cookiePolicy: LegalPage = {
   short: "Galetes",
   title: "Política de galetes",
   intro:
-    "Les galetes (cookies) són petits fitxers que un web desa al teu navegador. Aquest web en fa servir molt poques: cap d'analítica ni de publicitat.",
+    "Les galetes (cookies) són petits fitxers que un web desa al teu navegador. Aquest web en fa servir poques: les necessàries i, només si ho acceptes, les de Google Analytics i Google Maps. No en fem servir cap de publicitat.",
   sections: [
     {
       heading: "Galetes necessàries",
       body: [
         "Són imprescindibles perquè el web funcioni i no es poden desactivar. No identifiquen la teva persona.",
-        "cookie-consent-v1 (emmagatzematge local del navegador, propi): recorda la teva elecció sobre les galetes. Es conserva fins que l'esborris.",
+        "cookie-consent-v2 (emmagatzematge local del navegador, propi): recorda la teva elecció sobre les galetes. Es conserva fins que l'esborris.",
         "Galetes tècniques que pot fer servir el servei d'allotjament (Hostinger) per a la seguretat i el bon funcionament del web, com la protecció contra atacs.",
       ],
     },
@@ -178,9 +180,18 @@ export const cookiePolicy: LegalPage = {
       ],
     },
     {
-      heading: "Galetes d'analítica i publicitat",
+      heading: "Galetes d'analítica: Google Analytics",
       body: [
-        "Ara mateix no en fem servir cap. Si en el futur les afegim, t'ho demanarem abans i actualitzarem aquesta política.",
+        "Fem servir Google Analytics per saber quantes visites té el web, d'on venen, quines pàgines es miren i si acaben en un contacte. Així el podem millorar.",
+        "Només es carrega si prems «Acceptar» al banner de galetes. Si no ho acceptes, no es carrega ni desa res.",
+        "Galetes que desa: _ga i _ga_WXQWR7B60W. Serveixen per distingir un visitant d'un altre i duren com a màxim 13 mesos des de l'última visita.",
+        "Tenim desactivades les funcions publicitàries de Google Analytics i no hi enviem el que escrius als formularis.",
+      ],
+    },
+    {
+      heading: "Galetes de publicitat",
+      body: [
+        "No en fem servir cap. Si en el futur en posem, t'ho demanarem abans i actualitzarem aquesta política.",
       ],
     },
     {

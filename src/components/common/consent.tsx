@@ -6,43 +6,64 @@ import Link from "next/link";
 import { create } from "zustand";
 
 /**
- * Consentiment de galetes. Només hi ha una categoria opcional: Google Maps
- * (galetes de tercers). El web no fa servir analítica ni publicitat.
+ * Consentiment de galetes. Hi ha dues categories opcionals: Google Analytics
+ * (estadístiques) i Google Maps. El web no fa servir galetes de publicitat.
  */
-const KEY = "cookie-consent-v1";
+const KEY = "cookie-consent-v2";
+/** Versió antiga: només demanava pel mapa, i per tant no val per a l'analítica */
+const KEY_V1 = "cookie-consent-v1";
 
-type Choice = { maps: boolean; date: string };
+/** analytics és null mentre el visitant no ha respost el banner */
+type Choice = { maps: boolean; analytics: boolean | null; date: string };
 
 interface ConsentState {
   choice: Choice | null;
   hydrated: boolean;
   open: boolean;
   hydrate: () => void;
-  decide: (maps: boolean) => void;
+  decide: (accepta: boolean) => void;
+  showMap: () => void;
   reopen: () => void;
 }
 
-export const useConsent = create<ConsentState>((set) => ({
+const desa = (choice: Choice) => {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(choice));
+    localStorage.removeItem(KEY_V1);
+  } catch {}
+};
+
+export const useConsent = create<ConsentState>((set, get) => ({
   choice: null,
   hydrated: false,
   open: false,
   hydrate: () => {
     let choice: Choice | null = null;
     try {
-      const raw = localStorage.getItem(KEY);
+      const raw = localStorage.getItem(KEY) ?? localStorage.getItem(KEY_V1);
       if (raw) {
         const parsed = JSON.parse(raw) as Partial<Choice>;
-        if (typeof parsed.maps === "boolean") choice = { maps: parsed.maps, date: parsed.date ?? "" };
+        if (typeof parsed.maps === "boolean") {
+          choice = {
+            maps: parsed.maps,
+            analytics: typeof parsed.analytics === "boolean" ? parsed.analytics : null,
+            date: parsed.date ?? "",
+          };
+        }
       }
     } catch {}
-    set({ choice, hydrated: true, open: choice === null });
+    set({ choice, hydrated: true, open: typeof choice?.analytics !== "boolean" });
   },
-  decide: (maps) => {
-    const choice = { maps, date: new Date().toISOString() };
-    try {
-      localStorage.setItem(KEY, JSON.stringify(choice));
-    } catch {}
+  decide: (accepta) => {
+    const choice = { maps: accepta, analytics: accepta, date: new Date().toISOString() };
+    desa(choice);
     set({ choice, open: false });
+  },
+  /** «Mostra el mapa» només accepta el mapa, no l'analítica */
+  showMap: () => {
+    const choice = { maps: true, analytics: get().choice?.analytics ?? null, date: new Date().toISOString() };
+    desa(choice);
+    set({ choice });
   },
   reopen: () => set({ open: true }),
 }));
@@ -130,7 +151,7 @@ export const ConsentSettingsLink = ({ className = "" }: { className?: string }) 
 
 /** Mapa de Google que només es carrega amb consentiment */
 export const MapEmbed = ({ src, title, className = "" }: { src: string; title: string; className?: string }) => {
-  const { choice, hydrated, decide } = useConsent();
+  const { choice, hydrated, showMap } = useConsent();
   const allowed = choice?.maps === true;
 
   if (allowed) {
@@ -162,7 +183,7 @@ export const MapEmbed = ({ src, title, className = "" }: { src: string; title: s
         <>
           <button
             type="button"
-            onClick={() => decide(true)}
+            onClick={showMap}
             className="relative rounded-full border border-white/25 bg-white/5 px-[18px] py-[10px] text-[14px] text-white backdrop-blur transition-colors hover:border-white/60"
           >
             Mostra el mapa

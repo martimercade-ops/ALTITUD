@@ -13,6 +13,7 @@ import { ReducedMotion } from "@/components/common/reduced-motion";
 import { Guardia } from "@/components/common/guardia";
 import { WhatsappButton } from "@/components/common/whatsapp-button";
 import { ScrollLayout } from "@/layouts/scroll-layout";
+import { Analytics } from "@/components/common/analytics";
 import { ConsentBanner } from "@/components/common/consent";
 import { AnimPause } from "@/components/common/anim-pause";
 
@@ -63,6 +64,7 @@ export default function RootLayout({
           {children}
         </ScrollLayout>
         <ConsentBanner />
+        <Analytics />
         <AnimPause />
       </body>
     </html>

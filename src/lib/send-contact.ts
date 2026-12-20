@@ -1,3 +1,4 @@
+import { track } from "@/lib/analytics";
 import { apiFetch } from "@/lib/api-client";
 
 export interface ContactPayload {
@@ -48,5 +49,6 @@ export async function sendContact(
     // Temps des que s'ha obert la pàgina: els robots envien en mil·lisegons
     body: JSON.stringify({ ...payload, ms: Math.round(performance.now()) }),
   });
+  track("generate_lead", { form: window.location.pathname });
   return "sent";
 }
