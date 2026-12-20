@@ -36,6 +36,8 @@ export const ParlemView = () => {
               <div className="form-entra mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/60" style={{ animationDelay: "850ms" }}>
                 <a href={`tel:${tel}`} className="hover:text-accent-lime">{contact.phone}</a>
                 <span aria-hidden="true" className="h-1 w-1 rounded-full bg-white/30" />
+                <a href={`https://wa.me/${tel.replace("+", "")}?text=${encodeURIComponent(t("Hola! Vinc de la web d'Altitud Digital i voldria més informació."))}`} target="_blank" rel="noopener noreferrer" className="hover:text-accent-lime">WhatsApp</a>
+                <span aria-hidden="true" className="h-1 w-1 rounded-full bg-white/30" />
                 <a href={`mailto:${contact.email}`} className="hover:text-accent-lime">{contact.email}</a>
               </div>
 
@@ -63,7 +65,7 @@ export const ParlemView = () => {
             <div>
               <ParlemForm
                 services={services.map((s) => ({ slug: s.slug, label: t(s.name) }))}
-                topSlugs={[]}
+                options={["Web i botiga online", "Xarxes socials i vídeo", "SEO i publicitat", "IA, chatbots i CRM", "Marca i disseny"].map(t)}
                 unsureLabel={t("No ho sé, assessoreu-me")}
               />
               <div className="lg:hidden">

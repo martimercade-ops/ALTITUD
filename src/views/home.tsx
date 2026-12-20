@@ -5,6 +5,7 @@ import { Showcase } from "@/views/showcase";
 import { Works } from "@/views/works";
 import { Agencia360 } from "@/views/agencia-360";
 import { Eines } from "@/views/arrels";
+import { CtaFranja } from "@/views/cta-franja";
 import { ContactForm } from "@/views/contact-form";
 import { SiteFooter } from "@/views/site-footer";
 import { SiteNav } from "@/views/site-nav";
@@ -42,9 +43,11 @@ export const HomeView = ({ content = homeContent, robot = false }: HomeViewProps
       <Reviews content={reviews} />
       <About content={about} labelId={about.labelId} />
       <Showcase content={showcase} />
+      <CtaFranja titol="No saps per on començar?" text="Explica'ns què necessites en 1 minut. Et responem en menys de 24 h, sense compromís." />
       <Eines />
       <Diferencial />
       <Works content={works} />
+      <CtaFranja titol="El pròxim projecte pot ser el teu." text="Et direm què faríem nosaltres i quant costaria, amb un pressupost clar." />
       <Method content={T(methodContent)} />
       <Agencia360 />
       <Team content={team} />

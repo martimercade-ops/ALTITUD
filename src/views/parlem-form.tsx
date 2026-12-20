@@ -3,12 +3,14 @@
 import { Tx, useI18n } from "@/i18n/client";
 import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import Link from "next/link";
+import { track } from "@/lib/analytics";
 import { CONTACT_EMAIL, sendContact } from "@/lib/send-contact";
 
 export interface ParlemFormProps {
+  /** Tots els serveis, per preseleccionar-ne un si venim de la seva pàgina */
   services: { slug: string; label: string }[];
-  /** Serveis que es mostren d'entrada (buit = tots) */
-  topSlugs: string[];
+  /** Poques opcions generals: amb la llista sencera costa més decidir-se */
+  options: string[];
   unsureLabel: string;
 }
 
@@ -19,8 +21,7 @@ const REFERRALS = ["Boca-orella", "Google", "Instagram", "Anuncis", "Ja som clie
 
 const STEPS = [
   { title: "En què t'ajudem?", hint: "Tria tot el que t'interessi." },
-  { title: "Com et contactem?", hint: "Et responem en menys de 24 h." },
-  { title: "Gairebé hi som", hint: "Tot opcional. Ens ajuda a preparar-te una proposta millor." },
+  { title: "Com et contactem?", hint: "Et responem en menys de 24 h. Amb el telèfon o el correu n'hi ha prou." },
 ] as const;
 
 const field =
@@ -65,7 +66,7 @@ const Chip = ({ on, onClick, children, big }: { on: boolean; onClick: () => void
   </button>
 );
 
-export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps) => {
+export const ParlemForm = ({ services, options, unsureLabel }: ParlemFormProps) => {
   const { t, lang } = useI18n();
   const empty = { name: "", company: "", email: "", phone: "", message: "", company_url: "" };
   const [values, setValues] = useState(empty);
@@ -75,6 +76,7 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
   const [step, setStep] = useState(0);
   const [dir, setDir] = useState<1 | -1>(1);
   const [status, setStatus] = useState<Status>("idle");
+  const [arribada, setArribada] = useState("");
   const stepRef = useRef<HTMLDivElement>(null);
   const doneRef = useRef<HTMLDivElement>(null);
 
@@ -86,7 +88,10 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const match = services.find((s) => s.slug === params.get("servei"));
-    if (match) setSelected([match.label]);
+    if (match) {
+      setArribada(match.label);
+      setSelected([match.label]);
+    }
     if (params.get("cafe") === "virtual") {
       setValues((v) => ({ ...v, message: v.message || t("M'agradaria fer un cafè virtual (videotrucada de 20 minuts).") }));
     }
@@ -98,8 +103,8 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
   }, [step]);
 
   const chips = useMemo(
-    () => [...services.filter((s) => !topSlugs.length || topSlugs.includes(s.slug)).map((s) => s.label), unsureLabel],
-    [services, topSlugs, unsureLabel],
+    () => [...(arribada && !options.includes(arribada) ? [arribada] : []), ...options, unsureLabel],
+    [arribada, options, unsureLabel],
   );
 
   const set = (key: keyof typeof empty) => (e: { target: { value: string } }) =>
@@ -109,21 +114,14 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
     setSelected((cur) => (cur.includes(label) ? cur.filter((x) => x !== label) : [...cur, label]));
 
   const go = (to: number) => {
-    if (to > step && step === 1) {
-      const inputs = [...(stepRef.current?.querySelectorAll<HTMLInputElement>("input[required]") ?? [])];
-      const bad = inputs.find((i) => !i.checkValidity());
-      if (bad) {
-        bad.reportValidity();
-        return;
-      }
-    }
+    if (to === 1) track("form_step", { form: window.location.pathname });
     setDir(to > step ? 1 : -1);
     setStep(to);
   };
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (step < 2) return go(step + 1);
+    if (step < 1) return go(step + 1);
     if (status === "sending") return;
     setStatus("sending");
     try {
@@ -143,7 +141,7 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
 
   // Enter avança de pas (excepte dins del missatge)
   const onKeyDown = (e: KeyboardEvent<HTMLFormElement>) => {
-    if (e.key === "Enter" && !(e.target instanceof HTMLTextAreaElement) && step < 2) {
+    if (e.key === "Enter" && !(e.target instanceof HTMLTextAreaElement) && step < 1) {
       e.preventDefault();
       go(step + 1);
     }
@@ -175,13 +173,13 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
   const progress = ((step + 1) / STEPS.length) * 100;
 
   return (
-    <form onSubmit={onSubmit} onKeyDown={onKeyDown} className="form-aura flex min-h-[30rem] flex-col p-6 md:p-10 lg:min-h-[41rem]">
+    <form onSubmit={onSubmit} onKeyDown={onKeyDown} className="form-aura flex min-h-[30rem] flex-col p-6 md:p-10 lg:min-h-[38rem]">
       {/* Progrés */}
       <div className="flex items-center justify-between text-xs font-medium uppercase tracking-[0.2em] text-white/45">
         <span>
           <Tx>Pas</Tx> <span className="text-accent-lime">{step + 1}</span> {t("de")} {STEPS.length}
         </span>
-        <span>{t(step === 2 ? "Últim pas" : step === 1 ? "Quasi" : "1 minut")}</span>
+        <span>{t(step === 1 ? "Últim pas" : "1 minut")}</span>
       </div>
       <div className="mt-3 h-1 overflow-hidden rounded-full bg-white/10">
         <div className="h-full rounded-full bg-gradient-to-r from-[#2f5bff] to-accent-lime transition-[width] duration-700 ease-out" style={{ width: `${progress}%` }} />
@@ -195,7 +193,7 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
           <div className="mt-6 flex flex-wrap gap-2.5">
             {chips.map((label, i) => (
               <span key={label} className="contents" style={{ ["--i" as string]: i }}>
-                <Chip on={selected.includes(label)} onClick={() => toggle(label)}>
+                <Chip big on={selected.includes(label)} onClick={() => toggle(label)}>
                   {label}
                 </Chip>
               </span>
@@ -204,31 +202,12 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
         )}
 
         {step === 1 && (
-          <div className="mt-6 grid gap-3 sm:grid-cols-2">
+          <div className="mt-6 flex flex-col gap-4">
+            <div className="grid gap-3 sm:grid-cols-2">
             <Input id="name" label={t("Nom")} autoComplete="name" required value={values.name} onChange={set("name")} />
-            <Input id="company" label={t("Empresa")} autoComplete="organization" required value={values.company} onChange={set("company")} />
-            <Input id="email" label={t("Correu electrònic")} type="email" inputMode="email" autoComplete="email" required value={values.email} onChange={set("email")} />
-            <Input id="phone" label={t("Telèfon")} type="tel" inputMode="tel" autoComplete="tel" required value={values.phone} onChange={set("phone")} />
-          </div>
-        )}
-
-        {step === 2 && (
-          <div className="mt-5 flex flex-col gap-5">
-            <div>
-              <p className="mb-2 text-[13px] text-white/60"><Tx>Quant inverteixes ara en màrqueting?</Tx></p>
-              <div className="flex flex-wrap gap-2">
-                {BUDGETS.map((b) => (
-                  <Chip key={b} on={budget === b} onClick={() => setBudget(budget === b ? "" : b)}>{t(b)}</Chip>
-                ))}
-              </div>
-            </div>
-            <div>
-              <p className="mb-2 text-[13px] text-white/60"><Tx>Com ens has conegut?</Tx></p>
-              <div className="flex flex-wrap gap-2">
-                {REFERRALS.map((r) => (
-                  <Chip key={r} on={referral === r} onClick={() => setReferral(referral === r ? "" : r)}>{t(r)}</Chip>
-                ))}
-              </div>
+            <Input id="company" label={`${t("Empresa")} (${t("opcional")})`} autoComplete="organization" value={values.company} onChange={set("company")} />
+            <Input id="email" label={t("Correu electrònic")} type="email" inputMode="email" autoComplete="email" required={!values.phone.trim()} value={values.email} onChange={set("email")} />
+            <Input id="phone" label={t("Telèfon")} type="tel" inputMode="tel" autoComplete="tel" pattern="[0-9+\(\)\s.\-]{6,}" required={!values.email.trim()} value={values.phone} onChange={set("phone")} />
             </div>
             <div className="relative">
               <textarea
@@ -247,8 +226,33 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
                 <Tx>Alguna cosa més? Explica&apos;ns el projecte</Tx>
               </label>
             </div>
+            <details className="group">
+              <summary className="inline-flex cursor-pointer list-none items-center gap-2 text-sm text-white/60 hover:text-white [&::-webkit-details-marker]:hidden">
+                <span aria-hidden="true" className="text-accent-lime transition-transform group-open:rotate-45">+</span>
+                <Tx>Afegir més detalls (opcional)</Tx>
+              </summary>
+              <div className="mt-4 flex flex-col gap-5">
+            <div>
+              <p className="mb-2 text-[13px] text-white/60"><Tx>Quant inverteixes ara en màrqueting?</Tx></p>
+              <div className="flex flex-wrap gap-2">
+                {BUDGETS.map((b) => (
+                  <Chip key={b} on={budget === b} onClick={() => setBudget(budget === b ? "" : b)}>{t(b)}</Chip>
+                ))}
+              </div>
+            </div>
+            <div>
+              <p className="mb-2 text-[13px] text-white/60"><Tx>Com ens has conegut?</Tx></p>
+              <div className="flex flex-wrap gap-2">
+                {REFERRALS.map((r) => (
+                  <Chip key={r} on={referral === r} onClick={() => setReferral(referral === r ? "" : r)}>{t(r)}</Chip>
+                ))}
+              </div>
+            </div>
+              </div>
+            </details>
           </div>
         )}
+
       </div>
 
       {/* Camp trampa contra robots: invisible per a les persones */}
@@ -279,9 +283,7 @@ export const ParlemForm = ({ services, topSlugs, unsureLabel }: ParlemFormProps)
               ? selected.length
                 ? `${t("Continuar")} · ${selected.length} ${t(selected.length === 1 ? "servei" : "serveis")}`
                 : t("Continuar")
-              : step === 1
-                ? t("Continuar")
-                : t("Enviar i rebre proposta")}
+              : t("Enviar i rebre proposta")}
           <span className="flex h-10 w-10 items-center justify-center rounded-full bg-black text-accent-lime transition-transform group-hover:translate-x-0.5">→</span>
         </button>
       </div>

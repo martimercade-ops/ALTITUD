@@ -14,12 +14,14 @@ import {
 import { dbConfigurada } from "@/lib/panell/db";
 import { creaLead } from "@/lib/panell/leads";
 
-const contactSchema = z.object({
+const contactSchema = z
+  .object({
   name: z.string().trim().min(1).max(100),
   surname: z.string().trim().max(100).optional().default(""),
   company: z.string().trim().max(150).optional().default(""),
   subject: z.string().trim().max(200).optional().default(""),
-  email: z.email().max(200),
+  /** Correu o telèfon: n'hi ha prou amb un dels dos */
+  email: z.union([z.literal(""), z.email().max(200)]).optional().default(""),
   phone: z.string().trim().max(40).optional().default(""),
   website: z.string().trim().max(200).optional().default(""),
   services: z.array(z.string().max(80)).max(20).optional().default([]),
@@ -32,7 +34,8 @@ const contactSchema = z.object({
   company_url: z.string().max(2000).optional().default(""),
   /** Mil·lisegons des que es va obrir la pàgina fins a enviar */
   ms: z.number().nonnegative().max(1e10).optional(),
-});
+})
+  .refine((c) => c.email || c.phone.replace(/\D/g, "").length >= 6, { message: "Cal un correu o un telèfon.", path: ["email"] });
 
 type Contact = z.infer<typeof contactSchema>;
 
@@ -84,8 +87,9 @@ export const POST = handle(async (req) => {
     return { sent: true, ref: crypto.randomUUID().slice(0, 8) };
   }
 
-  if (limitSuperat(ip, input.email)) {
-    console.warn(`[api/contact] límit superat · ${ip} · ${input.email}`);
+  const contacte = input.email || input.phone.replace(/\D/g, "");
+  if (limitSuperat(ip, contacte)) {
+    console.warn(`[api/contact] límit superat · ${ip} · ${contacte}`);
     throw new ApiError(429, "too_many", "Massa enviaments seguits. Torna-ho a provar més tard o truca'ns.");
   }
 
@@ -93,7 +97,7 @@ export const POST = handle(async (req) => {
   const text = toText(input);
   const ref = crypto.randomUUID().slice(0, 8);
   // Registre de la sol·licitud als logs del servidor (Hostinger → Registros de tiempo de ejecución)
-  console.info(`[api/contact] sol·licitud ${ref} · ${input.source || "web"} · ${input.email}`);
+  console.info(`[api/contact] sol·licitud ${ref} · ${input.source || "web"} · ${contacte}`);
 
   // Desa la sol·licitud al panell (CRM). Si falla, el correu s'envia igualment.
   let desada = false;
@@ -130,7 +134,8 @@ export const POST = handle(async (req) => {
       await transport.sendMail({
         from: `"Web Altitud Digital" <${env.SMTP_FROM ?? env.SMTP_USER}>`,
         to: env.CONTACT_TO ?? "marti.mercade@altitudigital.com",
-        replyTo: { name: `${input.name} ${input.surname}`.trim(), address: input.email },
+        // Sense correu no hi ha a qui respondre: cal trucar-li
+        ...(input.email && { replyTo: { name: `${input.name} ${input.surname}`.trim(), address: input.email } }),
         subject: (input.subject || `Nova sol·licitud de ${input.name} ${input.surname}`.trim()).replace(/[\r\n]+/g, " "),
         text,
         html: `<pre style="font-family:inherit;font-size:14px;line-height:1.6">${escape(text)}</pre>`,

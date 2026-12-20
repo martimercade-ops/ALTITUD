@@ -22,6 +22,8 @@ export interface HeroContent {
   secondaryCta: { label: string; href: string };
   insightTitle: string;
   insightBody: string;
+  /** Prova de confiança amb estrelles, sota el text */
+  proof?: string;
   stats?: HeroStat[];
 }
 
@@ -110,6 +112,7 @@ export const Hero = ({ content }: HeroProps) => {
     secondaryCta,
     insightTitle,
     insightBody,
+    proof,
     stats = [],
   } = content;
 
@@ -243,13 +246,22 @@ export const Hero = ({ content }: HeroProps) => {
               >
                 {insightBody}
               </animated.p>
+              {proof && (
+                <animated.p
+                  style={revealStyle(4)}
+                  className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-white/85 hero-lletra [will-change:transform,opacity]"
+                >
+                  <span aria-hidden="true" className="tracking-[0.1em] text-accent-lime">★★★★★</span>
+                  {proof}
+                </animated.p>
+              )}
               <animated.div
                 style={revealStyle(5)}
-                className="mt-8 flex items-center gap-6 hero-lletra [will-change:transform,opacity]"
+                className="mt-6 flex items-center gap-6 hero-lletra [will-change:transform,opacity]"
               >
                 <a
                   href={cta.href}
-                  className="rounded-full bg-white px-6 py-3 text-sm font-medium text-black hover:bg-white/90"
+                  className="rounded-full bg-accent-lime px-6 py-3.5 text-[15px] font-semibold text-black transition-transform hover:scale-[1.02]"
                 >
                   {cta.label}
                 </a>

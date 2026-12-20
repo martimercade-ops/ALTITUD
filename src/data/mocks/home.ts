@@ -73,7 +73,8 @@ export const homeContent: HomeContent = {
     titleLines: ["Generem negoci a", "empreses d'Andorra."],
     sectionLabel: "Inici",
     image: { src: `${A}/nevado-hero.jpg`, alt: "Cim nevat al capvespre, protagonista al centre de la imatge" },
-    cta: { label: "Parlem", href: PARLEM_HREF },
+    cta: { label: "Demana pressupost", href: PARLEM_HREF },
+    proof: "4,9 a Google · +100 empreses d'Andorra",
     secondaryCta: { label: "Veure projectes", href: "/projectes" },
     insightTitle: "Agència de màrqueting digital 360° a Andorra.",
     insightBody:
