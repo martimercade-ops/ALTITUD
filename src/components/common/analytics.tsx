@@ -8,6 +8,16 @@ import { GA_ID, track } from "@/lib/analytics";
 
 const DOMINIS = ["altitudigital.com", "www.altitudigital.com"];
 
+/** Navegadors de l'equip: han entrat al panell privat. Les seves visites surten marcades com a internes. */
+const INTERN = "altitud-equip";
+const esIntern = () => {
+  try {
+    return localStorage.getItem(INTERN) === "1";
+  } catch {
+    return false;
+  }
+};
+
 /** Contactes que no passen pel formulari */
 const metode = (href: string) =>
   href.startsWith("https://wa.me/") ? "whatsapp"
@@ -34,6 +44,13 @@ export const Analytics = () => {
   const actiu = acceptat && !/^\/panell(\/|$)/.test(ruta);
 
   useEffect(() => {
+    if (!/^\/panell(\/|$)/.test(ruta) || /^\/panell\/(entrar|invitacio|configura)/.test(ruta)) return;
+    try {
+      localStorage.setItem(INTERN, "1");
+    } catch {}
+  }, [ruta]);
+
+  useEffect(() => {
     if (!hydrated || !DOMINIS.includes(window.location.hostname)) return;
     const w = window as unknown as Record<string, unknown>;
     w[`ga-disable-${GA_ID}`] = !actiu;
@@ -57,6 +74,8 @@ export const Analytics = () => {
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
       cookie_expires: 60 * 60 * 24 * 390,
+      // El filtre de trànsit intern d'Analytics exclou aquestes visites
+      ...(esIntern() && { traffic_type: "internal" }),
     });
     const s = document.createElement("script");
     s.async = true;
