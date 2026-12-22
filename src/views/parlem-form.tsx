@@ -8,7 +8,7 @@ import { CONTACT_EMAIL, sendContact } from "@/lib/send-contact";
 
 export interface ParlemFormProps {
   /** Tots els serveis, per preseleccionar-ne un si venim de la seva pàgina */
-  services: { slug: string; label: string }[];
+  services: { slug: string; label: string; plans?: { id: string; name: string }[] }[];
   /** Poques opcions generals: amb la llista sencera costa més decidir-se */
   options: string[];
   unsureLabel: string;
@@ -91,6 +91,11 @@ export const ParlemForm = ({ services, options, unsureLabel }: ParlemFormProps) 
     if (match) {
       setArribada(match.label);
       setSelected([match.label]);
+    }
+    // Pla triat a la pàgina del servei (?pla=): només s'accepta si existeix
+    const pla = match?.plans?.find((p) => p.id === params.get("pla"));
+    if (pla) {
+      setValues((v) => ({ ...v, message: v.message || `${t("M'interessa aquest pla de manteniment web:")} ${pla.name}` }));
     }
     if (params.get("cafe") === "virtual") {
       setValues((v) => ({ ...v, message: v.message || t("M'agradaria fer un cafè virtual (videotrucada de 20 minuts).") }));

@@ -7,6 +7,21 @@ export interface ServiceStep {
   text: string;
 }
 
+export interface ServicePlan {
+  /** Identificador per a l'enllaç al formulari (?pla=) */
+  id: string;
+  name: string;
+  /** Preu mensual en euros, impostos a part */
+  price: number;
+  /** Preu si es paga tot l'any de cop */
+  yearly: number;
+  ideal: string;
+  /** Temps de canvis inclòs cada mes */
+  changes: string;
+  features: string[];
+  featured?: boolean;
+}
+
 export interface Service {
   slug: string;
   group: ServiceGroup;
@@ -28,6 +43,9 @@ export interface Service {
   /** Eines amb què treballem en aquest servei */
   tools?: string[];
   /** Fotos de feina recent feta per l'equip */
+  /** Plans mensuals amb preu, si el servei en té */
+  plans?: ServicePlan[];
+  faqs?: { q: string; a: string }[];
   gallery?: { src: string; alt: string; client: string; caption: string }[];
 }
 
@@ -56,6 +74,13 @@ const STEPS_IA: ServiceStep[] = [
   { title: "Disseny", text: "Proposem la solució a mida, connectada a les eines que ja fas servir." },
   { title: "Implantació", text: "La posem en marxa, la provem amb casos reals i formem l'equip." },
   { title: "Acompanyament", text: "Revisem el rendiment i la fem evolucionar amb el teu negoci." },
+];
+
+const STEPS_MANTENIMENT: ServiceStep[] = [
+  { title: "Revisió", text: "Mirem com està la web: versions, plugins, còpies, velocitat i seguretat." },
+  { title: "Posada a punt", text: "Fem una còpia completa i ho deixem tot actualitzat i protegit." },
+  { title: "Cura mensual", text: "Actualitzem, vigilem i fem els canvis que ens demanis." },
+  { title: "Informe", text: "Et diem què hem fet i què convé millorar, sense tecnicismes." },
 ];
 
 export const services: Service[] = [
@@ -113,7 +138,7 @@ export const services: Service[] = [
     short: "Webs que converteixen visites en clients.",
     headline: "Webs que treballen per al teu negoci.",
     intro:
-      "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb WordPress, WooCommerce, Shopify, PrestaShop o a mida, i manteniment inclòs perquè no t'hagis de preocupar de res.",
+      "Dissenyem i desenvolupem webs i botigues online ràpides, fàcils de gestionar i pensades per convertir. Des d'una web corporativa fins a un e-commerce complet, amb WordPress, WooCommerce, Shopify, PrestaShop o a mida, i plans de manteniment perquè no t'hagis de preocupar de res.",
     image: `${A}/serveis/foto-web-ecommerce.jpg`,
     includes: [
       { title: "Webs corporatives", text: "Una imatge professional que transmet confiança des del primer clic." },
@@ -126,6 +151,83 @@ export const services: Service[] = [
     tools: ["WordPress", "Elementor", "WooCommerce", "Shopify", "PrestaShop", "Figma", "Hostinger"],
     steps: STEPS_MARKETING,
     projectTags: ["Web"],
+  },
+  {
+    slug: "manteniment-web",
+    group: "marketing",
+    name: "Manteniment web",
+    prefix: "Manteniment",
+    suffix: "web i WordPress",
+    short: "La teva web al dia, segura i sense maldecaps.",
+    headline: "La teva web, sempre a punt.",
+    intro:
+      "Ens encarreguem de la teva web cada mes: actualitzacions, còpies de seguretat, protecció i els canvis que necessitis. Per a WordPress, WooCommerce i webs a mida, l'hàgim fet nosaltres o no.",
+    image: `${A}/codi.jpg`,
+    includes: [
+      { title: "Actualitzacions", text: "WordPress, plantilla i plugins al dia, i comprovem que tot segueixi funcionant." },
+      { title: "Còpies de seguretat", text: "Si alguna cosa falla, recuperem la web a partir de l'última còpia." },
+      { title: "Seguretat", text: "Tallafoc, revisió de malware i certificat SSL sempre vigent." },
+      { title: "Vigilància", text: "Un sistema comprova que la web estigui en línia i ens avisa si cau." },
+      { title: "Canvis de contingut", text: "Textos, fotos, horaris, preus o productes: ens ho demanes i ho fem." },
+      { title: "Velocitat", text: "Netegem i optimitzem perquè la web carregui ràpid, també al mòbil." },
+    ],
+    plans: [
+      {
+        id: "basic",
+        name: "Bàsic",
+        price: 50,
+        yearly: 500,
+        ideal: "Per a webs corporatives que canvien poc.",
+        changes: "30 minuts de canvis al mes",
+        features: [
+          "Actualitzacions mensuals",
+          "Còpia de seguretat setmanal",
+          "Certificat SSL i vigilància de caigudes",
+          "Suport per correu, resposta en 48 h laborables",
+        ],
+      },
+      {
+        id: "pro",
+        name: "Pro",
+        price: 90,
+        yearly: 900,
+        ideal: "Per a negocis que reben clients per la web.",
+        changes: "1 hora de canvis al mes",
+        featured: true,
+        features: [
+          "Actualitzacions setmanals",
+          "Còpia de seguretat diària",
+          "Tallafoc i revisió de malware",
+          "Neteja de la web si hi ha un atac",
+          "Revisió de velocitat i informe mensual",
+          "Suport per WhatsApp, resposta en 24 h laborables",
+        ],
+      },
+      {
+        id: "total",
+        name: "Total",
+        price: 200,
+        yearly: 2000,
+        ideal: "Per a botigues online i webs que canvien sovint.",
+        changes: "3 hores de canvis al mes",
+        features: [
+          "Tot el que inclou el pla Pro",
+          "Actualitzacions provades abans en una còpia",
+          "Comprovació de comandes i pagaments",
+          "Prioritat: resposta el mateix dia laborable",
+          "Reunió de millores cada trimestre",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Hi ha permanència?", a: "No. Els plans són mensuals i et pots donar de baixa quan vulguis. Si pagues tot l'any de cop, et surten dos mesos gratis." },
+      { q: "Podeu mantenir una web que no heu fet vosaltres?", a: "Sí. Primer la revisem i, si cal posar-la al dia abans de començar, et passem un pressupost a part." },
+      { q: "El domini i el servidor estan inclosos?", a: "No, van a part: el servidor costa 100 € l'any i el domini 30 € l'any. Si ja els tens en un altre lloc, treballem amb el teu proveïdor." },
+      { q: "Què passa si necessito més canvis?", a: "Cada hora extra són 50 €. T'avisem sempre abans de començar. Les pàgines noves o els redissenys es pressuposten a part." },
+      { q: "Què passa si no mantinc la web?", a: "Un WordPress sense actualitzar és més fàcil d'atacar i, amb el temps, poden fallar els formularis, el disseny o els pagaments." },
+    ],
+    tools: ["WordPress", "Elementor", "WooCommerce", "Wordfence", "Cloudflare", "Hostinger"],
+    steps: STEPS_MANTENIMENT,
   },
   {
     slug: "disseny-ux-ui",

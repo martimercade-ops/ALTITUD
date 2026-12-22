@@ -497,7 +497,7 @@ export const articlesCa: ArticleCa[] = [
       {
         h2: "Costos que no has d'oblidar",
         p: [
-          "Una web no s'acaba el dia que es publica. Compta amb el domini (uns 30 € l'any), el servidor (uns 100 € l'any) i el manteniment: a Altitud Digital tenim manteniment des de 50 € al mes, sense permanència, i un pla de canvis il·limitats per a qui actualitza sovint.",
+          "Una web no s'acaba el dia que es publica. Compta amb el domini (uns 30 € l'any), el servidor (uns 100 € l'any) i el manteniment: a Altitud Digital tenim manteniment des de 50 € al mes, sense permanència, i [plans amb més hores de canvis](/serveis/manteniment-web) per a qui actualitza sovint.",
         ],
       },
       {
