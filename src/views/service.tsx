@@ -10,7 +10,7 @@ import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { SERVICE_GROUP_LABEL, serviceHref, services, type Service } from "@/data/mocks/services";
 
-import { ServiceFaqs, ServicePlans } from "@/views/service-plans";
+import { ServiceCompare, ServiceFaqs, ServicePlans } from "@/views/service-plans";
 
 /** Serveis de projecte que es poden finançar */
 const FINANCABLES = new Set(["web-ecommerce", "disseny-ux-ui", "branding", "audiovisual", "chatbots-ia", "crm-erp-a-mida", "ia-automatitzacions", "ciberseguretat", "marketing-immobiliari"]);
@@ -103,6 +103,7 @@ export const ServiceView = ({ service: serviceCa }: ServiceViewProps) => {
 
         {/* Plans i preus */}
         {service.plans && <ServicePlans plans={service.plans} parlem={parlem} />}
+        {service.plans && service.compare && <ServiceCompare plans={service.plans} rows={service.compare} extras={service.extras} />}
 
         {service.tools && service.tools.length > 0 && (
           <section aria-label={t("Eines")} className="mx-auto -mt-12 max-w-6xl px-6 pb-24 md:-mt-16 md:px-10 md:pb-28">

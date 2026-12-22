@@ -45,6 +45,10 @@ export interface Service {
   /** Fotos de feina recent feta per l'equip */
   /** Plans mensuals amb preu, si el servei en té */
   plans?: ServicePlan[];
+  /** Taula comparativa: un valor per pla, en el mateix ordre (true = inclòs, false = no) */
+  compare?: { label: string; values: (string | boolean)[] }[];
+  /** El que no entra a cap pla i es cobra a part */
+  extras?: { label: string; price: string }[];
   faqs?: { q: string; a: string }[];
   gallery?: { src: string; alt: string; client: string; caption: string }[];
 }
@@ -218,6 +222,27 @@ export const services: Service[] = [
           "Reunió de millores cada trimestre",
         ],
       },
+    ],
+    compare: [
+      { label: "Canvis de textos, fotos o preus", values: ["30 min al mes", "1 h al mes", "3 h al mes"] },
+      { label: "Actualitzacions de WordPress, plantilla i plugins", values: ["Cada mes", "Cada setmana", "Cada setmana"] },
+      { label: "Còpies de seguretat", values: ["Cada setmana", "Cada dia", "Cada dia"] },
+      { label: "Certificat SSL", values: [true, true, true] },
+      { label: "Vigilància de caigudes", values: [true, true, true] },
+      { label: "Tallafoc i revisió de malware", values: [false, true, true] },
+      { label: "Neteja de la web si hi ha un atac", values: [false, true, true] },
+      { label: "Revisió de velocitat i informe mensual", values: [false, true, true] },
+      { label: "Actualitzacions provades abans en una còpia", values: [false, false, true] },
+      { label: "Comprovació de comandes i pagaments", values: [false, false, true] },
+      { label: "Reunió de millores cada trimestre", values: [false, false, true] },
+      { label: "Suport", values: ["Correu", "WhatsApp", "WhatsApp"] },
+      { label: "Temps de resposta", values: ["48 h laborables", "24 h laborables", "El mateix dia laborable"] },
+    ],
+    extras: [
+      { label: "Servidor", price: "100 € l'any" },
+      { label: "Domini", price: "30 € l'any" },
+      { label: "Hora extra de canvis", price: "50 €" },
+      { label: "Pàgines noves i redissenys", price: "Pressupost a part" },
     ],
     faqs: [
       { q: "Hi ha permanència?", a: "No. Els plans són mensuals i et pots donar de baixa quan vulguis. Si pagues tot l'any de cop, et surten dos mesos gratis." },
