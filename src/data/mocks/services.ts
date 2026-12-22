@@ -11,10 +11,14 @@ export interface ServicePlan {
   /** Identificador per a l'enllaç al formulari (?pla=) */
   id: string;
   name: string;
-  /** Preu mensual en euros, impostos a part */
-  price: number;
-  /** Preu si es paga tot l'any de cop */
-  yearly: number;
+  /** Preu en euros, impostos a part: mensual, o únic si hi ha `unic`. Sense preu = a mida */
+  price?: number;
+  /** Preu si es paga tot l'any de cop (oferta 10+2) */
+  yearly?: number;
+  /** Text davant d'un preu de pagament únic («Des de») */
+  unic?: string;
+  /** Línia sota el preu, si no hi ha preu anual */
+  nota?: string;
   ideal: string;
   /** Temps de canvis inclòs cada mes */
   changes: string;
@@ -50,8 +54,6 @@ export interface Service {
   plansNote?: string;
   /** Enllaç a un servei relacionat, sota la nota */
   plansLink?: { label: string; href: string };
-  /** Mostra primer el preu anual */
-  yearlyFirst?: boolean;
   /** Bons d'hores de prepagament */
   bons?: { id: string; name: string; price: number; hour: number }[];
   /** Taula comparativa: un valor per pla, en el mateix ordre (true = inclòs, false = no) */
@@ -168,9 +170,9 @@ export const services: Service[] = [
   {
     slug: "manteniment-web",
     group: "marketing",
-    name: "Manteniment web",
+    name: "Manteniment i seguretat web",
     prefix: "Manteniment",
-    suffix: "web i WordPress",
+    suffix: "i seguretat web",
     short: "La teva web al dia, segura i sense maldecaps.",
     headline: "La teva web, sempre a punt.",
     intro:
@@ -179,23 +181,24 @@ export const services: Service[] = [
     includes: [
       { title: "Actualitzacions", text: "WordPress, plantilla i plugins al dia, i comprovem que tot segueixi funcionant." },
       { title: "Còpies de seguretat", text: "Si alguna cosa falla, recuperem la web a partir de l'última còpia." },
-      { title: "Seguretat", text: "Tallafoc, revisió de malware i certificat SSL sempre vigent." },
+      { title: "Seguretat", text: "Antispam, tallafoc, revisió de malware i certificat SSL a tots els plans." },
       { title: "Vigilància", text: "Un sistema comprova que la web estigui en línia i ens avisa si cau." },
       { title: "Canvis de contingut", text: "Textos, fotos, horaris, preus o productes: ens ho demanes i ho fem." },
       { title: "Velocitat", text: "Netegem i optimitzem perquè la web carregui ràpid, també al mòbil." },
     ],
-    plansLink: { label: "Només vols protegir la web? Mira els plans de ciberseguretat i antispam", href: "/serveis/ciberseguretat" },
+    plansLink: { label: "T'han hackejat la web o només vols protegir-la? Mira la pàgina de ciberseguretat", href: "/serveis/ciberseguretat" },
     plans: [
       {
         id: "basic",
         name: "Bàsic",
-        price: 75,
-        yearly: 750,
-        ideal: "La teva web al dia.",
+        price: 80,
+        yearly: 800,
+        ideal: "La teva web al dia i amb la protecció bàsica.",
         changes: "30 minuts de canvis al mes",
         features: [
           "Actualitzacions mensuals",
           "Còpia de seguretat setmanal",
+          "Antispam, tallafoc i revisió mensual de malware",
           "Certificat SSL i vigilància de caigudes",
           "Suport per correu, resposta en 48 h laborables",
         ],
@@ -203,15 +206,15 @@ export const services: Service[] = [
       {
         id: "pro",
         name: "Pro",
-        price: 120,
-        yearly: 1200,
-        ideal: "La teva web al dia i protegida.",
+        price: 130,
+        yearly: 1300,
+        ideal: "La teva web cuidada i vigilada cada dia.",
         changes: "1 hora de canvis al mes",
         featured: true,
         features: [
           "Actualitzacions setmanals",
           "Còpia de seguretat diària",
-          "Protecció Plus inclosa: tallafoc, antispam i revisió de malware",
+          "Antispam, tallafoc i revisió diària de malware",
           "Una neteja l'any si hi ha un atac",
           "Revisió de velocitat i informe mensual",
           "Suport per WhatsApp, resposta en 24 h laborables",
@@ -220,8 +223,8 @@ export const services: Service[] = [
       {
         id: "illimitat",
         name: "Il·limitat",
-        price: 350,
-        yearly: 3500,
+        price: 375,
+        yearly: 3750,
         ideal: "Demana els canvis que vulguis.",
         changes: "Canvis sense límit, d'un en un",
         features: [
@@ -240,8 +243,9 @@ export const services: Service[] = [
       { label: "Còpies de seguretat", values: ["Cada setmana", "Cada dia", "Cada dia"] },
       { label: "Certificat SSL", values: [true, true, true] },
       { label: "Vigilància de caigudes", values: [true, true, true] },
-      { label: "Tallafoc, antispam i revisió de malware", values: [false, true, true] },
-      { label: "Neteja de la web si hi ha un atac", values: [false, "1 l'any", "1 l'any"] },
+      { label: "Antispam i tallafoc", values: [true, true, true] },
+      { label: "Revisió de malware", values: ["Cada mes", "Cada dia", "Cada dia"] },
+      { label: "Neteja de la web si hi ha un atac", values: ["Pressupost a part", "1 l'any", "1 l'any"] },
       { label: "Revisió de velocitat i informe mensual", values: [false, true, true] },
       { label: "Actualitzacions provades abans en una còpia", values: [false, false, true] },
       { label: "Comprovació de comandes i pagaments", values: [false, false, true] },
@@ -260,8 +264,9 @@ export const services: Service[] = [
       { id: "bo-10", name: "Bo de 10 hores", price: 500, hour: 50 },
     ],
     faqs: [
-      { q: "Hi ha permanència?", a: "No. Els plans són mensuals i et pots donar de baixa quan vulguis. Si pagues tot l'any de cop, et surten dos mesos gratis." },
+      { q: "Hi ha permanència?", a: "No. Els plans són mensuals i et pots donar de baixa quan vulguis. Amb l'oferta 10+2, si pagues l'any de cop, pagues 10 mesos i en tens 12." },
       { q: "Com funcionen els canvis il·limitats?", a: "Ens demanes tants canvis com vulguis i els fem d'un en un, per ordre. Quan n'acabem un, comencem el següent. Cada canvi pot ser de fins a 1 hora de feina. Les pàgines noves, els redissenys i les funcions noves es pressuposten a part." },
+      { q: "L'antispam també serveix per al correu?", a: "No. Protegeix els formularis i els comentaris de la web, no la bústia de correu. Si necessites protegir el correu, t'ho mirem a part." },
       { q: "Podeu mantenir una web que no heu fet vosaltres?", a: "Sí. Primer la revisem i, si cal posar-la al dia abans de començar, et passem un pressupost a part." },
       { q: "El domini i el servidor estan inclosos?", a: "No, van a part: el servidor costa 100 € l'any i el domini 30 € l'any. Si ja els tens en un altre lloc, treballem amb el teu proveïdor." },
       { q: "Què passa si necessito més canvis?", a: "Amb un pla, cada hora extra són 50 €. T'avisem sempre abans de començar. Les pàgines noves o els redissenys es pressuposten a part." },
@@ -582,39 +587,38 @@ export const services: Service[] = [
       { title: "Formació de l'equip", text: "Aprèn a detectar enganys i a treballar de manera segura." },
       { title: "Monitoratge", text: "Vigilem la web i t'avisem si alguna cosa no va bé." },
     ],
-    plansTitle: "Protegeix la teva web tot l'any.",
-    plansNote: "L'antispam protegeix els formularis i els comentaris de la web, no la bústia de correu. Sense permanència si pagues mes a mes. Preus sense IGI.",
-    plansLink: { label: "El manteniment Pro ja inclou la Protecció Plus: mira els plans de manteniment", href: "/serveis/manteniment-web" },
-    yearlyFirst: true,
+    plansTitle: "Tres maneres de protegir-te.",
+    plansNote: "L'antispam protegeix els formularis i els comentaris de la web, no la bústia de correu. Preus sense IGI.",
+    plansLink: { label: "Tots els plans de manteniment ja inclouen seguretat: mira'ls", href: "/serveis/manteniment-web" },
     plans: [
       {
         id: "proteccio",
-        name: "Protecció",
-        price: 25,
-        yearly: 250,
-        ideal: "Per aturar l'spam i els atacs més habituals.",
-        changes: "Revisió de malware cada mes",
-        features: ["Antispam als formularis i comentaris", "Tallafoc contra atacs automàtics", "Accés amb doble factor"],
+        name: "Només protecció",
+        price: 65,
+        yearly: 650,
+        ideal: "Per a webs que ja tenen qui les actualitzi i les canviï.",
+        changes: "Vigilància cada dia",
+        featured: true,
+        features: ["Antispam als formularis i comentaris", "Tallafoc i accés amb doble factor", "Revisió diària de malware", "Còpia de seguretat diària", "Una neteja l'any si hi ha un atac"],
       },
       {
-        id: "proteccio-plus",
-        name: "Protecció Plus",
-        price: 45,
-        yearly: 450,
-        ideal: "Per a webs que reben clients o guarden dades.",
-        changes: "Revisió de malware cada dia",
-        featured: true,
-        features: ["Tot el que inclou Protecció", "Còpia de seguretat diària", "Actualitzacions de seguretat", "Una neteja l'any si hi ha un atac"],
+        id: "neteja",
+        name: "Web hackejada",
+        price: 390,
+        unic: "Des de",
+        nota: "Pagament únic, segons l'estat de la web",
+        ideal: "Per a webs infectades, que redirigeixen o que han caigut.",
+        changes: "Neteja i recuperació",
+        features: ["Còpia de l'estat actual", "Neteja del malware", "Canvi d'accessos i contrasenyes", "Tanquem la porta per on han entrat"],
       },
-    ],
-    compare: [
-      { label: "Antispam als formularis i comentaris", values: [true, true] },
-      { label: "Tallafoc contra atacs automàtics", values: [true, true] },
-      { label: "Accés amb doble factor", values: [true, true] },
-      { label: "Revisió de malware", values: ["Cada mes", "Cada dia"] },
-      { label: "Còpies de seguretat", values: [false, "Cada dia"] },
-      { label: "Actualitzacions de seguretat", values: [false, true] },
-      { label: "Neteja de la web si hi ha un atac", values: ["Pressupost a part", "1 l'any"] },
+      {
+        id: "auditoria",
+        name: "Auditoria per a empreses",
+        nota: "Et passem un pressupost tancat",
+        ideal: "Per saber on ets vulnerable abans que ho descobreixi algú altre.",
+        changes: "Web, correu, comptes i ordinadors",
+        features: ["Revisió d'accessos i contrasenyes", "Protecció del correu contra la suplantació", "Informe amb les prioritats, sense tecnicismes", "Formació per detectar enganys"],
+      },
     ],
     tools: ["Cloudflare", "Wordfence", "Google Workspace", "Microsoft 365", "Hostinger"],
     steps: STEPS_IA,

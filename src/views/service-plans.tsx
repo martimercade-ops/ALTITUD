@@ -5,7 +5,7 @@ import type { Service } from "@/data/mocks/services";
 /** Targetes amb els plans mensuals d'un servei. Els textos ja arriben traduïts. */
 export const ServicePlans = ({ service, parlem }: { service: Service; parlem: string }) => {
   const { t, lang } = getI18n();
-  const { plans = [], yearlyFirst: anual, plansLink } = service;
+  const { plans = [], plansLink } = service;
   const num = (n: number) => new Intl.NumberFormat(lang, { useGrouping: "always" } as Intl.NumberFormatOptions).format(n);
   return (
     <section id="plans" aria-labelledby="plans-title" className="mx-auto -mt-4 max-w-6xl scroll-mt-28 px-6 pb-20 md:px-10 md:pb-24">
@@ -13,9 +13,15 @@ export const ServicePlans = ({ service, parlem }: { service: Service; parlem: st
       <h2 id="plans-title" className="mt-4 max-w-[22ch] text-[2rem] font-light leading-[1.08] tracking-tight md:text-[2.75rem]">
         {service.plansTitle ?? t("Tria quanta cura necessita la teva web.")}
       </h2>
-      <p className="mt-5 max-w-3xl text-base text-black/60">{service.plansNote ?? t("Sense permanència. Preus sense IGI. Pagant l'any sencer, dos mesos gratis.")}</p>
+      <p className="mt-5 max-w-3xl text-base text-black/60">{service.plansNote ?? t("Sense permanència. Preus sense IGI.")}</p>
+      {plans.some((p) => p.yearly) && (
+        <p className="mt-6 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl bg-accent-lime px-5 py-3 text-base text-black">
+          <strong className="font-semibold">{t("Oferta anual 10+2")}</strong>
+          <span>{t("Pagues 10 mesos de cop i en tens 12.")}</span>
+        </p>
+      )}
       {plansLink && (
-        <Link href={plansLink.href} className="mt-3 inline-block text-base font-medium underline decoration-black/25 underline-offset-4 hover:decoration-black">
+        <Link href={plansLink.href} className="mt-3 block w-fit text-base font-medium underline decoration-black/25 underline-offset-4 hover:decoration-black">
           {plansLink.label} →
         </Link>
       )}
@@ -29,12 +35,19 @@ export const ServicePlans = ({ service, parlem }: { service: Service; parlem: st
                 {f && <span className="rounded-full bg-accent-lime px-3 py-1 text-xs font-semibold text-black">{t("Recomanat")}</span>}
               </div>
               <p className={`mt-3 text-[0.95rem] leading-relaxed lg:min-h-12 ${f ? "text-white/70" : "text-black/60"}`}>{p.ideal}</p>
-              <p className="mt-6 flex items-baseline gap-1.5">
-                <span className="text-5xl font-light tracking-tight">{num(anual ? p.yearly : p.price)} €</span>
-                <span className={f ? "text-white/70" : "text-black/60"}>{anual ? t("/any") : t("/mes")}</span>
+              <p className="mt-6 flex flex-wrap items-baseline gap-1.5">
+                {p.unic && <span className={f ? "text-white/70" : "text-black/60"}>{p.unic}</span>}
+                <span className="text-5xl font-light tracking-tight">{p.price ? `${num(p.price)} €` : t("A mida")}</span>
+                {p.price && !p.unic && <span className={f ? "text-white/70" : "text-black/60"}>{t("/mes")}</span>}
               </p>
-              <p className={`mt-2 text-sm ${f ? "text-white/70" : "text-black/60"}`}>
-                {anual ? `${t("o")} ${num(p.price)} €${t("/mes")}` : `${num(p.yearly)} ${t("€ l'any, pagament únic")}`}
+              <p className={`mt-2 text-sm lg:min-h-10 ${f ? "text-white/70" : "text-black/60"}`}>
+                {p.price && p.yearly ? (
+                  <>
+                    <strong className={`font-semibold ${f ? "text-white" : "text-black"}`}>10+2: {num(p.yearly)} €{t("/any")}</strong> · {t("t'estalvies")} {num(p.price * 12 - p.yearly)} €
+                  </>
+                ) : (
+                  p.nota
+                )}
               </p>
               <p className={`mt-6 border-t pt-6 font-medium ${f ? "border-white/15 text-accent-lime" : "border-black/10"}`}>{p.changes}</p>
               <ul className="mt-4 mb-8 flex flex-col gap-3">
@@ -65,7 +78,7 @@ export const ServicePlans = ({ service, parlem }: { service: Service; parlem: st
 /** Taula comparativa dels plans. Al mòbil, el nom de cada fila va a sobre dels tres valors. */
 export const ServiceCompare = ({ service, parlem }: { service: Service; parlem: string }) => {
   const { t } = getI18n();
-  const { plans = [], compare: rows = [], extras, bons, yearlyFirst: anual } = service;
+  const { plans = [], compare: rows = [], extras, bons } = service;
   const cols = plans.length === 2 ? "grid-cols-2" : "grid-cols-3";
   const span = plans.length === 2 ? "col-span-2" : "col-span-3";
   const cel = (i: number) => `px-2 py-3 text-center align-middle md:px-4 md:py-4 ${plans[i].featured ? "bg-[#eef2ff]" : ""}`;
@@ -80,7 +93,7 @@ export const ServiceCompare = ({ service, parlem }: { service: Service; parlem: 
               {plans.map((p, i) => (
                 <th key={p.id} role="columnheader" scope="col" className={`${cel(i)} font-medium`}>
                   <span className="block text-base md:text-lg">{p.name}</span>
-                  <span className="block text-xs font-normal text-black/60 md:text-sm">{anual ? p.yearly : p.price} €{anual ? t("/any") : t("/mes")}</span>
+                  <span className="block text-xs font-normal text-black/60 md:text-sm">{p.price} €{t("/mes")}</span>
                 </th>
               ))}
             </tr>

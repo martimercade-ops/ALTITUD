@@ -57,7 +57,7 @@ export const articlesEs: ArticleEs[] = [
       {
         h2: "Costes que no debes olvidar",
         p: [
-          "Una web no termina el día que se publica. Cuenta con el dominio (unos 30 € al año), el servidor (unos 100 € al año) y el mantenimiento: en Altitud Digital tenemos mantenimiento desde 75 € al mes, sin permanencia.",
+          "Una web no termina el día que se publica. Cuenta con el dominio (unos 30 € al año), el servidor (unos 100 € al año) y el mantenimiento: en Altitud Digital tenemos mantenimiento desde 80 € al mes, sin permanencia.",
         ],
       },
       {
@@ -76,7 +76,7 @@ export const articlesEs: ArticleEs[] = [
     landing: { href: "/es/diseno-web-andorra", label: "Ver el servicio de diseño web" },
     faqs: [
       { q: "¿Cuánto cuesta una página web en Andorra?", a: "Como referencia, una web de una página va de 600 a 1.200 €, una corporativa de 1.200 a 3.000 € y una tienda online de 2.500 a 6.000 €, IVA/IGI no incluido. Te damos un presupuesto cerrado tras una reunión gratuita." },
-      { q: "¿Cuánto cuesta mantener una web?", a: "En Altitud Digital, desde 75 € al mes sin permanencia, más dominio (unos 30 € al año) y servidor (unos 100 € al año)." },
+      { q: "¿Cuánto cuesta mantener una web?", a: "En Altitud Digital, desde 80 € al mes sin permanencia, más dominio (unos 30 € al año) y servidor (unos 100 € al año)." },
       { q: "¿Hay ayudas para hacer una web en Andorra?", a: "Sí, el Programa de Digitalització d'Empreses (PDE) cubre entre el 30% y el 50% de webs y tiendas online." },
     ],
   },

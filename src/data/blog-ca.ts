@@ -497,7 +497,7 @@ export const articlesCa: ArticleCa[] = [
       {
         h2: "Costos que no has d'oblidar",
         p: [
-          "Una web no s'acaba el dia que es publica. Compta amb el domini (uns 30 € l'any), el servidor (uns 100 € l'any) i el manteniment: a Altitud Digital tenim manteniment des de 75 € al mes, sense permanència, i [plans amb més hores de canvis](/serveis/manteniment-web) per a qui actualitza sovint.",
+          "Una web no s'acaba el dia que es publica. Compta amb el domini (uns 30 € l'any), el servidor (uns 100 € l'any) i el manteniment: a Altitud Digital tenim manteniment des de 80 € al mes, sense permanència, i [plans amb més hores de canvis](/serveis/manteniment-web) per a qui actualitza sovint.",
         ],
       },
       {
@@ -516,7 +516,7 @@ export const articlesCa: ArticleCa[] = [
     crida: { href: "/parlem", label: "Demana el pressupost de la teva web" },
     faqs: [
       { q: "Quant costa una pàgina web a Andorra?", a: "Com a referència, una web d'una pàgina va de 600 a 1.200 €, una corporativa de 1.200 a 3.000 € i una botiga online de 2.500 a 6.000 €, IVA/IGI no inclòs. Et donem un pressupost tancat després d'una reunió gratuïta." },
-      { q: "Quant costa mantenir una web?", a: "A Altitud Digital, des de 75 € al mes sense permanència, més el domini (uns 30 € l'any) i el servidor (uns 100 € l'any)." },
+      { q: "Quant costa mantenir una web?", a: "A Altitud Digital, des de 80 € al mes sense permanència, més el domini (uns 30 € l'any) i el servidor (uns 100 € l'any)." },
       { q: "Hi ha ajuts per fer una web a Andorra?", a: "Sí, el Programa de Digitalització d'Empreses (PDE) del Govern cobreix entre el 30% i el 50% de webs i botigues online." },
       { q: "Quant es triga a fer una web?", a: "Una web corporativa sol estar llesta en 4 a 8 setmanes; una botiga online o una web a mida, una mica més." },
     ],

@@ -15,6 +15,19 @@ import { articleEsHref, articlesEs } from "@/data/blog-es";
 import { PdeGuia } from "@/views/pde-guia";
 
 
+/** Converteix [text](/ruta) en enllaços interns (sobre fons fosc) */
+const ambEnllacos = (text: string) =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/g).map((tros, i) => {
+    const m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(tros);
+    return m ? (
+      <Link key={i} href={m[2]} className="font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+        {m[1]}
+      </Link>
+    ) : (
+      tros
+    );
+  });
+
 const pad = (n: number) => String(n).padStart(2, "0");
 
 
@@ -108,7 +121,7 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
             <div>
               <h2 id="porque-title" className="text-[2rem] font-light leading-[1.08] tracking-tight md:text-[2.75rem]">{l.porQue.title}</h2>
               {l.porQue.paragraphs.map((p) => (
-                <p key={p.slice(0, 24)} className="mt-6 max-w-xl text-[16px] leading-relaxed text-white/70">{p}</p>
+                <p key={p.slice(0, 24)} className="mt-6 max-w-xl text-[16px] leading-relaxed text-white/70">{ambEnllacos(p)}</p>
               ))}
             </div>
           </div>
