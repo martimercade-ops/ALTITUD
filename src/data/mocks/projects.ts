@@ -27,6 +27,10 @@ export interface Project {
   ux?: { src: string; alt: string; format?: "mobil" | "web"; nom?: string }[];
   /** Detalls destacats del projecte (funcionalitats concretes, amb captura) */
   destacats?: { etiqueta?: string; titol: string; text: string; imatge: string; alt: string; punts?: string[]; /** imatge sense marc de navegador (fotos, mockups) */ foto?: boolean }[];
+  /** Clip curt (mut i en bucle) que substitueix la captura a la portada del cas */
+  clip?: { src: string; poster: string; fons?: string };
+  /** Peça 3D amb fons transparent, per al capítol d'animació 3D */
+  render?: { src: string; alt: string };
   /** Color d'accent de la marca (si el que s'extreu de la captura no és bo) */
   color?: string;
   /** On és el client (si no hi és: "Andorra") */
@@ -538,6 +542,46 @@ const llista: Project[] = [
     services: ["Web"],
     links: [web("https://hotelniuandorra.com/")],
     image: `${P}/hotel-niu.jpg`,
+  },
+  {
+    slug: "kett-projectes",
+    lloc: "Encamp",
+    any: "2026",
+    color: "#b08a48",
+    paleta: ["#fbfcfa", "#efe8da", "#d6ccb8", "#b08a48", "#333333"],
+    name: "Kett Projectes",
+    sector: "Construcció i reformes",
+    summary: "Web en quatre idiomes amb animacions 3D.",
+    about: "Constructora d'Encamp que fa obra nova, reformes, rehabilitacions, façanes, pladur, alumini i fusteria a Andorra i a Espanya.",
+    repte: "Les webs de construcció s'assemblen molt: quatre fotos, una llista de serveis i un telèfon. Aquí volíem que, només entrar, es notés que són gent d'obra.",
+    enfoc: "Hem portat l'obra a la pantalla. Una grua treballa a la portada, una casa de pedra s'aixeca totxo a totxo mentre expliquem com treballen i una cinta mètrica avança a mesura que baixes.",
+    services: ["Web", "Animació 3D"],
+    capitols: {
+      Web: "Una web en català, castellà, francès i anglès, amb els serveis ben explicats i fotos reals de les seves obres. El formulari pregunta què necessites, on és l'obra i deixa adjuntar fotos de l'espai, perquè la primera trucada ja vagi al gra.",
+      "Animació 3D": "La grua, l'estructura i la casa són renders 3D fets per a aquesta web. El carro de la grua es mou i la càrrega es balanceja amb el seu propi pes.",
+    },
+    clip: { src: `${P}/kett-casa.mp4`, poster: `${P}/kett-casa-poster.webp`, fons: "#fbfcfa" },
+    render: { src: `${P}/kett-grua.webp`, alt: "Render 3D d'una grua amb un edifici en construcció" },
+    destacats: [
+      {
+        etiqueta: "Procés",
+        titol: "De la idea a les claus, en set segons",
+        text: "Els quatre passos de la feina de Kett s'expliquen amb una casa que es construeix sola: fonaments, parets, teulada i acabats de pedra. Cada pas s'il·lumina quan l'obra hi arriba.",
+        imatge: `${P}/kett-casa.webp`,
+        alt: "Secció «De la idea a les claus» amb una casa de pedra en 3D i els quatre passos",
+        punts: ["Render 3D", "Sincronitzat amb el text"],
+      },
+      {
+        etiqueta: "Obres",
+        titol: "Un mur que cau per ensenyar la feina",
+        text: "Les fotos de les obres comencen tapades per una paret de totxos. Quan hi arribes, la paret s'ensorra peça a peça i descobreix la feina real que hi ha al darrere.",
+        imatge: `${P}/kett-totxos.webp`,
+        alt: "Secció «Les nostres obres» amb parets de totxos que comencen a caure",
+        punts: ["Física real", "Fotos pròpies", "Cinta mètrica de progrés"],
+      },
+    ],
+    links: [],
+    image: `${P}/kett-projectes.jpg`,
   },
   {
     slug: "beta-assegurances",

@@ -437,6 +437,16 @@ const VisualAltre = ({ c }: { c: string[] }) => (
   </div>
 );
 
+const VisualRender = ({ render, c }: { render: NonNullable<Project["render"]>; c: string[] }) => (
+  <figure
+    className="relative aspect-square overflow-hidden rounded-[2rem]"
+    style={{ background: `radial-gradient(80% 70% at 60% 35%, color-mix(in srgb, ${c[3]} 45%, #333) 0%, #1f1f1f 100%)` }}
+  >
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src={render.src} alt={render.alt} loading="lazy" decoding="async" className="absolute inset-x-0 bottom-0 mx-auto h-[94%] w-auto max-w-none object-contain" />
+  </figure>
+);
+
 const visualDe = (t: Tipus, p: Project, c: string[]): ReactNode => {
   switch (t) {
     case "web":
@@ -460,7 +470,7 @@ const visualDe = (t: Tipus, p: Project, c: string[]): ReactNode => {
     case "exterior":
       return <VisualExterior p={p} />;
     default:
-      return <VisualAltre c={c} />;
+      return p.render ? <VisualRender render={p.render} c={c} /> : <VisualAltre c={c} />;
   }
 };
 
@@ -824,6 +834,12 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
               <span className="cas-capa cas-capa--2" />
               <div className="cas-capa cas-capa--1 overflow-hidden rounded-2xl bg-white shadow-2xl">
                 <div className="relative aspect-[16/10]">
+                  {p.clip ? (
+                    <video poster={p.clip.poster} muted loop autoPlay playsInline preload="auto" className="h-full w-full object-contain" style={{ background: p.clip.fons }}>
+                      {/* Amb «redueix el moviment» activat no es carrega cap font i queda la imatge fixa */}
+                      <source src={p.clip.src} type="video/mp4" media="(prefers-reduced-motion: no-preference)" />
+                    </video>
+                  ) : (
                   <Image
                     src={p.image}
                     alt={p.foto ? `${p.name}: ${p.summary}` : `Web de ${p.name}`}
@@ -832,6 +848,7 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
                     sizes="(max-width: 1024px) 92vw, 620px"
                     className={p.foto ? "object-cover" : "object-cover object-top"}
                   />
+                  )}
                 </div>
               </div>
               {logo && (

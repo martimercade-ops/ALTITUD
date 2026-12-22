@@ -3,6 +3,7 @@ export const LOGOS_COLOR: Record<string, string> = {
   "la-rostisseria": "la-rostisseria",
   "el-rato": "el-rato",
   "espai-dor": "espai-dor",
+  "kett-projectes": "kett-projectes",
 };
 
 export const LOGOS: Record<string, string> = {
