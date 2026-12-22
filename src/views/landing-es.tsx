@@ -5,6 +5,8 @@ import { SiteFooter } from "@/views/site-footer";
 import { getI18n } from "@/i18n/server";
 import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
+import { services } from "@/data/mocks/services";
+import { ServiceCompare, ServicePlans } from "@/views/service-plans";
 import { FormEs } from "@/views/form-es";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { landingEsHref, landingsEs, type LandingEs } from "@/data/landings-es";
@@ -19,6 +21,10 @@ const pad = (n: number) => String(n).padStart(2, "0");
 export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
   const { t, T, h, lang } = getI18n();
   const l = T(lEs);
+  // Plans amb preu del servei (surten de la mateixa font que la pàgina catalana)
+  const serveiCa = services.find((s) => s.slug === lEs.servei && s.plans);
+  const servei = serveiCa ? T(serveiCa) : undefined;
+  const parlem = `${h("/parlem")}?servei=${lEs.servei}`;
   const whatsapp = "https://wa.me/376670222?text=" + encodeURIComponent(t("¡Hola! Vengo de la web de Altitud Digital y me gustaría más información."));
   const related = lEs.projectes
     .map((s) => projects.find((p) => p.slug === s))
@@ -85,6 +91,13 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
             ))}
           </ul>
         </section>
+
+        {servei?.plans && (
+          <>
+            <ServicePlans service={servei} parlem={parlem} />
+            {servei.compare && <ServiceCompare service={servei} parlem={parlem} />}
+          </>
+        )}
 
         {/* Per què nosaltres */}
         <section aria-labelledby="porque-title" className="bg-[#0b1424] px-6 py-24 text-white md:px-10 md:py-32">

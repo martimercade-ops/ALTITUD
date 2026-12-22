@@ -64,7 +64,7 @@ export const ParlemView = () => {
 
             <div>
               <ParlemForm
-                services={services.map((s) => ({ slug: s.slug, label: t(s.name), plans: s.plans?.map((p) => ({ id: p.id, name: t(p.name) })) }))}
+                services={services.map((s) => ({ slug: s.slug, label: t(s.name), plans: [...(s.plans ?? []), ...(s.bons ?? [])].map((p) => ({ id: p.id, name: t(p.name) })) }))}
                 options={["Web i botiga online", "Xarxes socials i vídeo", "SEO i publicitat", "IA, chatbots i CRM", "Marca i disseny"].map(t)}
                 unsureLabel={t("No ho sé, assessoreu-me")}
               />

@@ -95,7 +95,7 @@ export const ParlemForm = ({ services, options, unsureLabel }: ParlemFormProps) 
     // Pla triat a la pàgina del servei (?pla=): només s'accepta si existeix
     const pla = match?.plans?.find((p) => p.id === params.get("pla"));
     if (pla) {
-      setValues((v) => ({ ...v, message: v.message || `${t("M'interessa aquest pla de manteniment web:")} ${pla.name}` }));
+      setValues((v) => ({ ...v, message: v.message || `${t("M'interessa:")} ${match?.label} · ${pla.name}` }));
     }
     if (params.get("cafe") === "virtual") {
       setValues((v) => ({ ...v, message: v.message || t("M'agradaria fer un cafè virtual (videotrucada de 20 minuts).") }));

@@ -102,8 +102,8 @@ export const ServiceView = ({ service: serviceCa }: ServiceViewProps) => {
         </section>
 
         {/* Plans i preus */}
-        {service.plans && <ServicePlans plans={service.plans} parlem={parlem} />}
-        {service.plans && service.compare && <ServiceCompare plans={service.plans} rows={service.compare} extras={service.extras} />}
+        {service.plans && <ServicePlans service={service} parlem={parlem} />}
+        {service.plans && service.compare && <ServiceCompare service={service} parlem={parlem} />}
 
         {service.tools && service.tools.length > 0 && (
           <section aria-label={t("Eines")} className="mx-auto -mt-12 max-w-6xl px-6 pb-24 md:-mt-16 md:px-10 md:pb-28">

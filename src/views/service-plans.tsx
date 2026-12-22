@@ -3,17 +3,23 @@ import { getI18n } from "@/i18n/server";
 import type { Service } from "@/data/mocks/services";
 
 /** Targetes amb els plans mensuals d'un servei. Els textos ja arriben traduïts. */
-export const ServicePlans = ({ plans, parlem }: { plans: NonNullable<Service["plans"]>; parlem: string }) => {
+export const ServicePlans = ({ service, parlem }: { service: Service; parlem: string }) => {
   const { t, lang } = getI18n();
+  const { plans = [], yearlyFirst: anual, plansLink } = service;
   const num = (n: number) => new Intl.NumberFormat(lang, { useGrouping: "always" } as Intl.NumberFormatOptions).format(n);
   return (
     <section id="plans" aria-labelledby="plans-title" className="mx-auto -mt-4 max-w-6xl scroll-mt-28 px-6 pb-20 md:px-10 md:pb-24">
       <p className="text-xs font-semibold uppercase tracking-[0.3em] text-muted-small">{t("Plans i preus")}</p>
       <h2 id="plans-title" className="mt-4 max-w-[22ch] text-[2rem] font-light leading-[1.08] tracking-tight md:text-[2.75rem]">
-        {t("Tria quanta cura necessita la teva web.")}
+        {service.plansTitle ?? t("Tria quanta cura necessita la teva web.")}
       </h2>
-      <p className="mt-5 text-base text-black/60">{t("Sense permanència. Preus sense IGI. Pagant l'any sencer, dos mesos gratis.")}</p>
-      <ul className="mt-12 grid gap-5 lg:grid-cols-3">
+      <p className="mt-5 max-w-3xl text-base text-black/60">{service.plansNote ?? t("Sense permanència. Preus sense IGI. Pagant l'any sencer, dos mesos gratis.")}</p>
+      {plansLink && (
+        <Link href={plansLink.href} className="mt-3 inline-block text-base font-medium underline decoration-black/25 underline-offset-4 hover:decoration-black">
+          {plansLink.label} →
+        </Link>
+      )}
+      <ul className={`mt-12 grid gap-5 ${plans.length === 2 ? "md:grid-cols-2" : "lg:grid-cols-3"}`}>
         {plans.map((p) => {
           const f = p.featured;
           return (
@@ -24,11 +30,11 @@ export const ServicePlans = ({ plans, parlem }: { plans: NonNullable<Service["pl
               </div>
               <p className={`mt-3 text-[0.95rem] leading-relaxed lg:min-h-12 ${f ? "text-white/70" : "text-black/60"}`}>{p.ideal}</p>
               <p className="mt-6 flex items-baseline gap-1.5">
-                <span className="text-5xl font-light tracking-tight">{num(p.price)} €</span>
-                <span className={f ? "text-white/70" : "text-black/60"}>{t("/mes")}</span>
+                <span className="text-5xl font-light tracking-tight">{num(anual ? p.yearly : p.price)} €</span>
+                <span className={f ? "text-white/70" : "text-black/60"}>{anual ? t("/any") : t("/mes")}</span>
               </p>
               <p className={`mt-2 text-sm ${f ? "text-white/70" : "text-black/60"}`}>
-                {num(p.yearly)} {t("€ l'any, pagament únic")}
+                {anual ? `${t("o")} ${num(p.price)} €${t("/mes")}` : `${num(p.yearly)} ${t("€ l'any, pagament únic")}`}
               </p>
               <p className={`mt-6 border-t pt-6 font-medium ${f ? "border-white/15 text-accent-lime" : "border-black/10"}`}>{p.changes}</p>
               <ul className="mt-4 mb-8 flex flex-col gap-3">
@@ -57,8 +63,11 @@ export const ServicePlans = ({ plans, parlem }: { plans: NonNullable<Service["pl
 };
 
 /** Taula comparativa dels plans. Al mòbil, el nom de cada fila va a sobre dels tres valors. */
-export const ServiceCompare = ({ plans, rows, extras }: { plans: NonNullable<Service["plans"]>; rows: NonNullable<Service["compare"]>; extras?: Service["extras"] }) => {
+export const ServiceCompare = ({ service, parlem }: { service: Service; parlem: string }) => {
   const { t } = getI18n();
+  const { plans = [], compare: rows = [], extras, bons, yearlyFirst: anual } = service;
+  const cols = plans.length === 2 ? "grid-cols-2" : "grid-cols-3";
+  const span = plans.length === 2 ? "col-span-2" : "col-span-3";
   const cel = (i: number) => `px-2 py-3 text-center align-middle md:px-4 md:py-4 ${plans[i].featured ? "bg-[#eef2ff]" : ""}`;
   return (
     <section id="comparativa" aria-labelledby="compare-title" className="mx-auto max-w-6xl scroll-mt-28 px-6 pb-32 md:px-10 md:pb-40">
@@ -66,20 +75,20 @@ export const ServiceCompare = ({ plans, rows, extras }: { plans: NonNullable<Ser
       <div className="mt-8 overflow-clip rounded-3xl border border-black/10 bg-white">
         <table role="table" className="block w-full border-collapse text-sm md:table md:text-[0.95rem]">
           <thead role="rowgroup" className="block md:table-header-group">
-            <tr role="row" className="grid grid-cols-3 md:table-row">
+            <tr role="row" className={`grid ${cols} md:table-row`}>
               <th role="columnheader" scope="col" className="sr-only md:not-sr-only md:w-[40%] md:px-8 md:py-5 md:text-left md:font-medium md:text-black/60">{t("Servei")}</th>
               {plans.map((p, i) => (
                 <th key={p.id} role="columnheader" scope="col" className={`${cel(i)} font-medium`}>
                   <span className="block text-base md:text-lg">{p.name}</span>
-                  <span className="block text-xs font-normal text-black/60 md:text-sm">{p.price} €{t("/mes")}</span>
+                  <span className="block text-xs font-normal text-black/60 md:text-sm">{anual ? p.yearly : p.price} €{anual ? t("/any") : t("/mes")}</span>
                 </th>
               ))}
             </tr>
           </thead>
           <tbody role="rowgroup" className="block md:table-row-group">
             {rows.map((r) => (
-              <tr key={r.label} role="row" className="grid grid-cols-3 border-t border-black/10 md:table-row">
-                <th role="rowheader" scope="row" className="col-span-3 bg-paper px-4 py-2.5 text-left font-medium md:bg-transparent md:px-8 md:py-4 md:font-normal">{r.label}</th>
+              <tr key={r.label} role="row" className={`grid ${cols} border-t border-black/10 md:table-row`}>
+                <th role="rowheader" scope="row" className={`${span} bg-paper px-4 py-2.5 text-left font-medium md:bg-transparent md:px-8 md:py-4 md:font-normal`}>{r.label}</th>
                 {r.values.map((v, i) => (
                   <td key={plans[i].id} role="cell" className={cel(i)}>
                     {typeof v === "string" ? v : v ? (
@@ -113,6 +122,24 @@ export const ServiceCompare = ({ plans, rows, extras }: { plans: NonNullable<Ser
               </div>
             ))}
           </dl>
+        </div>
+      )}
+      {bons && (
+        <div id="hores" className="mt-20 scroll-mt-28">
+          <h2 className="text-[1.75rem] font-light leading-[1.08] tracking-tight md:text-[2.25rem]">{t("Només vols canvis puntuals? Paga per hores.")}</h2>
+          <p className="mt-4 max-w-3xl text-base text-black/60">{t("Sense quota mensual. Es paga per avançat i les hores del bo duren 12 mesos. Preus sense IGI.")}</p>
+          <ul className="mt-8 grid gap-5 md:grid-cols-3">
+            {bons.map((b) => (
+              <li key={b.id} className="flex flex-col rounded-3xl border border-black/10 bg-white p-7">
+                <h3 className="text-lg font-medium tracking-tight">{b.name}</h3>
+                <p className="mt-4 text-4xl font-light tracking-tight">{b.price} €</p>
+                <p className="mt-2 text-sm text-black/60">{b.hour} € {t("per hora")}</p>
+                <Link href={`${parlem}&pla=${b.id}`} aria-label={`${t("Demanar")}: ${b.name}`} className="mt-6 inline-flex h-11 items-center justify-center rounded-full border border-black/20 px-6 text-sm font-semibold hover:border-black">
+                  {t("Demanar")}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </section>
