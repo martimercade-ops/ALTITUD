@@ -175,8 +175,8 @@ export const services: Service[] = [
       {
         id: "basic",
         name: "Bàsic",
-        price: 50,
-        yearly: 500,
+        price: 75,
+        yearly: 750,
         ideal: "Per a webs corporatives que canvien poc.",
         changes: "30 minuts de canvis al mes",
         features: [
