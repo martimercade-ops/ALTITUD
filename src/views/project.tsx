@@ -867,6 +867,19 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
             <p className={`${EYEBROW} text-muted-small`}>El repte</p>
             <p className="cas-entra mt-6 text-[1.75rem] font-light leading-[1.2] tracking-tight sm:text-[2.25rem]">{p.repte ?? p.about}</p>
             {p.enfoc && <p className="cas-entra mt-6 max-w-2xl text-lg leading-relaxed text-black/60">{p.enfoc}</p>}
+            {p.visita && (
+              <p className="cas-entra mt-6 max-w-2xl text-lg leading-relaxed text-black/60">
+                {p.visita.map((t, i) =>
+                  typeof t === "string" ? (
+                    t
+                  ) : (
+                    <a key={i} href={t.url} target="_blank" rel="noopener" className="font-medium text-black underline decoration-1 underline-offset-4 hover:no-underline">
+                      {t.text}
+                    </a>
+                  ),
+                )}
+              </p>
+            )}
           </div>
           <dl className="grid grid-cols-2 gap-x-6 gap-y-8 self-end border-t border-black/10 pt-8 text-sm lg:grid-cols-1">
             {[

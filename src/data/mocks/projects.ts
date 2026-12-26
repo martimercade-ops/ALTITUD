@@ -21,6 +21,10 @@ export interface Project {
   repte?: string;
   /** Com ho hem resolt, en una o dues frases */
   enfoc?: string;
+  /** Títol i descripció propis per a Google (si no hi són, es fan amb el nom i «about») */
+  seo?: { titol: string; descripcio: string };
+  /** Paràgraf final del repte, amb enllaços al web del client dins del text */
+  visita?: (string | { text: string; url: string })[];
   /** Text propi per a un servei concret (clau = nom del servei, p. ex. "Web") */
   capitols?: Record<string, string>;
   /** Pantalles de disseny UX/UI (de Figma). format: "mobil" (pantalla de mòbil) o "web" (pàgina d'escriptori) */
@@ -555,6 +559,19 @@ const llista: Project[] = [
     about: "Restaurant d'arrossos i paelles al barri antic d'Andorra la Vella, amb terrassa a la placeta de la font.",
     repte: "Una web de restaurant sol ser una foto, un PDF amb la carta i un telèfon. Aquí volíem que l'arròs entrés pels ulls i que la carta vingués de gust de llegir sencera.",
     enfoc: "Hem convertit la carta en un bany de mar: comences a la sorra amb les racions i vas nedant endins fins als arrossos. Pel camí hi ha onades, peixos i una paella que gira mentre baixes.",
+    seo: {
+      titol: "L'Arrosseria, restaurant d'arrossos a Andorra: cas d'èxit | Altitud Digital",
+      descripcio: "Com hem fet la web de l'Arrosseria, l'arrosseria del barri antic d'Andorra la Vella: carta de paelles i arrossos, quatre idiomes, reserves per WhatsApp i SEO.",
+    },
+    visita: [
+      "Si vols veure-ho en directe, entra a la web de ",
+      { text: "l'Arrosseria d'Andorra", url: "https://arrosseriadelbarri.com/" },
+      ", mira la carta de ",
+      { text: "paelles i arrossos a Andorra la Vella", url: "https://arrosseriadelbarri.com/arrossos.html" },
+      " o, si sou una colla, la pàgina de ",
+      { text: "paella per a grups", url: "https://arrosseriadelbarri.com/grups.html" },
+      ".",
+    ],
     services: ["Web", "SEO"],
     capitols: {
       Web: "Una web en català, castellà, francès i anglès, amb vídeo a la portada, la carta completa amb preus i la història de la casa. Per reservar, omples un formulari curt i s'obre el WhatsApp amb el missatge ja escrit.",
