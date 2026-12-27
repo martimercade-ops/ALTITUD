@@ -229,7 +229,7 @@ export const services: Service[] = [
       { q: "Què necessiteu per començar?", a: "Els plànols, el quadre de superfícies i la memòria de qualitats. Si ja tens renders o el model 3D de l'arquitecte, millor: ho aprofitem." },
       { q: "Quan val la pena fer-la?", a: "Com més aviat millor, quan el projecte ja és clar i encara no hi ha res per visitar. Si l'obra està acabada, normalment surt més a compte fer-hi fotos i vídeo." },
       { q: "Per què el preu és «des de»?", a: "Perquè no costa el mateix un bloc de pisos iguals que un edifici amb cada planta diferent. Mirem els plànols i et passem un preu tancat abans de començar." },
-      { q: "Com es paga?", a: "La meitat en començar i l'altra meitat a l'entrega. La quota mensual comença quan la maqueta es publica i s'acaba quan ens demanes que la retirem." },
+      { q: "Com es paga?", a: "En dos pagaments, meitat en començar i meitat a l'entrega, o en tres: en començar, quan aproves el model 3D i a l'entrega. La quota mensual comença quan la maqueta es publica i s'acaba quan ens demanes que la retirem." },
       { q: "Què inclou la quota mensual?", a: "L'allotjament, el manteniment i els canvis de disponibilitat i de preus. Els canvis de projecte, com moure envans o afegir un bloc, es pressuposten a part." },
       { q: "Es pot posar a la web que ja tenim?", a: "Sí. Pot anar dins de la teva web o tenir una adreça pròpia per a la promoció." },
       { q: "Som una immobiliària. La podem oferir als nostres promotors?", a: "Sí. Podem treballar amb tu i amb el promotor alhora, i els contactes arriben a qui porta la comercialització." },
