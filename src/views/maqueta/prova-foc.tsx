@@ -23,7 +23,7 @@ export const ProvaFoc = () => {
             <span className="text-5xl font-light text-accent-lime">{i + 1}</span>
             <h3 className="mt-6 text-2xl font-medium leading-snug">{t(p.q)}</h3>
             <p className="mb-7 mt-3 text-lg leading-relaxed text-white/75">{t(p.pdf)}</p>
-            <button type="button" onClick={() => demanaProva(p.id)} className="mt-auto h-14 rounded-full bg-accent-lime px-6 text-lg font-semibold text-black transition-transform hover:scale-[1.02]">
+            <button type="button" onClick={() => demanaProva(p.id)} className="mt-auto min-h-14 rounded-full bg-accent-lime px-5 py-3 text-lg leading-tight font-semibold text-black transition-transform hover:scale-[1.02]">
               {t("Respon-ho amb la maqueta")}
             </button>
           </li>

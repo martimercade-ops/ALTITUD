@@ -33,7 +33,7 @@ export function GET() {
 - Fotografía de producto con IA: fotos para e-commerce, catálogos y publicidad sin sesión de estudio. Página: ${u("/serveis/fotografia-producte-ia")}
 - Equipo joven especializado en marketing, tecnología, vídeo e IA
 - Agencia partner oficial de Hostinger (alojamiento web y dominios)
-- Ayudas: gestiona las ayudas PDE (Pla de Digitalització d'Empreses) del Govern d'Andorra para sus clientes
+- Ayudas: proveedor homologado por Andorra Digital en las 19 soluciones del PDE (Programa de Digitalització d'Empreses) del Govern d'Andorra. Prepara los presupuestos y acompaña a sus clientes en la solicitud. La página incluye una calculadora de la ayuda
 - Reseñas en Google: https://www.google.com/maps?cid=16031392341318370555
 - Instagram: https://www.instagram.com/altitudigital
 

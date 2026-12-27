@@ -1467,3 +1467,12 @@ body:has(.panell-app) [role="dialog"][aria-live="polite"] { display: none !impor
 .maqueta-hora--clar::-moz-range-track { background: #0b1424; }
 .maqueta-hora--clar::-webkit-slider-thumb { border-color: #0b1424; background: #2f5bff; }
 .maqueta-hora--clar::-moz-range-thumb { background: #2f5bff; }
+
+.pde-xifra { animation: pde-xifra 420ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+@keyframes pde-xifra { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .pde-xifra { animation: none; } }
+
+/* Pàgines de venda: al mòbil i a la tauleta la lletra no s'encongeix (la resta de la web baixa a 12 px) */
+@media (max-width: 1023px) {
+  html:has(.lletra-gran), html:has(.lletra-llegible) { font-size: 16px; }
+}

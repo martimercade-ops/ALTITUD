@@ -8,6 +8,8 @@ import { ServiceView } from "@/views/service";
 import { TeamPageView } from "@/views/team-page";
 import { ParlemView } from "@/views/parlem";
 import { LandingEsView } from "@/views/landing-es";
+import { PdePagina } from "@/views/pde/pagina";
+import { TEXTOS_PDE } from "@/views/pde/textos";
 import { ArticleEsView, BlogIndexEs } from "@/views/blog-es";
 import { findArticleEs, articleEsHref, type ArticleEs } from "@/data/blog-es";
 import { findService, serviceHref, services } from "@/data/mocks/services";
@@ -71,11 +73,15 @@ export const PaginaServei = ({ lang, slug }: { lang: LangAlt; slug: string }) =>
   return <Wrap lang={lang}><ServiceView service={s} /></Wrap>;
 };
 
+/** Els ajuts PDE tenen pàgina pròpia, la mateixa en tots els idiomes */
+const PDE_SLUG = "ayudas-pde-andorra";
+
 /** Landing (pàgines locals en castellà i la del PDE en francès i anglès) */
 export const metaLanding = (lang: LangAlt, l: LandingEs, url: string): Metadata => {
   const d = dictFor(lang);
   const tr = (x: string) => (lang === "es" ? x : d[x] ?? x);
   const alt = l.ca ? alternates(l.ca) : { es: url };
+  if (l.slug === PDE_SLUG) return pageMetadata({ title: TEXTOS_PDE[lang].metaT, description: TEXTOS_PDE[lang].metaD, url, locale: LOCALE[lang], languages: alt as Record<string, string> });
   if (l.slug === "publicidad-online-andorra") return pageMetadata({ title: l.title, description: l.description, url, locale: LOCALE.es });
   return pageMetadata({ title: tr(l.title), description: tr(l.description), url, locale: LOCALE[lang], languages: alt as Record<string, string> });
 };
@@ -84,7 +90,7 @@ export const PaginaLanding = ({ lang, slug }: { lang: LangAlt; slug: string }) =
   const l = findLandingEs(slug);
   if (!l) notFound();
   setLang(lang);
-  return <Wrap lang={lang}><LandingEsView l={l} /></Wrap>;
+  return <Wrap lang={lang}>{slug === PDE_SLUG ? <PdePagina /> : <LandingEsView l={l} />}</Wrap>;
 };
 
 export const metaBlogEs = (): Metadata =>

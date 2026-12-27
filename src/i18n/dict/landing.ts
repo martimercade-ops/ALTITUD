@@ -15,10 +15,10 @@ export const LANDING: Entrades = {
   ],
   "Ayudas del Govern · PDE": ["Ayudas del Govern · PDE", "Aides du gouvernement · PDE", "Government grants · PDE"],
   "Ayudas PDE para digitalizar tu empresa en Andorra.": ["Ayudas PDE para digitalizar tu empresa en Andorra.", "Aides PDE pour digitaliser votre entreprise en Andorre.", "PDE grants to digitalise your business in Andorra."],
-  "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027: la última se agotó en pocos días.": [
-    "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027: la última se agotó en pocos días.",
-    "Le Programme de digitalisation des entreprises du gouvernement d'Andorre finance entre 30 % et 50 % de la digitalisation de votre activité. Nous vous aidons à tout préparer pour l'appel 2027 : le dernier a été épuisé en quelques jours.",
-    "The Andorran government's Business Digitalisation Programme covers 30% to 50% of the cost of digitalising your business. We help you get everything ready for the 2027 call: the last one ran out in a few days.",
+  "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027, que se reparte por orden de llegada.": [
+    "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027, que se reparte por orden de llegada.",
+    "Le Programme de digitalisation des entreprises du gouvernement d'Andorre finance entre 30 % et 50 % de la digitalisation de votre activité. Nous vous aidons à tout préparer pour l'appel 2027, attribué par ordre d'arrivée.",
+    "The Andorran government's Business Digitalisation Programme covers 30% to 50% of the cost of digitalising your business. We help you get everything ready for the 2027 call, which is first come, first served.",
   ],
   "Montañas nevadas de Andorra": ["Montañas nevadas de Andorra", "Montagnes enneigées d'Andorre", "Snow-capped mountains in Andorra"],
   "Cuestionario de autodiagnóstico": ["Cuestionario de autodiagnóstico", "Questionnaire d'autodiagnostic", "Self-assessment questionnaire"],
@@ -54,10 +54,10 @@ export const LANDING: Entrades = {
   "IA y automatización": ["IA y automatización", "IA et automatisation", "AI & automation"],
   "Chatbots y herramientas de gestión para ahorrar tiempo.": ["Chatbots y herramientas de gestión para ahorrar tiempo.", "Chatbots et outils de gestion pour gagner du temps.", "Chatbots and management tools to save time."],
   "Cómo funciona el PDE": ["Cómo funciona el PDE", "Comment fonctionne le PDE", "How the PDE works"],
-  "El porcentaje de ayuda depende del tamaño de la empresa: cuanto más pequeña, mayor es la subvención. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.": [
-    "El porcentaje de ayuda depende del tamaño de la empresa: cuanto más pequeña, mayor es la subvención. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.",
-    "Le pourcentage d'aide dépend de la taille de l'entreprise : plus elle est petite, plus la subvention est élevée. Pour y prétendre, il faut d'abord remplir le questionnaire de maturité numérique, puis déposer le devis d'un prestataire dans les délais de l'appel.",
-    "The grant percentage depends on the size of the business: the smaller it is, the bigger the grant. To qualify, you first complete the digital maturity questionnaire and then submit a supplier's quote within the call deadline.",
+  "El máximo de ayuda depende del tamaño de la empresa: cuanto más pequeña, más alto. El porcentaje depende de cada solución. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.": [
+    "El máximo de ayuda depende del tamaño de la empresa: cuanto más pequeña, más alto. El porcentaje depende de cada solución. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.",
+    "Le plafond de l'aide dépend de la taille de l'entreprise : plus elle est petite, plus il est élevé. Le pourcentage dépend de chaque solution. Pour y prétendre, il faut d'abord remplir le questionnaire de maturité numérique, puis déposer le devis d'un prestataire dans les délais de l'appel.",
+    "The grant cap depends on the size of the business: the smaller it is, the higher the cap. The percentage depends on each solution. To qualify, you first complete the digital maturity questionnaire and then submit a supplier's quote within the call deadline.",
   ],
   "Como las ayudas se agotan rápido, lo mejor es tenerlo todo preparado antes de que abra. Apúntate a nuestra lista de espera y te avisamos con tiempo.": [
     "Como las ayudas se agotan rápido, lo mejor es tenerlo todo preparado antes de que abra. Apúntate a nuestra lista de espera y te avisamos con tiempo.",
@@ -65,10 +65,10 @@ export const LANDING: Entrades = {
     "As the grants run out quickly, it's best to have everything ready before the call opens. Leave us your details and we'll let you know in good time.",
   ],
   "¿Quién puede pedir las ayudas PDE?": ["¿Quién puede pedir las ayudas PDE?", "Qui peut demander les aides PDE ?", "Who can apply for PDE grants?"],
-  "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El porcentaje depende del tamaño de la empresa.": [
-    "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El porcentaje depende del tamaño de la empresa.",
-    "Les entreprises et indépendants exerçant en Andorre qui souhaitent se digitaliser. Le pourcentage dépend de la taille de l'entreprise.",
-    "Businesses and self-employed people operating in Andorra who want to go digital. The percentage depends on the size of the business.",
+  "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El importe máximo depende del tamaño de la empresa.": [
+    "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El importe máximo depende del tamaño de la empresa.",
+    "Les entreprises et indépendants exerçant en Andorre qui souhaitent se digitaliser. Le montant maximal dépend de la taille de l'entreprise.",
+    "Businesses and self-employed people operating in Andorra who want to go digital. The maximum amount depends on the size of the business.",
   ],
   "¿Cuándo abre la próxima convocatoria?": ["¿Cuándo abre la próxima convocatoria?", "Quand ouvre le prochain appel ?", "When does the next call open?"],
   "La próxima está prevista para 2027. El cuestionario de autodiagnóstico, que es obligatorio, ya se puede hacer.": [

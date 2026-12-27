@@ -504,7 +504,7 @@ export const landingsEs: LandingEs[] = [
     eyebrow: "Ayudas del Govern · PDE",
     h1: "Ayudas PDE para digitalizar tu empresa en Andorra.",
     intro:
-      "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027: la última se agotó en pocos días.",
+      "El Programa de Digitalització d'Empreses del Govern d'Andorra subvenciona entre el 30% y el 50% de la digitalización de tu negocio. Te ayudamos a prepararlo todo para la convocatoria 2027, que se reparte por orden de llegada.",
     image: `${A}/nevado-3.jpg`,
     imageAlt: "Montañas nevadas de Andorra",
     incluye: [
@@ -518,13 +518,13 @@ export const landingsEs: LandingEs[] = [
     porQue: {
       title: "Cómo funciona el PDE",
       paragraphs: [
-        "El porcentaje de ayuda depende del tamaño de la empresa: cuanto más pequeña, mayor es la subvención. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.",
+        "El máximo de ayuda depende del tamaño de la empresa: cuanto más pequeña, más alto. El porcentaje depende de cada solución. Para optar a ella hay que hacer antes el cuestionario de madurez digital y presentar el presupuesto de un proveedor dentro del plazo de la convocatoria.",
         "Como las ayudas se agotan rápido, lo mejor es tenerlo todo preparado antes de que abra. Apúntate a nuestra lista de espera y te avisamos con tiempo.",
       ],
     },
     projectes: ["farmacia-guitart", "espai-dor", "la-casa"],
     faqs: [
-      { q: "¿Quién puede pedir las ayudas PDE?", a: "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El porcentaje depende del tamaño de la empresa." },
+      { q: "¿Quién puede pedir las ayudas PDE?", a: "Empresas y autónomos con actividad en Andorra que quieran digitalizarse. El importe máximo depende del tamaño de la empresa." },
       { q: "¿Cuándo abre la próxima convocatoria?", a: "La próxima está prevista para 2027. El cuestionario de autodiagnóstico, que es obligatorio, ya se puede hacer." },
       { q: "¿Os encargáis de los trámites?", a: "Te acompañamos en todo el proceso y preparamos el presupuesto para que lo presentes el primer día." },
     ],

@@ -47,7 +47,7 @@ export const MaquetaPagina = ({ service: serviceCa }: { service: Service }) => {
   const wa = `https://wa.me/376670222?text=${encodeURIComponent(t("Hola! Us vull enviar els plànols d'una promoció per saber què costaria la maqueta 3D."))}`;
   const altres = T(services.filter((s) => ["marketing-immobiliari", "audiovisual", "chatbots-ia", "xarxes-socials", "seo-sem"].includes(s.slug)));
   const titol = "text-[2.25rem] font-light leading-[1.06] tracking-tight md:text-[3.25rem]";
-  const cta = "inline-flex h-14 items-center justify-center gap-3 rounded-full px-7 text-lg font-semibold transition-transform hover:scale-[1.02]";
+  const cta = "inline-flex min-h-14 py-3 leading-tight items-center justify-center gap-3 rounded-full px-7 text-lg font-semibold transition-transform hover:scale-[1.02]";
 
   return (
     <>
@@ -181,7 +181,7 @@ export const MaquetaPagina = ({ service: serviceCa }: { service: Service }) => {
           <ul className="mt-6 flex flex-wrap gap-3">
             {altres.map((s) => (
               <li key={s.slug}>
-                <Link href={h(serviceHref(s.slug))} className="inline-flex h-14 items-center gap-2 rounded-full border border-black/20 px-6 text-lg transition-colors hover:border-black hover:bg-black hover:text-white">{s.name} <Fletxa /></Link>
+                <Link href={h(serviceHref(s.slug))} className="inline-flex min-h-14 py-3 leading-tight items-center gap-2 rounded-full border border-black/20 px-6 text-lg transition-colors hover:border-black hover:bg-black hover:text-white">{s.name} <Fletxa /></Link>
               </li>
             ))}
           </ul>
