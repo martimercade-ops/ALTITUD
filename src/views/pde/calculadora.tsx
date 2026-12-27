@@ -218,6 +218,7 @@ export const CalculadoraPde = ({ x, lang, privacitat }: { x: TextosPde; lang: La
                 <form onSubmit={envia}>
                   <h3 className="text-[1.75rem] font-light leading-tight tracking-tight">{x.formH}</h3>
                   <p className="mt-2 text-lg leading-snug text-black/70">{x.formP}</p>
+                  <p className="mt-4 text-lg font-semibold leading-snug text-[#2f5bff]">{x.jaSon}</p>
                   <div className="mt-5 flex flex-col gap-3">
                     <input aria-label={x.nom} placeholder={x.nom} autoComplete="name" required maxLength={100} value={v.nom} onChange={(ev) => setV({ ...v, nom: ev.target.value })} className={camp} />
                     <input aria-label={x.contacte} placeholder={x.contacte} required maxLength={120} aria-invalid={estat === "contacte"} aria-describedby="pde-avis" value={v.contacte} onChange={(ev) => { setV({ ...v, contacte: ev.target.value }); if (estat === "contacte") setEstat("idle"); }} className={camp} />
