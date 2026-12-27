@@ -251,7 +251,7 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
       </div>
 
       {!pis && (
-        <div className="pointer-events-none absolute right-5 top-5 hidden max-w-[17rem] text-right text-[1.05rem] leading-snug text-white [text-shadow:0_1px_10px_rgb(0_0_0/0.7)] md:block">
+        <div className="pointer-events-none absolute right-5 top-5 hidden max-w-[17rem] rounded-3xl px-5 py-4 text-[1.05rem] leading-snug md:block border border-white/15 bg-[#0b1424]/70 backdrop-blur-xl">
           {t("Arrossega per girar. Toca un pis per obrir-lo.")}
           <span className="mt-1 block text-white/80">{t("Edifici de mostra")}</span>
         </div>

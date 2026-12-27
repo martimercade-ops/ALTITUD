@@ -918,7 +918,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     const W = contenidor.clientWidth, A = contenidor.clientHeight, dObj = W < 1024 ? 0 : vista === "pis" ? 0.09 : triat ? 0 : -0.085;
     desp += (dObj - desp) * kc;
     // al mòbil, la fitxa del pis tapa la part de baix: la vista puja
-    despY += ((W < 768 && triat ? 0.17 : W < 768 ? 0.03 : 0) - despY) * kc;
+    despY += ((W < 768 && triat ? 0.17 : W < 768 ? 0.03 : 0.065) - despY) * kc;
     if (abs(desp) > 0.0005 || abs(despY) > 0.0005) camera.setViewOffset(W, A, desp * W, despY * A, W, A);
     else if (camera.view?.enabled) camera.clearViewOffset();
 
