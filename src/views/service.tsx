@@ -10,6 +10,7 @@ import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { SERVICE_GROUP_LABEL, serviceHref, services, type Service } from "@/data/mocks/services";
 
+import { MaquetaPagina } from "@/views/maqueta/pagina";
 import { ServiceCompare, ServiceFaqs, ServicePlans } from "@/views/service-plans";
 
 /** Serveis de projecte que es poden finançar */
@@ -21,7 +22,9 @@ export interface ServiceViewProps {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-export const ServiceView = ({ service: serviceCa }: ServiceViewProps) => {
+export const ServiceView = ({ service }: ServiceViewProps) => (service.slug === "maqueta-3d-interactiva" ? <MaquetaPagina service={service} /> : <ServeiGeneral service={service} />);
+
+const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
   const { t, T, h } = getI18n();
   const service = T(serviceCa);
   const related = serviceCa.projectTags

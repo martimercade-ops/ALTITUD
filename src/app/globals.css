@@ -1444,3 +1444,26 @@ body:has(.panell-app) [role="dialog"][aria-live="polite"] { display: none !impor
   .altd-l { transition: none; transform: none; }
   .altd-card, .altd-inicial { transition: none; }
 }
+
+/* Pàgina de la maqueta 3D: plans i preguntes amb lletra més gran */
+.lletra-gran .text-xs { font-size: 0.95rem; }
+.lletra-gran .text-sm { font-size: 1.0625rem; }
+.lletra-gran .text-base { font-size: 1.1875rem; }
+.lletra-gran .text-xl { font-size: 1.5rem; }
+.lletra-gran li li, .lletra-gran [class*="text-[0.95rem]"] { font-size: 1.125rem; line-height: 1.45; }
+.lletra-gran .font-medium { font-size: 1.1875rem; }
+.lletra-gran h3.font-medium { font-size: 1.625rem; }
+.lletra-gran summary { font-size: 1.3125rem; }
+.lletra-gran details p { font-size: 1.1875rem; line-height: 1.6; }
+.lletra-gran section > p.uppercase { letter-spacing: 0.12em; }
+
+.maqueta-hora { appearance: none; background: transparent; }
+.maqueta-hora::-webkit-slider-runnable-track { height: 8px; border-radius: 9px; background: linear-gradient(90deg, #7b8fc4, #ffd79a 12%, #fff3d1 45%, #ffc06a 82%, #3b4f86 92%, #26345f); }
+.maqueta-hora::-moz-range-track { height: 8px; border-radius: 9px; background: linear-gradient(90deg, #7b8fc4, #ffd79a 12%, #fff3d1 45%, #ffc06a 82%, #3b4f86 92%, #26345f); }
+.maqueta-hora::-webkit-slider-thumb { appearance: none; width: 28px; height: 28px; margin-top: -10px; border-radius: 50%; border: 3px solid #0b1424; background: #b6f13a; box-shadow: 0 2px 10px rgb(0 0 0 / 0.4); }
+.maqueta-hora::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; border: 3px solid #0b1424; background: #b6f13a; }
+.maqueta-hora:focus-visible { outline: 3px solid #b6f13a; outline-offset: 4px; border-radius: 9px; }
+.maqueta-hora--clar::-webkit-slider-runnable-track { background: #0b1424; }
+.maqueta-hora--clar::-moz-range-track { background: #0b1424; }
+.maqueta-hora--clar::-webkit-slider-thumb { border-color: #0b1424; background: #2f5bff; }
+.maqueta-hora--clar::-moz-range-thumb { background: #2f5bff; }

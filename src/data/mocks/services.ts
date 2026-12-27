@@ -161,7 +161,7 @@ export const services: Service[] = [
     headline: "Que triïn pis abans que existeixi l'edifici.",
     intro:
       "Vendre sobre plànol és demanar al comprador que s'imagini casa seva. Amb la maqueta 3D no cal: gira l'edifici, tria la planta, mira el plànol i el sol que hi tocarà, i t'escriu per WhatsApp dient quin pis vol. Tot des del mòbil, sense instal·lar res.",
-    image: `${A}/serveis/maqueta-3d.jpg`,
+    image: `${A}/serveis/maqueta-capvespre.jpg`,
     includes: [
       { title: "L'edifici en 3D", text: "El comprador el gira, s'hi acosta i veu on és cada habitatge i cap on mira." },
       { title: "Lliure, reservat o venut", text: "Es filtra per dormitoris i per estat, i no es perd temps amb pisos que ja no hi són." },

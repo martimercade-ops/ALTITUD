@@ -4,11 +4,12 @@ import { UI } from "@/i18n/dict/ui";
 import { HOME } from "@/i18n/dict/home";
 import { SERVEIS } from "@/i18n/dict/serveis";
 import { LANDING } from "@/i18n/dict/landing";
+import { MAQUETA } from "@/i18n/dict/maqueta";
 
 /** Cada entrada: text original → [castellà, francès, anglès] */
 export type Entrades = Record<string, readonly [string, string, string]>;
 
-const TOTES: Entrades[] = [UI, HOME, SERVEIS, LANDING];
+const TOTES: Entrades[] = [UI, HOME, SERVEIS, LANDING, MAQUETA];
 const IDX = { es: 0, fr: 1, en: 2 } as const;
 
 const cache: Partial<Record<Lang, Dict>> = {};
