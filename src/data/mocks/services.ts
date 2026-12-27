@@ -98,6 +98,13 @@ const STEPS_MANTENIMENT: ServiceStep[] = [
   { title: "Informe", text: "Et diem què hem fet i què convé millorar, sense tecnicismes." },
 ];
 
+const STEPS_MAQUETA: ServiceStep[] = [
+  { title: "Plànols", text: "Ens passes els plànols, les superfícies i la memòria de qualitats. Et diem què falta i tanquem el preu." },
+  { title: "Modelatge", text: "Aixequem l'edifici i el seu entorn en 3D i te l'ensenyem perquè el revisis amb l'arquitecte." },
+  { title: "Publicació", text: "Hi afegim fitxes, plànols, idiomes i contacte, ho provem al mòbil i ho publiquem." },
+  { title: "Seguiment", text: "Actualitzem què està lliure, reservat o venut mentre dura la comercialització." },
+];
+
 export const services: Service[] = [
   {
     slug: "consultoria",
@@ -143,6 +150,92 @@ export const services: Service[] = [
     tools: ["Meta Ads", "Google Ads", "Instagram", "Dron", "WordPress", "Claude"],
     steps: STEPS_MARKETING,
     projectTags: ["Chatbot amb IA"],
+  },
+  {
+    slug: "maqueta-3d-interactiva",
+    group: "marketing",
+    name: "Maqueta 3D interactiva",
+    prefix: "Maqueta 3D",
+    suffix: "interactiva",
+    short: "Ensenyar els pisos abans de construir-los.",
+    headline: "Que triïn pis abans que existeixi l'edifici.",
+    intro:
+      "Vendre sobre plànol és demanar al comprador que s'imagini casa seva. Amb la maqueta 3D no cal: gira l'edifici, tria la planta, mira el plànol i el sol que hi tocarà, i t'escriu per WhatsApp dient quin pis vol. Tot des del mòbil, sense instal·lar res.",
+    image: `${A}/serveis/maqueta-3d.jpg`,
+    includes: [
+      { title: "L'edifici en 3D", text: "El comprador el gira, s'hi acosta i veu on és cada habitatge i què té al voltant." },
+      { title: "Lliure, reservat o venut", text: "Es filtra per dormitoris i per estat, i no es perd temps amb pisos que ja no hi són." },
+      { title: "Fitxa de cada pis", text: "Plànol, superfícies, orientació, terrassa i preu, si el vols ensenyar." },
+      { title: "El sol, hora a hora", text: "Es veu com entra la llum segons el mes i l'hora. A Andorra, entre muntanyes, el sol compta." },
+      { title: "Contacte per WhatsApp", text: "El missatge ja arriba amb el pis que li interessa. L'equip comercial sap de què parlar." },
+      { title: "Per a la web i l'oficina", text: "Un sol enllaç per als anuncis, el portal, la tauleta de l'oficina i el client que és fora." },
+    ],
+    plansTitle: "Un preu per promoció, no per pis.",
+    plansNote: "Pagament únic i una quota mensual només mentre la maqueta estigui publicada. Preus sense IGI.",
+    plansLink: { label: "Vols també vídeo, anuncis i captació de compradors? Mira el marketing per a immobiliàries", href: "/serveis/marketing-immobiliari" },
+    plans: [
+      {
+        id: "essencial",
+        name: "Essencial",
+        price: 2900,
+        unic: "Des de",
+        nota: "Pagament únic + 60 €/mes mentre estigui publicada",
+        ideal: "Per a promocions petites que volen vendre sobre plànol.",
+        changes: "Fins a 10 habitatges",
+        features: [
+          "Maqueta 3D de l'edifici",
+          "Fitxa i plànol de cada habitatge",
+          "Filtres i disponibilitat actualitzada",
+          "Contacte per WhatsApp",
+          "Català i castellà",
+        ],
+      },
+      {
+        id: "complet",
+        name: "Complet",
+        price: 4900,
+        unic: "Des de",
+        nota: "Pagament únic + 90 €/mes mentre estigui publicada",
+        ideal: "La web sencera de la promoció, amb la maqueta al centre.",
+        changes: "Fins a 25 habitatges",
+        featured: true,
+        features: [
+          "Tot el que inclou l'Essencial",
+          "Entorn real: relleu, carrers i edificis veïns",
+          "Llum del sol per mes i hora",
+          "Visita interior en 3D",
+          "Projecte, ubicació, qualitats i galeria",
+          "Càlcul orientatiu de la quota",
+        ],
+      },
+      {
+        id: "llancament",
+        name: "Llançament",
+        price: 7900,
+        unic: "Des de",
+        nota: "Pagament únic + 150 €/mes mentre estigui publicada",
+        ideal: "Per sortir al mercat amb la maqueta i la campanya a punt.",
+        changes: "Més de 25 habitatges o gamma alta",
+        features: [
+          "Tot el que inclou el Complet",
+          "Vídeo de presentació de la promoció",
+          "5 reels per a Instagram i TikTok",
+          "Pàgina de campanya per als anuncis",
+          "Francès i anglès",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Què necessiteu per començar?", a: "Els plànols, el quadre de superfícies i la memòria de qualitats. Si ja tens renders o el model 3D de l'arquitecte, millor: ho aprofitem." },
+      { q: "Quan val la pena fer-la?", a: "Com més aviat millor, quan el projecte ja és clar i encara no hi ha res per visitar. Si l'obra està acabada, normalment surt més a compte fer-hi fotos i vídeo." },
+      { q: "Per què el preu és «des de»?", a: "Perquè no costa el mateix un bloc de pisos iguals que un edifici amb cada planta diferent. Mirem els plànols i et passem un preu tancat abans de començar." },
+      { q: "Com es paga?", a: "La meitat en començar i l'altra meitat a l'entrega. La quota mensual comença quan la maqueta es publica i s'acaba quan ens demanes que la retirem." },
+      { q: "Què inclou la quota mensual?", a: "L'allotjament, el manteniment i els canvis de disponibilitat i de preus. Els canvis de projecte, com moure envans o afegir un bloc, es pressuposten a part." },
+      { q: "Es pot posar a la web que ja tenim?", a: "Sí. Pot anar dins de la teva web o tenir una adreça pròpia per a la promoció." },
+      { q: "Som una immobiliària. La podem oferir als nostres promotors?", a: "Sí. Podem treballar amb tu i amb el promotor alhora, i els contactes arriben a qui porta la comercialització." },
+    ],
+    tools: ["Three.js", "WhatsApp", "Figma", "Claude"],
+    steps: STEPS_MAQUETA,
   },
   {
     slug: "web-ecommerce",

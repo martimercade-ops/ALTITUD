@@ -16,6 +16,7 @@ const TITOLS: Record<string, string> = {
   "seo-sem": "Agència SEO i SEM a Andorra: posicionament web i Google Ads | Altitud Digital",
   "web-ecommerce": "Disseny web a Andorra: pàgines web i botigues online a mida | Altitud Digital",
   "manteniment-web": "Manteniment i seguretat web a Andorra: plans des de 80 € al mes | Altitud Digital",
+  "maqueta-3d-interactiva": "Maqueta 3D interactiva per a obra nova a Andorra | Altitud Digital",
   audiovisual: "Producció audiovisual a Andorra: vídeo, pòdcast, YouTube i TikTok | Altitud Digital",
   ciberseguretat: "Ciberseguretat a Andorra: protegim el teu WordPress, la web i els teus sistemes | Altitud Digital",
   "crm-erp-a-mida": "CRM i ERP a mida a Andorra: programari de gestió per a empreses | Altitud Digital",
