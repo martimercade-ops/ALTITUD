@@ -170,7 +170,7 @@ export const services: Service[] = [
       { title: "Contacte per WhatsApp", text: "El missatge ja arriba amb el pis que li interessa. L'equip comercial sap de què parlar." },
       { title: "Per a la web i l'oficina", text: "Un sol enllaç per als anuncis, el portal, la tauleta de l'oficina i el client que és fora." },
     ],
-    plansTitle: "Un preu per promoció, no per pis.",
+    plansTitle: "Tria fins on vols arribar amb la promoció.",
     plansNote: "Tries pel que necessites, no per la mida: cada habitatge de més són 100 €. La quota mensual només es paga mentre la maqueta estigui publicada. Preus sense IGI.",
     plansLink: { label: "Vols també vídeo, anuncis i captació de compradors? Mira el marketing per a immobiliàries", href: "/serveis/marketing-immobiliari" },
     plans: [
