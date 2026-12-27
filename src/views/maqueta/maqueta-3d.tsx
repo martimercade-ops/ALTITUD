@@ -42,7 +42,7 @@ const Boto = ({ actiu, children, ...p }: { actiu?: boolean; children: ReactNode 
   </button>
 );
 
-const VIDRE = "border border-white/15 bg-[#0b1424]/80 backdrop-blur-xl shadow-2xl";
+const VIDRE = "border border-white/15 bg-[#0b1424]/90 shadow-2xl";
 
 export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }) => {
   const { t } = useI18n();
@@ -57,6 +57,10 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
   const [hivern, setHivern] = useState(false);
   const [dorm, setDorm] = useState(0);
   const [nomes, setNomes] = useState(false);
+  const demanat = useRef({ vista, id, hora, hivern });
+  useEffect(() => {
+    demanat.current = { vista, id, hora, hivern };
+  }, [vista, id, hora, hivern]);
   const pis = id ? PISOS.find((p) => p.id === id)! : null;
   const llista = useMemo(() => PISOS.filter((p) => (!dorm || p.dorm === dorm) && (!nomes || p.estat === "lliure")), [dorm, nomes]);
 
@@ -82,21 +86,29 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
   useEffect(() => {
     const el = marc.current, c = caixa.current;
     if (!el || !c) return;
-    let mort = false, iniciat = false;
+    let mort = false, iniciat = false, visible = false;
+    const mobil = window.innerWidth < 900 || matchMedia("(pointer: coarse)").matches;
     const inicia = async () => {
       if (iniciat) return;
       iniciat = true;
       try {
         const { creaEscena } = await import("@/lib/maqueta/escena");
         if (mort) return;
-        const e = creaEscena(c, {
-          mobil: window.innerWidth < 900 || matchMedia("(pointer: coarse)").matches,
+        const e = await creaEscena(c, {
+          mobil,
           quiet: matchMedia("(prefers-reduced-motion: reduce)").matches,
           hora: HORA_INICI,
           nomEstanca: t,
           alTriar: (x) => tria(x),
         });
+        if (mort) return e.destrueix();
         esc.current = e;
+        // el que s'hagi tocat mentre carregava també compta
+        const d = demanat.current;
+        e.hora(d.hora);
+        e.hivern(d.hivern);
+        if (d.vista !== "edifici" || d.id) e.vista(d.vista, d.id);
+        e.visible(visible);
         requestAnimationFrame(() => requestAnimationFrame(() => !mort && setLlest(true)));
       } catch {
         setFalla(true);
@@ -104,7 +116,8 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
     };
     const io = new IntersectionObserver(
       ([x]) => {
-        if (x.isIntersecting) void inicia();
+        visible = x.isIntersecting;
+        if (visible) void inicia();
         esc.current?.visible(x.isIntersecting);
       },
       { rootMargin: "200px" },
@@ -147,13 +160,13 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
 
   return (
     <div ref={marc} className="relative isolate h-[calc(100svh-6.5rem)] min-h-[560px] scroll-mt-[5.75rem] w-full overflow-hidden bg-[#0b1424] text-white md:h-[calc(100svh-7.25rem)] md:max-h-[1000px] md:rounded-[2rem]">
-      <Image src={poster} alt={t("Edifici de mostra en 3D amb els interiors il·luminats i les muntanyes nevades al fons")} fill priority sizes="100vw" className={`object-cover transition-opacity duration-1000 ${llest ? "opacity-0" : ""}`} />
+      <Image src={poster} alt={t("Edifici de mostra en 3D amb els interiors il·luminats i les muntanyes nevades al fons")} fill priority sizes="(max-width: 767px) 170vh, 100vw" className={`object-cover transition-opacity duration-1000 ${llest ? "opacity-0" : ""}`} />
       <div ref={caixa} aria-hidden="true" className={`absolute inset-0 transition-opacity duration-1000 ${llest ? "" : "opacity-0"}`} />
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_100%_at_50%_42%,transparent_58%,rgb(4_9_20/0.5))]" />
 
       {!llest && !falla && (
-        <p className={`absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-3 rounded-full px-6 py-3 text-lg ${VIDRE}`}>
-          <span className="h-3 w-3 animate-ping rounded-full bg-accent-lime" /> {t("Aixecant l'edifici…")}
+        <p className={`absolute left-1/2 top-5 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full px-6 py-3 text-lg ${VIDRE}`}>
+          <span className="h-3 w-3 animate-ping rounded-full bg-accent-lime" /> {t("Carregant la maqueta…")}
         </p>
       )}
 
@@ -251,7 +264,7 @@ export const Maqueta3D = ({ parlem, poster }: { parlem: string; poster: string }
       </div>
 
       {!pis && (
-        <div className="pointer-events-none absolute right-5 top-5 hidden max-w-[17rem] rounded-3xl px-5 py-4 text-[1.05rem] leading-snug md:block border border-white/15 bg-[#0b1424]/70 backdrop-blur-xl">
+        <div className="pointer-events-none absolute right-5 top-5 hidden max-w-[17rem] rounded-3xl px-5 py-4 text-[1.05rem] leading-snug md:block border border-white/15 bg-[#0b1424]/85">
           {t("Arrossega per girar. Toca un pis per obrir-lo.")}
           <span className="mt-1 block text-white/80">{t("Edifici de mostra")}</span>
         </div>

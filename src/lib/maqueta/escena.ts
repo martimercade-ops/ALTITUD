@@ -153,10 +153,32 @@ class Lot {
   }
 }
 
-export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
+/** Deixa que el navegador pinti i respongui entre un pas i el següent */
+const respira = () => new Promise<void>((ok) => setTimeout(ok));
+
+/** Qualitats, de més a menys: la maqueta tria la que l'aparell mou bé */
+const NIVELLS = [
+  { ratio: 1.6, ao: true, ombra: 4096 },
+  { ratio: 1.25, ao: true, ombra: 2048 },
+  { ratio: 1.1, ao: false, ombra: 2048 },
+  { ratio: 0.85, ao: false, ombra: 1024 },
+  { ratio: 0.6, ao: false, ombra: 1024 },
+];
+const NIVELLS_MOBIL = [
+  { ratio: 1.6, ao: false, ombra: 2048 },
+  { ratio: 1.2, ao: false, ombra: 1024 },
+  { ratio: 0.9, ao: false, ombra: 1024 },
+  { ratio: 0.65, ao: false, ombra: 1024 },
+];
+
+export const creaEscena = async (contenidor: HTMLElement, op: Opcions): Promise<Escena> => {
   const { mobil } = op;
+  const M = await creaMaterials(mobil);
+  await respira();
   const renderer = new THREE.WebGLRenderer({ antialias: mobil, powerPreference: "high-performance" });
-  let ratio = min(window.devicePixelRatio || 1, mobil ? 1.7 : 1.6);
+  const dpr = window.devicePixelRatio || 1;
+  const nivells = mobil ? NIVELLS_MOBIL : NIVELLS;
+  let nivell = 0, ratio = min(dpr, nivells[0].ratio);
   renderer.setPixelRatio(ratio);
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -202,7 +224,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   };
   const std = (color: number, o: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, ...o });
 
-  const M = creaMaterials(mobil), V = creaFullatge();
+  const V = creaFullatge();
   const tint = <T extends THREE.MeshStandardMaterial>(m: T, c: number) => {
     const n = m.clone() as T;
     n.color.set(c);
@@ -273,10 +295,12 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   const pmrem = new THREE.PMREMGenerator(renderer);
   let envRT: THREE.WebGLRenderTarget | null = null;
   const amagats: THREE.Object3D[] = [];
-  const refesEnv = () => {
-    amagats.forEach((o) => (o.visible = false));
+  /** `nomes`: què hi surt. Al mòbil, cel i muntanyes; a l'ordinador, també els arbres i el poble */
+  const refesEnv = (nomes?: THREE.Object3D[]) => {
+    const fora = (nomes ? escena.children.filter((o) => !nomes.includes(o)) : amagats).filter((o) => o.visible && !(o as THREE.Light).isLight);
+    fora.forEach((o) => (o.visible = false));
     const nou = pmrem.fromScene(escena, 0, 1, 700, { position: new THREE.Vector3(0, 9, 16) });
-    amagats.forEach((o) => (o.visible = true));
+    fora.forEach((o) => (o.visible = true));
     escena.environment = nou.texture;
     envRT?.dispose();
     envRT = nou;
@@ -285,7 +309,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   /* ---------- llums ---------- */
   const sol = new THREE.DirectionalLight(0xffffff, 3);
   sol.castShadow = true;
-  sol.shadow.mapSize.set(mobil ? 2048 : 4096, mobil ? 2048 : 4096);
+  sol.shadow.mapSize.set(nivells[0].ombra, nivells[0].ombra);
   Object.assign(sol.shadow.camera, { left: -46, right: 46, top: 46, bottom: -40, near: 10, far: 260 });
   sol.shadow.bias = -0.0003;
   sol.shadow.normalBias = 0.05;
@@ -293,6 +317,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   escena.add(sol, sol.target);
   const amb = new THREE.HemisphereLight(0xdfeaff, 0x67754f, 0.6);
   escena.add(amb);
+
+  await respira();
 
   /* ---------- terreny ---------- */
   const N = mobil ? 190 : 280;
@@ -345,6 +371,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   terreny.receiveShadow = true;
   escena.add(terreny);
 
+  await respira();
+
   /* riu */
   const gr = new THREE.PlaneGeometry(420, 1, 160, 6).rotateX(-PI / 2);
   const pr = gr.attributes.position as THREE.BufferAttribute;
@@ -376,6 +404,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   };
   const riu = new THREE.Mesh(gr, mAigua);
   escena.add(riu);
+
+  await respira();
 
   /* ---------- arbres ---------- */
   const conjunt = (g: THREE.BufferGeometry, m: THREE.Material, llista: [number, number, number, number, THREE.Color?][], ombra: boolean) => {
@@ -441,6 +471,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
   conjunt(avet(mobil ? 10 : 13, 5, 5, false, false), mLluny, lluny, false);
   conjunt(capcada(mobil ? 130 : 240, 4, [[0, 4.4, 0, 1.35], [0.85, 3.7, 0.3, 0.95], [-0.8, 3.9, -0.35, 1], [0.15, 5.4, -0.2, 0.95], [-0.2, 3.5, 0.8, 0.8]], 0.95), mFulla, caduc, true);
   conjunt(troncF, mTronc, caduc, true);
+  await respira();
   if (!mobil) {
     const mBri = ambNeu(V.bri, 0.2, true), blens: typeof aprop = [];
     for (let i = 0; i < 40000 && blens.length < 17000; i++) {
@@ -453,6 +484,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     }
     conjunt(mata(), mBri, blens, false).receiveShadow = true;
   }
+
+  await respira();
 
   /* ---------- carrer, jardí i poble ---------- */
   const entorn = new Lot();
@@ -485,6 +518,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     escena.add(g);
   }
   entorn.a(escena);
+
+  await respira();
 
   /* fanals */
   const tH = texHalo();
@@ -683,6 +718,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
       peces.push({ pis: p, caixa, vora, vidre: mv, ences: hash(f * 3.3, p.x) > 0.3 ? 0.6 + hash(p.x, f) * 0.6 : 0.03 });
     }
     l.a(g);
+    await respira();
   }
 
   /* coberta: dos vessants asimètrics de zinc amb sota de fusta */
@@ -860,32 +896,47 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     renderer.shadowMap.needsUpdate = true;
   };
 
-  let t0 = performance.now(), ant = t0, raf = 0, lents = 0, fets = 0;
-  const intro = { t: op.quiet ? 9 : 0 };
-  const elastic = (x: number) => (x >= 1 ? 1 : 1 - exp(-6.5 * x) * cos(9 * x) * (1 - x));
+  let t0 = performance.now(), ant = t0, raf = 0, envT = 0, mou0 = "", pesat = false, simple = mobil;
+  const mesura = { t: t0, n: 0, mal: 0 };
+  const dibuixaFotograma = () => {
+    if (composer) composer.render();
+    else renderer.render(escena, camera);
+  };
+  const posaNivell = (n: number) => {
+    nivell = n;
+    const q = nivells[n];
+    ratio = min(dpr, q.ratio);
+    renderer.setPixelRatio(ratio);
+    if (ao) ao.enabled = q.ao;
+    if (sol.shadow.mapSize.x !== q.ombra) {
+      sol.shadow.mapSize.set(q.ombra, q.ombra);
+      sol.shadow.map?.dispose();
+      sol.shadow.map = null;
+      renderer.shadowMap.needsUpdate = true;
+    }
+    mida();
+  };
 
   const pinta = (ara: number) => {
     raf = requestAnimationFrame(pinta);
-    const dt = min(0.05, (ara - ant) / 1000);
+    const dt = min(0.12, (ara - ant) / 1000);
     ant = ara;
     if (!actiu) return;
-    // si l'equip va just, baixa la resolució
-    if (++fets > 40 && fets < 400) {
-      if (dt > 0.034) lents++;
-      if (lents > 45 && (ratio > 1 || composer)) {
-        if (ratio > 1) ratio = max(1, ratio * 0.75);
-        else {
-          composer?.dispose();
-          composer = null;
-        }
-        renderer.setPixelRatio(ratio);
-        mida();
-        lents = 0;
+    // si l'aparell va just, baixa la qualitat de seguida: compta fotogrames per temps real
+    mesura.n++;
+    if (ara - mesura.t > 600) {
+      const fps = (mesura.n * 1000) / (ara - mesura.t);
+      mesura.mal = fps < 27 ? mesura.mal + 1 : 0;
+      mesura.t = ara;
+      mesura.n = 0;
+      if (mesura.mal > 1) {
+        mesura.mal = 0;
+        if (nivell < nivells.length - 1) posaNivell(nivell + 1);
+        else pesat = true;
       }
     }
     const T = (ara - t0) / 1000;
     const k = 1 - exp(-dt * 3.4);
-    intro.t += dt;
 
     if (abs(hObj - h) > 0.004) {
       h += (hObj - h) * (1 - exp(-dt * 5));
@@ -895,15 +946,17 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
       uNeu.value += (neuObj - uNeu.value) * (1 - exp(-dt * 2.4));
       llum();
     }
-    if (abs(envH - h) > 0.35 || abs(envN - neuObj) > 0.5) {
+    // els reflexos es refan quan l'hora s'atura o, com a molt, dos cops per segon
+    if ((abs(envH - h) > 0.12 || abs(envN - neuObj) > 0.5) && (abs(hObj - h) < 0.03 || ara - envT > 500)) {
       envH = h;
       envN = neuObj;
-      refesEnv();
+      envT = ara;
+      refesEnv(simple ? [cel, terreny] : undefined);
     }
 
-    if (!tocat && vista !== "pis") obj.az += dt * 0.07;
-    else if (!op.quiet && vista === "edifici" && !triat && ara - darrerToc > 9000) obj.az += dt * 0.07;
-    const kc = 1 - exp(-dt * (intro.t < 4 ? 1.5 : 3.2));
+    if (!pesat && !tocat && vista !== "pis") obj.az += dt * 0.07;
+    else if (!pesat && !op.quiet && vista === "edifici" && !triat && ara - darrerToc > 9000) obj.az += dt * 0.07;
+    const kc = 1 - exp(-dt * 3.2);
     cam.az += (obj.az - cam.az) * kc;
     cam.pol += (obj.pol - cam.pol) * kc;
     cam.d += (obj.d * zoomK - cam.d) * kc;
@@ -922,7 +975,7 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     if (abs(desp) > 0.0005 || abs(despY) > 0.0005) camera.setViewOffset(W, A, desp * W, despY * A, W, A);
     else if (camera.view?.enabled) camera.clearViewOffset();
 
-    // plantes: intro, vista per plantes i pis obert
+    // plantes: vista per plantes i pis obert
     for (let f = 0; f <= 5; f++) {
       const g = f < 5 ? plantes[f] : coberta;
       const casa = BASE_Y + f * ALT;
@@ -930,12 +983,9 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
       if (vista === "plantes") y += f * 3.3;
       const amunt = vista === "pis" && triat && f > triat.planta;
       if (amunt) y += 34 + f * 2;
-      const e = elastic(clamp((intro.t - 0.35 - f * 0.26) / 1.15));
-      const dest = y + (1 - e) * 26;
-      if (intro.t < 3.4) g.position.y = dest;
-      else g.position.y += (dest - g.position.y) * (amunt ? 1 - exp(-dt * 2.6) : k);
-      g.visible = intro.t > 0.3 + f * 0.26 && !(amunt && g.position.y > casa + 27);
-      if (abs(g.position.y - dest) > 0.01) renderer.shadowMap.needsUpdate = true;
+      g.position.y += (y - g.position.y) * (amunt ? 1 - exp(-dt * 2.6) : k);
+      g.visible = !(amunt && g.position.y > casa + 27);
+      if (abs(g.position.y - y) > 0.01) renderer.shadowMap.needsUpdate = true;
     }
 
     for (const p of peces) {
@@ -978,8 +1028,13 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
       }
       gf.attributes.position.needsUpdate = true;
     }
-    if (composer) composer.render(dt);
-    else renderer.render(escena, camera);
+    // sense targeta gràfica: només es redibuixa quan alguna cosa canvia
+    if (pesat) {
+      const ara0 = [cam.az, cam.pol, cam.d, cam.tx, cam.ty, h, uNeu.value, ...plantes.map((g) => g.position.y), ...peces.map((p) => (p.pis.id ? (p.caixa.material as THREE.Material).opacity : 0))].map((x) => x.toFixed(2)).join();
+      if (ara0 === mou0) return;
+      mou0 = ara0;
+    }
+    dibuixaFotograma();
   };
   renderer.shadowMap.autoUpdate = false;
   renderer.shadowMap.needsUpdate = true;
@@ -1055,9 +1110,59 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
 
   mida();
   llum();
-  Object.assign(cam, { d: obj.d * 2.1 });
-  if (op.quiet) Object.assign(cam, obj);
-  t0 = ant = performance.now();
+  // arrenca al mateix enquadrament que la foto de càrrega, un pas enrere
+  Object.assign(cam, obj);
+  if (!op.quiet) Object.assign(cam, { d: obj.d * 1.12, az: obj.az - 0.1 });
+  camera.position.set(cam.tx + sin(cam.az) * sin(cam.pol) * cam.d, cos(cam.pol) * cam.d + cam.ty, cam.tz + cos(cam.az) * sin(cam.pol) * cam.d);
+  camera.lookAt(cam.tx, cam.ty, cam.tz);
+
+  /* tot el que és lent es fa aquí, darrere la foto: compilar, pujar textures i triar la qualitat */
+  refesEnv([cel]);
+  await respira();
+  if (composer) renderer.setRenderTarget(composer.readBuffer);
+  let compila: Promise<unknown> = renderer.compileAsync(escena, camera);
+  renderer.setRenderTarget(null);
+  await compila;
+  if (mobil) {
+    const rt = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType });
+    renderer.setRenderTarget(rt);
+    compila = renderer.compileAsync(terreny, camera, escena);
+    renderer.setRenderTarget(null);
+    await compila;
+    rt.dispose();
+  }
+  for (const m of Object.values(M)) {
+    for (const x of [m.map, m.normalMap, m.roughnessMap]) if (x) renderer.initTexture(x);
+    await respira();
+  }
+  const gl = renderer.getContext(), px = new Uint8Array(4);
+  const cost = () => {
+    const a = performance.now();
+    dibuixaFotograma();
+    gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+    return performance.now() - a;
+  };
+  // sense targeta gràfica no cal provar totes les qualitats: directe a la més lleugera
+  if (cost() > 1200) {
+    simple = true;
+    posaNivell(nivells.length - 1);
+  }
+  await respira();
+  refesEnv(simple ? [cel, terreny] : undefined);
+  envH = h;
+  envN = neuObj;
+  for (;;) {
+    await respira();
+    cost();
+    await respira();
+    const c = min(cost(), cost());
+    if (c < 26 || nivell === nivells.length - 1) {
+      pesat = c > 70;
+      break;
+    }
+    posaNivell(c > 250 ? nivells.length - 1 : c > 90 ? min(nivell + 2, nivells.length - 1) : nivell + 1);
+  }
+  t0 = ant = mesura.t = performance.now();
   raf = requestAnimationFrame(pinta);
 
   return {
@@ -1088,7 +1193,8 @@ export const creaEscena = (contenidor: HTMLElement, op: Opcions): Escena => {
     },
     visible: (v) => {
       actiu = v;
-      ant = performance.now();
+      ant = mesura.t = performance.now();
+      mesura.n = 0;
     },
     mida,
     destrueix: () => {

@@ -3,7 +3,7 @@ import type { Entrades } from "@/i18n/dict";
 /** Pàgina de la maqueta 3D → [castellà, francès, anglès] */
 export const MAQUETA: Entrades = {
   "Edifici de mostra en 3D amb els interiors il·luminats i les muntanyes nevades al fons": ["Edificio de muestra en 3D con los interiores iluminados y las montañas nevadas al fondo", "Immeuble de démonstration en 3D, intérieurs éclairés et montagnes enneigées au fond", "Sample building in 3D with lit interiors and snowy mountains behind"],
-  "Aixecant l'edifici…": ["Levantando el edificio…", "Construction de l'immeuble…", "Raising the building…"],
+  "Carregant la maqueta…": ["Cargando la maqueta…", "Chargement de la maquette…", "Loading the model…"],
   "dorm.": ["dorm.", "ch.", "bed"],
   "Tots": ["Todos", "Tous", "All"],
   "Només els lliures": ["Solo los libres", "Seulement les libres", "Available only"],
