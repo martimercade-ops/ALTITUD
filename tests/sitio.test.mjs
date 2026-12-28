@@ -115,7 +115,7 @@ test("redirige las URL antiguas", async () => {
 });
 
 test("bloquea clientes automáticos sin guardar el bloqueo en caché", async () => {
-  for (const ua of ["curl/8.4.0", "python-requests/2.31", "GPTBot/1.1", "HTTrack 3.0", "Mozilla/5.0 HeadlessChrome/120.0", ""]) {
+  for (const ua of ["curl/8.4.0", "python-requests/2.31", "Bytespider", "HTTrack 3.0", "Mozilla/5.0 HeadlessChrome/120.0", ""]) {
     const respuesta = await pedir("/", { "user-agent": ua });
     assert.equal(respuesta.status, 403, `UA «${ua}»`);
     assert.match(respuesta.headers.get("cache-control") ?? "", /no-store/);

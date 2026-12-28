@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { NextRequest } from "next/server";
 
-import { filtrarPeticion } from "../src/lib/proteccion.ts";
+import { filtrarPeticion, RASTREADORES_IA } from "../src/lib/proteccion.ts";
 
 const CHROME =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
@@ -33,7 +33,7 @@ test("rechaza peticiones sin agente de usuario", () => {
   assert.equal(estado(filtrarPeticion(peticion("/"))), 403);
 });
 
-test("rechaza clientes HTTP, clonadores y rastreadores de IA", () => {
+test("rechaza clientes HTTP, clonadores y rastreadores vetados", () => {
   for (const ua of [
     "curl/8.4.0",
     "Wget/1.21",
@@ -41,11 +41,16 @@ test("rechaza clientes HTTP, clonadores y rastreadores de IA", () => {
     "Go-http-client/2.0",
     "Mozilla/5.0 HeadlessChrome/120.0",
     "HTTrack 3.0",
-    "GPTBot/1.1",
-    "ClaudeBot/1.0",
+    "Bytespider",
     "Scrapy/2.11",
   ]) {
     assert.equal(estado(filtrarPeticion(peticion("/", { "user-agent": ua }))), 403, ua);
+  }
+});
+
+test("deja pasar a ChatGPT y a los demás asistentes de IA", () => {
+  for (const ua of RASTREADORES_IA) {
+    assert.equal(estado(filtrarPeticion(peticion("/", { "user-agent": `Mozilla/5.0 (compatible; ${ua}/1.0)` }))), 200, ua);
   }
 });
 
