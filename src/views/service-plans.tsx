@@ -38,12 +38,12 @@ export const ServicePlans = ({ service, parlem }: { service: Service; parlem: st
               <p className="mt-6 flex flex-wrap items-baseline gap-1.5">
                 {p.unic && <span className={f ? "text-white/70" : "text-black/60"}>{p.unic}</span>}
                 <span className="text-5xl font-light tracking-tight">{p.price ? `${num(p.price)} €` : t("A mida")}</span>
-                {p.price && !p.unic && <span className={f ? "text-white/70" : "text-black/60"}>{t("/mes")}</span>}
+                {p.price && !p.unic && <span className={f ? "text-white/70" : "text-black/60"}>/{t("mes")}</span>}
               </p>
               <p className={`mt-2 text-sm lg:min-h-10 ${f ? "text-white/70" : "text-black/60"}`}>
                 {p.price && p.yearly ? (
                   <>
-                    <strong className={`font-semibold ${f ? "text-white" : "text-black"}`}>10+2: {num(p.yearly)} €{t("/any")}</strong> · {t("t'estalvies")} {num(p.price * 12 - p.yearly)} €
+                    <strong className={`font-semibold ${f ? "text-white" : "text-black"}`}>10+2: {num(p.yearly)} €/{t("any")}</strong> · {t("t'estalvies")} {num(p.price * 12 - p.yearly)} €
                   </>
                 ) : (
                   p.nota
@@ -93,7 +93,7 @@ export const ServiceCompare = ({ service, parlem }: { service: Service; parlem: 
               {plans.map((p, i) => (
                 <th key={p.id} role="columnheader" scope="col" className={`${cel(i)} font-medium`}>
                   <span className="block text-base md:text-lg">{p.name}</span>
-                  <span className="block text-xs font-normal text-black/60 md:text-sm">{p.price} €{t("/mes")}</span>
+                  <span className="block text-xs font-normal text-black/60 md:text-sm">{p.price} €/{t("mes")}</span>
                 </th>
               ))}
             </tr>
