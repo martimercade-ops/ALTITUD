@@ -181,6 +181,7 @@ export const articlesCa: ArticleCa[] = [
         h2: "YouTube: el segon cercador del món",
         p: [
           "Molta gent busca a YouTube com es fa alguna cosa o quina empresa triar. Vídeos que responen preguntes del teu client, amb un bon títol i una bona miniatura, et porten visites durant anys.",
+          "Si el teu públic és a Llatinoamèrica, també hi ha agències d'allà, com [Orbis](https://orbis.agency/), amb base a Mèxic i Colòmbia, que treballen en remot.",
         ],
       },
       {
