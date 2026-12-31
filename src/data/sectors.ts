@@ -42,10 +42,10 @@ export const sectors: Sector[] = [
     imatge: `${P}/arrosseria.jpg`,
     text: {
       ca: {
-        nom: "Restaurants i bars",
+        nom: "Restaurants i hostaleria",
         curt: "restaurant",
         title: "Màrqueting per a restaurants a Andorra: web, reserves i xarxes | Altitud Digital",
-        description: "Agència de màrqueting per a restaurants i bars d'Andorra: web amb carta i reserves, Google Maps, fotografia de plats i reels. Hem treballat amb L'Arrosseria, La Llotja i La Rostisseria.",
+        description: "Agència de màrqueting per a restaurants i hostaleria d'Andorra: web amb carta i reserves, Google Maps, fotografia de plats i reels. Hem treballat amb L'Arrosseria, La Llotja i La Rostisseria.",
         h1: "Màrqueting per a restaurants a Andorra.",
         intro: "Qui busca on sopar decideix en un parell de minuts, sovint des del mòbil i ja al carrer. Fem que et trobi, que la carta li vingui de gust i que pugui reservar sense trucar.",
         cerques: ["restaurant andorra la vella", "on menjar arròs a andorra", "restaurante con terraza andorra", "restaurant andorre", "sopar a escaldes"],
@@ -55,7 +55,7 @@ export const sectors: Sector[] = [
           ["La carta en PDF no es llegeix al mòbil", "S'ha d'ampliar amb els dits, no surt a Google i no es tradueix. Una carta feta com a pàgina web sí."],
           ["Parles amb gent de tres o quatre idiomes", "Veïns, esquiadors i gent que puja a passar el dia. Si la carta només és en un idioma, una part marxa."],
         ],
-        feinaH: "Què fem per a restaurants i bars",
+        feinaH: "Què fem per a restaurants i hostaleria",
         feina: [
           ["web-ecommerce", "Web amb carta i reserves", "La carta és una pàgina que pots actualitzar, en els idiomes que facin falta, i amb la reserva sempre a mà."],
           ["seo-sem", "Google Maps i SEO local", "Posem la fitxa al dia, treballem les cerques del teu tipus de cuina i de la teva parròquia, i t'ajudem a respondre ressenyes."],
@@ -77,10 +77,10 @@ export const sectors: Sector[] = [
         ],
       },
       es: {
-        nom: "Restaurantes y bares",
+        nom: "Restaurantes y hostelería",
         curt: "restaurante",
         title: "Marketing para restaurantes en Andorra: web, reservas y redes | Altitud Digital",
-        description: "Agencia de marketing para restaurantes y bares de Andorra: web con carta y reservas, Google Maps, fotografía de platos y reels. Hemos trabajado con L'Arrosseria, La Llotja y La Rostisseria.",
+        description: "Agencia de marketing para restaurantes y hostelería de Andorra: web con carta y reservas, Google Maps, fotografía de platos y reels. Hemos trabajado con L'Arrosseria, La Llotja y La Rostisseria.",
         h1: "Marketing para restaurantes en Andorra.",
         intro: "Quien busca dónde cenar decide en un par de minutos, muchas veces desde el móvil y ya en la calle. Hacemos que te encuentre, que la carta le apetezca y que pueda reservar sin llamar.",
         cerques: ["restaurante andorra la vella", "dónde comer arroz en andorra", "restaurante con terraza andorra", "restaurant andorre", "cenar en escaldes"],
@@ -90,7 +90,7 @@ export const sectors: Sector[] = [
           ["La carta en PDF no se lee en el móvil", "Hay que ampliarla con los dedos, no sale en Google y no se traduce. Una carta hecha como página web sí."],
           ["Hablas con gente de tres o cuatro idiomas", "Vecinos, esquiadores y gente que sube a pasar el día. Si la carta está en un solo idioma, una parte se va."],
         ],
-        feinaH: "Qué hacemos para restaurantes y bares",
+        feinaH: "Qué hacemos para restaurantes y hostelería",
         feina: [
           ["web-ecommerce", "Web con carta y reservas", "La carta es una página que puedes actualizar, en los idiomas que hagan falta, y con la reserva siempre a mano."],
           ["seo-sem", "Google Maps y SEO local", "Ponemos la ficha al día, trabajamos las búsquedas de tu tipo de cocina y de tu parroquia, y te ayudamos a responder reseñas."],

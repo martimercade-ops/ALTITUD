@@ -8,7 +8,7 @@ export const HOME: Entrades = {
   "Metodologia": ["Metodología", "Méthode", "Our method"],
   "Serveis": ["Servicios", "Services", "Services"],
   "Per sector": ["Por sector", "Par secteur", "By sector"],
-  "Restaurants i bars": ["Restaurantes y bares", "Restaurants et bars", "Restaurants and bars"],
+  "Restaurants i hostaleria": ["Restaurantes y hostelería", "Restauration", "Restaurants and hospitality"],
   "Hotels i allotjaments": ["Hoteles y alojamientos", "Hôtels et hébergements", "Hotels and lodging"],
   "Immobiliàries i promotores": ["Inmobiliarias y promotoras", "Immobilier et promoteurs", "Estate agents and developers"],
   "Comerços i botigues": ["Comercios y tiendas", "Commerces et boutiques", "Shops and retail"],
