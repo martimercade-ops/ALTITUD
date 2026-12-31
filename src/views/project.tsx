@@ -48,10 +48,11 @@ const lluminos = (hex: string) => {
 /* Textos per defecte de cada servei                                    */
 /* ------------------------------------------------------------------ */
 
-type Tipus = "web" | "ux" | "foto" | "seo" | "xarxes" | "chatbot" | "botiga" | "reserves" | "identitat" | "exterior" | "altre";
+type Tipus = "web" | "ux" | "foto" | "seo" | "xarxes" | "chatbot" | "botiga" | "reserves" | "identitat" | "exterior" | "formacio" | "altre";
 
 const tipusDe = (servei: string): Tipus => {
   const s = servei.toLowerCase();
+  if (s.startsWith("formaci")) return "formacio";
   if (s.includes("ux") || s.includes("ui")) return "ux";
   if (s.startsWith("web")) return "web";
   if (s.includes("foto") || s.includes("vídeo") || s.includes("video")) return "foto";
@@ -86,6 +87,7 @@ const TEXTOS: Record<Tipus, (n: string) => string> = {
     `Logotip, colors, tipografia i aplicacions. Una identitat que explica qui és ${n} d'un cop d'ull i que es manté coherent des del rètol fins al perfil d'Instagram.`,
   exterior: (n) =>
     `Concepte creatiu, disseny i adaptació a cada suport. Peces pensades per ser llegides en tres segons, al carrer, per qui passa per davant. Una campanya de ${n} que no passa desapercebuda.`,
+  formacio: (n) => `Formació presencial i pràctica per a l'equip de ${n}, amb exercicis sobre la seva pròpia feina.`,
   altre: (n) => `Un desenvolupament a mida per a ${n}, pensat per resoldre una necessitat concreta del seu dia a dia.`,
 };
 
@@ -458,6 +460,7 @@ const visualDe = (t: Tipus, p: Project, c: string[]): ReactNode => {
       return <VisualFoto p={p} />;
     case "seo":
       return <VisualSEO p={p} c={c} />;
+    case "formacio":
     case "xarxes":
       return <VisualXarxes p={p} c={c} />;
     case "chatbot":

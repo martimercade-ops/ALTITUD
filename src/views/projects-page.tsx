@@ -185,7 +185,7 @@ export const ProjectsList = ({ projects }: { projects: Project[] }) => {
     "UX/UI": ["Disseny UX/UI"],
     Identitat: ["Identitat corporativa", "Branding"],
     Ecommerce: ["Botiga online"],
-    "Projectes amb IA": ["Chatbot amb IA", "IA", "Automatitzacions amb IA"],
+    "Projectes amb IA": ["Formació d'IA", "Chatbot amb IA", "IA", "Automatitzacions amb IA"],
     "Publicitat exterior": ["Publicitat exterior"],
   };
   const TOTS = "Tots";

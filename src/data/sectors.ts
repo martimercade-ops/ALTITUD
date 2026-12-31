@@ -457,6 +457,7 @@ export const sectors: Sector[] = [
           ["ciberseguretat", "Protecció de dades i webs", "Còpies, accessos i vigilància per a un negoci que guarda informació sensible."],
         ],
         projectes: [
+          ["advantia", "Formació de Claude per a una assessoria: teoria, tallers per àrees i projectes propis."],
           ["erf-assegurances", "Web per a una corredoria d'Escaldes-Engordany amb més de 20 anys d'experiència."],
           ["beta-assegurances", "Web amb pressupost en línia per a particulars i empreses."],
         ],
@@ -491,6 +492,7 @@ export const sectors: Sector[] = [
           ["ciberseguretat", "Protección de datos y webs", "Copias, accesos y vigilancia para un negocio que guarda información sensible."],
         ],
         projectes: [
+          ["advantia", "Formación de Claude para una asesoría: teoría, talleres por áreas y proyectos propios."],
           ["erf-assegurances", "Web para una correduría de Escaldes-Engordany con más de 20 años de experiencia."],
           ["beta-assegurances", "Web con presupuesto en línea para particulares y empresas."],
         ],

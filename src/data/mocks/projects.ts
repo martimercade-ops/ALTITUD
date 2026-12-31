@@ -757,11 +757,69 @@ const llista: Project[] = [
     links: [web("https://relaxiandorra.com/")],
     image: `${P}/relaxia.jpg`,
   },
+  {
+    slug: "advantia",
+    lloc: "Andorra la Vella",
+    any: "2026",
+    color: "#d9006c",
+    paleta: ["#f4efe6", "#f2b8d3", "#d97757", "#d9006c", "#1f1e1b"],
+    name: "Advantia Assessors",
+    sector: "Assessoria",
+    summary: "Formació pràctica i teòrica de Claude.",
+    about: "Assessoria d'Andorra la Vella especialitzada en fiscalitat, comptabilitat, laboral i creació d'empreses.",
+    repte: "Una assessoria treballa amb normes que canvien i amb dades molt delicades. L'equip volia guanyar temps amb la IA, però fent-la servir bé i sense posar en risc la informació dels clients.",
+    enfoc: "Vam començar per la teoria i la protecció de dades, vam continuar amb tallers petits per àrees i vam acabar amb l'equip presentant els seus propis projectes.",
+    seo: {
+      titol: "Formació de Claude a Advantia Assessors, Andorra: cas d'èxit | Altitud Digital",
+      descripcio: "Com vam formar l'equip d'Advantia, assessoria d'Andorra la Vella, en l'ús de Claude: teoria, protecció de dades, tallers per àrees i projectes propis.",
+    },
+    visita: [
+      "Vols fer el mateix amb el teu equip? Mira com són les nostres ",
+      { text: "formacions d'IA a Andorra", url: "https://altitudigital.com/serveis/formacions-ia" },
+      ".",
+    ],
+    services: ["Formació d'IA"],
+    capitols: {
+      "Formació d'IA": "Una primera sessió en línia amb tot l'equip, tallers presencials en grups petits i una jornada final tots junts. L'objectiu: millorar els seus processos i crear automatitzacions per al dia a dia. Ara, gairebé tot l'equip fa servir Claude cada dia.",
+    },
+    destacats: [
+      {
+        etiqueta: "Teoria",
+        titol: "Entendre-ho abans de fer-ho servir",
+        text: "Què és la IA, com funciona i què pot fer per la seva feina. I una part clau en una assessoria: com protegir la informació dels clients i evitar-ne un mal ús.",
+        imatge: `${P}/advantia-teoria.webp`,
+        alt: "Formadora explicant Claude amb un portàtil a la mà a l'equip d'Advantia",
+        punts: ["Conceptes clars", "Protecció de dades"],
+        foto: true,
+      },
+      {
+        etiqueta: "Pràctica",
+        titol: "Tallers petits, per àrees",
+        text: "Fiscal i comptable, laboral i legal. Cada grup amb el seu ordinador i els seus casos: provar, preguntar i tornar-ho a provar.",
+        imatge: `${P}/advantia-practica.webp`,
+        alt: "Taller en grup petit amb l'equip d'Advantia treballant amb portàtils al voltant d'una taula",
+        punts: ["Fiscal i comptable", "Laboral", "Legal"],
+        foto: true,
+      },
+      {
+        etiqueta: "Projectes",
+        titol: "I al final, els protagonistes van ser ells",
+        text: "L'últim dia, cadascú va presentar el seu projecte davant de tothom. Idees seves, pensades per a la seva feina.",
+        imatge: `${P}/advantia-projectes.webp`,
+        alt: "Dues persones de l'equip d'Advantia presentant el seu projecte amb un portàtil",
+        punts: ["Projectes propis", "Automatitzacions"],
+        foto: true,
+      },
+    ],
+    links: [web("https://www.advantia.ad/")],
+    image: `${P}/advantia.jpg`,
+    foto: true,
+  },
 ];
 
 /** Projectes per ordre alfabètic */
 /** Projectes que van primer (en aquest ordre); la resta, per ordre alfabètic */
-const PRIMERS = ["federacio-andorrana-d-esqui", "relaxia"];
+const PRIMERS = ["federacio-andorrana-d-esqui", "relaxia", "advantia"];
 
 export const projects: Project[] = [...llista].sort((a, b) => {
   const pa = PRIMERS.indexOf(a.slug), pb = PRIMERS.indexOf(b.slug);
