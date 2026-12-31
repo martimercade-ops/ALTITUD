@@ -21,7 +21,7 @@ export const reels: Reel[] = [
   { slug: "ciutadans-compromesos", client: "Ciutadans Compromesos", sector: "Partit polític", video: `${R}/ciutadans-compromesos.mp4`, poster: `${R}/ciutadans-compromesos.webp`, logo: "ciutadans-compromesos-cc" },
   { slug: "pedro-martinez", client: "Pedro Martínez", sector: "Tennista", video: `${R}/pedro-martinez.mp4`, poster: `${R}/pedro-martinez.webp` },
   { slug: "el-rato", client: "El Rato Barre House", sector: "Fitness i benestar", video: `${R}/el-rato.mp4`, poster: `${R}/el-rato.webp`, logo: "el-rato" },
-  { slug: "advantia", client: "Advantia Assessors", sector: "Formació de Claude", video: `${R}/advantia.mp4`, poster: `${R}/advantia.webp`, logo: "advantia" },
+  { slug: "advantia", client: "Advantia Assessors", sector: "Formació de Claude", video: `${R}/advantia.mp4`, poster: `${R}/advantia-formadora.webp`, logo: "advantia" },
   { slug: "galaxy-andorra", client: "Galaxy Andorra", sector: "Càmeres i tecnologia", video: `${R}/galaxy-andorra.mp4`, poster: `${R}/galaxy-andorra.webp`, logo: "galaxy-andorra-g", ia: true },
   { slug: "la-llotja", client: "La Llotja", sector: "Restaurant i peixateria", video: `${R}/la-llotja.mp4`, poster: `${R}/la-llotja.webp`, logo: "restaurante-la-llotja" },
   { slug: "ice-car-center", client: "Ice Car Center", sector: "Estudi de detailing", video: `${R}/ice-car-center.mp4`, poster: `${R}/ice-car-center.webp`, logo: "ice-car-center" },

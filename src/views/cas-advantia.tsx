@@ -35,7 +35,7 @@ const Video = () => {
       <video
         ref={ref}
         src="/assets/altitud/reels/advantia.mp4"
-        poster="/assets/altitud/reels/advantia.webp"
+        poster="/assets/altitud/reels/advantia-formadora.webp"
         aria-label={t("Equip d'Advantia durant la formació de Claude")}
         controls={vist}
         playsInline
