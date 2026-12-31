@@ -17,11 +17,11 @@ import { articleEsHref, articlesEs } from "@/data/blog-es";
 
 
 /** Converteix [text](/ruta) en enllaços interns (sobre fons fosc) */
-const ambEnllacos = (text: string) =>
+const ambEnllacos = (text: string, clar = false) =>
   text.split(/(\[[^\]]+\]\([^)]+\))/g).map((tros, i) => {
     const m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(tros);
     return m ? (
-      <Link key={i} href={m[2]} className="font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+      <Link key={i} href={m[2]} className={clar ? "font-medium text-[#2f5bff] underline decoration-[#2f5bff]/30 underline-offset-4 hover:decoration-[#2f5bff]" : "font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"}>
         {m[1]}
       </Link>
     ) : (
@@ -130,6 +130,33 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
             </div>
           </div>
         </section>
+
+        {/* Guia per a qui està comparant */}
+        {lang === "es" && lEs.guia && (
+          <section aria-labelledby="guia-title" className="mx-auto grid max-w-6xl gap-12 px-6 pt-24 md:px-10 md:pt-32 lg:grid-cols-[22rem_1fr] lg:gap-20">
+            <h2 id="guia-title" className="self-start text-[2rem] font-light leading-[1.08] tracking-tight md:text-[2.5rem] lg:sticky lg:top-32">{lEs.guia.title}</h2>
+            <div className="divide-y divide-black/10 border-y border-black/10">
+              {lEs.guia.seccions.map((x) => (
+                <div key={x.h2} className="py-8">
+                  <h3 className="text-xl font-normal tracking-tight">{x.h2}</h3>
+                  {x.p.map((p) => (
+                    <p key={p.slice(0, 32)} className="mt-3 max-w-2xl leading-relaxed text-black/65">{ambEnllacos(p, true)}</p>
+                  ))}
+                  {x.li && (
+                    <ul className="mt-4 space-y-2">
+                      {x.li.map((li) => (
+                        <li key={li} className="flex gap-3 leading-relaxed text-black/65">
+                          <span aria-hidden="true" className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-[#2f5bff]" />
+                          <span>{li}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {guies.length > 0 && (
           <section aria-label="Guías relacionadas" className="mx-auto max-w-6xl px-6 pt-20 md:px-10">

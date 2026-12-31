@@ -36,7 +36,17 @@ export const articlesCa: ArticleCa[] = [
         h2: "Què fa que una agència sigui la millor a Andorra",
         p: [
           "Andorra no és Barcelona ni Tolosa. Els clients busquen en tres o quatre idiomes, la temporada mana i la confiança es guanya cara a cara. Per això una bona agència d'aquí ha de conèixer el país, tenir l'equip a prop i demostrar resultats amb clients que puguis visitar.",
-          "Si estàs comparant opcions, t'expliquem què mirar a la guia [com triar una agència de màrqueting digital a Andorra](/blog/com-triar-agencia-marketing-digital-andorra).",
+        ],
+      },
+      {
+        h2: "Què mirar abans de triar una agència",
+        p: ["Si estàs comparant opcions, això és el que miraríem nosaltres:"],
+        li: [
+          "Feina real feta a Andorra: webs, comptes de xarxes i campanyes de clients que puguis visitar.",
+          "Qui farà la feina: qui escriurà, qui gravarà i qui portarà els anuncis.",
+          "Els idiomes dels teus clients: català, castellà, francès i, segons el sector, anglès.",
+          "Informes amb contactes, posicions a Google i cost per client, no només likes.",
+          "Un contracte clar: els comptes de Google, Meta i el domini han de ser sempre teus.",
         ],
       },
       {
@@ -85,6 +95,7 @@ export const articlesCa: ArticleCa[] = [
       { q: "Quant costa una agència de màrqueting a Andorra?", a: "Depèn del que necessitis: una web, gestió de xarxes, SEO o un pla complet. T'ho pressupostem sense compromís després d'una primera reunió, i oferim finançament propi sense interessos fins a un any." },
       { q: "Treballeu amb empreses de totes les parròquies?", a: "Sí. Tenim clients a Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, la Massana, Ordino i Sant Julià de Lòria, i també a Espanya, França i Llatinoamèrica." },
       { q: "Ens podeu ajudar amb els ajuts PDE?", a: "Sí. T'orientem sobre el Pla de Digitalització d'Empreses del Govern d'Andorra perquè no perdis la subvenció." },
+      { q: "És millor una agència o un freelance?", a: "Un freelance pot anar bé per a una sola tasca. Si necessites web, xarxes, vídeo i anuncis alhora, una agència et dona un equip coordinat amb un sol interlocutor." },
     ],
   },
   {
@@ -738,70 +749,6 @@ export const articlesCa: ArticleCa[] = [
       },
     ],
     crida: { href: "/serveis/formacions-ia", label: "Veure les formacions d'IA" },
-  },
-  {
-    slug: "com-triar-agencia-marketing-digital-andorra",
-    title: "Què has de preguntar abans de contractar una agència: guia pràctica | Altitud Digital",
-    description:
-      "Què has de mirar abans de contractar una agència de màrqueting digital a Andorra: resultats, equip, idiomes, preus, contractes i preguntes clau per no equivocar-te.",
-    h1: "Què has de preguntar abans de contractar una agència: guia pràctica",
-    date: "2026-11-26",
-    minuts: 6,
-    categoria: "Agència",
-    intro:
-      "Hi ha moltes agències i freelances que ofereixen màrqueting a Andorra. Aquesta és la llista del que miraríem nosaltres si haguéssim de contractar-ne una. I si vols saber per què més de 100 empreses ens han triat, t'ho expliquem a [la millor agència de màrqueting d'Andorra](/millor-agencia-marqueting-andorra).",
-    seccions: [
-      {
-        h2: "1. Que ensenyi feina real a Andorra",
-        p: [
-          "Demana webs, comptes de xarxes i campanyes de clients que puguis visitar. Si una agència no pot ensenyar res fet aquí, no coneix el mercat: els horaris, els idiomes, la temporada d'hivern o com compra el client andorrà.",
-        ],
-      },
-      {
-        h2: "2. Que sàpiga qui farà la feina",
-        p: [
-          "Pregunta qui escriurà, qui gravarà i qui portarà els anuncis. Hi ha agències que ho subcontracten tot fora. Un equip a prop vol dir reunions en persona, rapidesa i algú que coneix el teu negoci.",
-        ],
-      },
-      {
-        h2: "3. Que treballi en diversos idiomes",
-        p: [
-          "A Andorra el client busca en català, castellà, francès i, segons el sector, en anglès. Una estratègia en un sol idioma deixa diners sobre la taula.",
-        ],
-      },
-      {
-        h2: "4. Que parli de resultats, no de likes",
-        p: ["Els informes han de dir coses que importen al teu negoci:"],
-        li: [
-          "Quants contactes, trucades o reserves has rebut.",
-          "En quina posició surts a Google per a les cerques importants.",
-          "Quant et costa cada client que arriba amb publicitat.",
-        ],
-      },
-      {
-        h2: "5. Que el contracte sigui clar",
-        p: [
-          "Mira la permanència, de qui són els comptes i la web, i què passa si ho deixes. Els comptes de Google, Meta i el domini han de ser sempre teus.",
-        ],
-      },
-      {
-        h2: "6. Que t'ajudi amb els ajuts",
-        p: [
-          "Si vas a fer web, botiga online, SEO o IA, pregunta si és proveïdor del Programa de Digitalització d'Empreses. Et pot cobrir entre el 30% i el 50% del cost: ho expliquem a la nostra [pàgina dels ajuts PDE](/ajuts-pde).",
-        ],
-      },
-      {
-        h2: "Per què Altitud Digital",
-        p: [
-          "Som un equip jove d'Andorra la Vella que ha treballat per a més de cent empreses de totes les parròquies. Fem web, xarxes, SEO, publicitat, vídeo i IA amb el mateix equip, i ens trobaràs a l'oficina del carrer Ciutat de Valls. Pots veure la nostra feina a [projectes](/projectes).",
-        ],
-      },
-    ],
-    crida: { href: "/parlem", label: "Parlem del teu projecte" },
-    faqs: [
-      { q: "Quant costa una agència de màrqueting a Andorra?", a: "Depèn dels serveis. Una gestió de xarxes sol anar de pocs centenars a més de mil euros al mes, i una web es pressuposta per projecte. Demana sempre un pressupost tancat." },
-      { q: "És millor una agència o un freelance?", a: "Un freelance pot anar bé per a una sola tasca. Si necessites web, xarxes, vídeo i anuncis alhora, una agència et dona un equip coordinat amb un sol interlocutor." },
-    ],
   },
   {
     slug: "posicionament-seo-andorra",

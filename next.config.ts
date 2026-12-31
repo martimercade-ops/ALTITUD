@@ -54,6 +54,11 @@ const nextConfig: NextConfig = {
   /** URL de l'antic web (en castellà): van a la pàgina equivalent en castellà perquè no es perdi el posicionament */
   async redirects() {
     return [
+      // Articles que competien amb la pàgina del servei: ara tot és en una sola pàgina
+      { source: "/es/blog/mejor-seo-andorra", destination: "/es/agencia-seo-andorra", permanent: true },
+      { source: "/es/blog/agencia-redes-sociales-andorra", destination: "/es/redes-sociales-andorra", permanent: true },
+      { source: "/es/blog/agencia-marketing-andorra-como-elegir", destination: "/es/mejor-agencia-marketing-andorra", permanent: true },
+      { source: "/blog/com-triar-agencia-marketing-digital-andorra", destination: "/millor-agencia-marqueting-andorra", permanent: true },
       { source: "/contacto", destination: "/es/contacto", permanent: true },
       { source: "/contacte", destination: "/parlem", permanent: true },
       { source: "/quienes-somos", destination: "/es/equipo", permanent: true },

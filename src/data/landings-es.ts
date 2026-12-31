@@ -25,6 +25,8 @@ export interface LandingEs {
   incluye: { title: string; text: string }[];
   /** Bloc de text llarg: per què nosaltres / com ho fem */
   porQue: { title: string; paragraphs: string[] };
+  /** Guia per a qui està comparant (text que abans eren articles del blog) */
+  guia?: { title: string; seccions: { h2: string; p: string[]; li?: string[] }[] };
   /** Projectes a mostrar (slugs de projects.ts) */
   projectes: string[];
   faqs: { q: string; a: string }[];
@@ -62,6 +64,16 @@ export const landingsEs: LandingEs[] = [
         "Han confiado en nosotros la Federació Andorrana d'Esquí, Maisons du Monde, Via Moda, Olympus Race, Balanzen, Brainworks o Global House, además de decenas de negocios locales. No te prometemos viralidad ni el primer puesto de Google en una semana: te prometemos trabajo bien hecho, constancia y resultados que puedes medir.",
       ],
     },
+    guia: {
+      title: "Qué mirar antes de elegir una agencia de marketing en Andorra",
+      seccions: [
+        { h2: "Trabajo real hecho en Andorra", p: ["Pide webs, cuentas de redes y campañas de clientes que puedas visitar. Una agencia que no tiene nada hecho aquí no conoce el mercado: los idiomas, la temporada de invierno, el cliente francés o cómo compra el residente."] },
+        { h2: "Quién hará el trabajo", p: ["Pregunta quién escribirá, quién grabará y quién llevará los anuncios. Un equipo cerca significa reuniones en persona, rapidez y alguien que entiende tu negocio."] },
+        { h2: "Resultados, no likes", p: ["Un buen informe mensual te dice cosas que importan a tu negocio:"], li: ["Cuántos contactos, llamadas o reservas has recibido.", "En qué posición sales en Google para las búsquedas que importan.", "Cuánto te cuesta cada cliente que llega con publicidad."] },
+        { h2: "Un contrato claro", p: ["Revisa la permanencia, de quién son las cuentas y la web, y qué pasa si lo dejas. Las cuentas de Google, Meta y el dominio deben estar siempre a tu nombre."] },
+        { h2: "Que te oriente con las ayudas", p: ["Si vas a hacer web, tienda online, SEO o IA, pregunta por el Programa de Digitalització d'Empreses: puede cubrir entre el 30% y el 50% del coste. Lo explicamos en nuestra [guía de ayudas PDE](/es/ayudas-pde-andorra)."] },
+      ],
+    },
     projectes: ["global-house", "federacio-andorrana-d-esqui", "espai-dor"],
     faqs: [
       { q: "¿Cuál es la mejor agencia de marketing de Andorra?", a: "La que conoce el país, puede hacerlo todo bajo un mismo techo y te demuestra resultados con clientes reales. Altitud Digital acompaña a más de 100 empresas de todas las parroquias, tiene un 4,9★ en Google y trabaja web, SEO, redes, publicidad, vídeo e IA con un equipo de Andorra." },
@@ -69,6 +81,7 @@ export const landingsEs: LandingEs[] = [
       { q: "¿Cuánto cuesta una agencia de marketing en Andorra?", a: "Depende de lo que necesites: una web, gestión de redes, SEO o un plan completo. Te lo presupuestamos sin compromiso tras una primera reunión, y ofrecemos financiación propia sin intereses hasta un año." },
       { q: "¿Trabajáis con empresas de todas las parroquias?", a: "Sí. Tenemos clientes en Andorra la Vella, Escaldes-Engordany, Encamp, Canillo, La Massana, Ordino y Sant Julià de Lòria, y también en España, Francia y Latinoamérica." },
       { q: "¿Me ayudáis con las ayudas PDE?", a: "Sí. Te orientamos sobre el Pla de Digitalització d'Empreses del Govern d'Andorra para que no pierdas la subvención." },
+      { q: "¿Es mejor una agencia o un freelance?", a: "Un freelance puede ir bien para una sola tarea. Si necesitas web, redes, vídeo y anuncios a la vez, una agencia te da un equipo coordinado con un solo interlocutor." },
     ],
   },
   {
@@ -103,6 +116,15 @@ export const landingsEs: LandingEs[] = [
         "Usamos Search Console, Semrush y Google Analytics, y te damos acceso a todo. Los datos son tuyos.",
       ],
     },
+    guia: {
+      title: "SEO en Andorra: qué funciona y cómo elegir agencia",
+      seccions: [
+        { h2: "Qué hace diferente el SEO en Andorra", p: ["Andorra es un mercado pequeño y multilingüe: la misma persona busca en catalán, castellano o francés, y los turistas en inglés. Hay menos competencia que en Barcelona, pero también menos búsquedas, así que cada posición cuenta. El mejor SEO en Andorra trabaja los idiomas que usa tu cliente y el SEO local de cada parroquia."] },
+        { h2: "Lo que debe incluir un buen posicionamiento SEO", p: ["Sin estas bases, no hay posicionamiento estable:"], li: ["Auditoría técnica: velocidad, indexación, errores y datos estructurados.", "Palabras clave reales de Andorra, en varios idiomas.", "Páginas de servicio y artículos útiles escritos por personas.", "Ficha de Google Business optimizada para salir en Google Maps.", "Informes mensuales con Search Console, con acceso a tus datos."] },
+        { h2: "Qué preguntar antes de contratar una agencia SEO", p: ["Pide siempre:"], li: ["Ejemplos de webs de Andorra que haya posicionado.", "Qué hará el primer mes y qué resultados esperar a los 3 y 6 meses.", "Si tendrás acceso a Search Console y Analytics.", "Si el contrato te ata o puedes salir cuando quieras."] },
+        { h2: "¿Quieres empezar por tu cuenta?", p: ["Lee nuestra [guía de posicionamiento SEO en Andorra](/es/blog/posicionamiento-seo-andorra). Si necesitas clientes ya, puedes combinarlo con [campañas de Google Ads y Meta Ads](/es/publicidad-online-andorra), y mira si te corresponden las [ayudas PDE](/es/ayudas-pde-andorra)."] },
+      ],
+    },
     projectes: ["espai-dor", "auro-jardiners", "henkan"],
     faqs: [
       { q: "¿Cuál es la mejor agencia SEO en Andorra?", a: "La que te enseña resultados reales en Andorra y te da acceso a tus datos. Nosotros posicionamos webs de clientes del país en Google y en las respuestas con IA, en varios idiomas, y te lo explicamos cada mes con Search Console. Te invitamos a comprobarlo con una auditoría gratuita." },
@@ -112,6 +134,7 @@ export const landingsEs: LandingEs[] = [
       { q: "¿Qué es el posicionamiento GEO o en IA?", a: "Cada vez más gente pregunta a ChatGPT o ve la respuesta con IA de Google antes que los enlaces. El GEO consiste en que tu negocio aparezca citado en esas respuestas: contenido claro, datos estructurados y buena reputación en la web." },
       { q: "¿Hacéis SEO local en Andorra la Vella, Escaldes y el resto de parroquias?", a: "Sí. Trabajamos la ficha de Google Business y las páginas de tu web para que salgas en Google Maps cuando buscan tu servicio cerca, en cualquier parroquia." },
       { q: "¿Necesito cambiar de web para hacer SEO?", a: "No siempre. Primero auditamos la que tienes; si la base es buena, la optimizamos. Si te frena, te lo diremos con datos." },
+      { q: "¿Cuánto cuesta el SEO en Andorra?", a: "Depende del punto de partida y de la competencia. Lo presupuestamos tras la auditoría, y puede entrar en las ayudas PDE." },
     ],
   },
   {
@@ -223,6 +246,15 @@ export const landingsEs: LandingEs[] = [
         "Somos un equipo joven, nacido con el algoritmo de las redes, y combinamos la creatividad con la inteligencia artificial para ir un paso por delante en tendencias, formatos y resultados. Y hablas siempre con quien hace el trabajo.",
       ],
     },
+    guia: {
+      title: "Cómo elegir una agencia de redes sociales en Andorra",
+      seccions: [
+        { h2: "Estrategia antes que publicaciones", p: ["Publicar por publicar no sirve. Una buena agencia empieza analizando tu negocio, tu cliente y tu competencia en Andorra, y define qué vas a contar, a quién y con qué objetivo. Pide ver un calendario de contenidos antes de empezar."] },
+        { h2: "Contenido grabado en tu negocio", p: ["El contenido que mejor funciona es el real: tu equipo, tu local, tu producto. Pregunta si la agencia viene a grabar, cuántas sesiones al mes incluye y quién edita los vídeos."] },
+        { h2: "Community management de verdad", p: ["Responder comentarios y mensajes rápido y con el tono de tu marca genera confianza y ventas. Pregunta quién lo hace, en qué horario y cómo te avisan cuando un mensaje necesita tu respuesta."] },
+        { h2: "Informes que se entiendan", p: ["Cada mes deberías recibir un resumen claro: alcance, interacciones, mensajes y contactos, y qué se va a cambiar para mejorar. Si solo te hablan de «likes», pregunta cómo se traduce eso en clientes."] },
+      ],
+    },
     projectes: ["la-rostisseria", "brainworks-center", "auro-jardiners"],
     faqs: [
       { q: "¿Cuánto cuesta una agencia de redes sociales en Andorra?", a: "Depende del número de reels y publicaciones al mes y de si incluye publicidad. Trabajamos con packs mensuales claros, con opciones para negocios pequeños y para empresas que quieren más volumen. Te preparamos un presupuesto sin compromiso." },
@@ -233,6 +265,8 @@ export const landingsEs: LandingEs[] = [
       { q: "¿Gestionáis también la publicidad en Instagram?", a: "Sí, creamos y optimizamos campañas de Meta Ads. La inversión en anuncios la pagas directamente a Meta." },
       { q: "¿En qué idioma publicáis?", a: "En el que hable tu cliente: catalán, castellano, francés o una combinación." },
       { q: "¿Hay permanencia?", a: "Recomendamos un mínimo de tres meses, porque las redes necesitan constancia para dar resultados. Te explicamos las condiciones antes de empezar." },
+      { q: "¿Cuánto tiempo tardan las redes en dar resultados?", a: "Los primeros cambios suelen verse en pocas semanas, pero los resultados estables llegan con varios meses de publicación constante y, si hace falta, publicidad." },
+      { q: "¿Instagram o TikTok?", a: "Instagram sigue siendo la red principal para la mayoría de negocios de Andorra. TikTok funciona muy bien para llegar a público joven y turistas; muchas veces se reutiliza el mismo vídeo en las dos." },
     ],
   },
   {
