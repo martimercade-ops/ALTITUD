@@ -244,10 +244,10 @@ export const articlesEs: ArticleEs[] = [
   },
   {
     slug: "agencia-marketing-andorra-como-elegir",
-    title: "Agencia de marketing en Andorra: cómo elegir la mejor (guía 2026) | Altitud Digital",
+    title: "Qué preguntar antes de contratar una agencia: 7 puntos clave | Altitud Digital",
     description:
       "Qué mirar antes de contratar una agencia de marketing en Andorra: trabajo real en el país, equipo, idiomas, resultados, contratos, precios y ayudas PDE. Con preguntas clave.",
-    h1: "Agencia de marketing en Andorra: cómo elegir la mejor para tu empresa",
+    h1: "Qué preguntar antes de contratar una agencia: 7 puntos clave",
     date: "2026-11-27",
     minutos: 6,
     categoria: "Agencia",

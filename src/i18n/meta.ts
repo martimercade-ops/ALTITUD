@@ -27,7 +27,7 @@ export const META: Record<"/" | "/serveis" | "/equip" | "/parlem", M> = {
     en: { title: "Digital marketing, web and AI services in Andorra | Altitud Digital", description: "Consulting, websites, SEO, social media, video, branding, AI, chatbots and training: everything Altitud Digital does to grow your business in Andorra." },
   },
   "/equip": {
-    es: { title: "Quiénes somos: agencia de marketing en Andorra la Vella | Altitud Digital", description: "Conoce al equipo de Altitud Digital: un equipo creativo y comprometido que hace crecer tu negocio desde Andorra. Ven a tomar un café a nuestra oficina de Andorra la Vella." },
+    es: { title: "Quiénes somos: el equipo de Altitud Digital en Andorra la Vella", description: "Conoce al equipo de Altitud Digital: un equipo creativo y comprometido que hace crecer tu negocio desde Andorra. Ven a tomar un café a nuestra oficina de Andorra la Vella." },
     fr: { title: "Qui sommes-nous : agence de marketing à Andorre-la-Vieille | Altitud Digital", description: "Découvrez l'équipe d'Altitud Digital : une équipe créative et engagée qui fait grandir votre entreprise depuis l'Andorre. Passez prendre un café à notre bureau." },
     en: { title: "About us: marketing agency in Andorra la Vella | Altitud Digital", description: "Meet the Altitud Digital team: a creative, committed team growing businesses from Andorra. Come and have a coffee at our office in Andorra la Vella." },
   },

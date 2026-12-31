@@ -741,10 +741,10 @@ export const articlesCa: ArticleCa[] = [
   },
   {
     slug: "com-triar-agencia-marketing-digital-andorra",
-    title: "Com triar una agència de màrqueting digital a Andorra (guia 2026) | Altitud Digital",
+    title: "Què has de preguntar abans de contractar una agència: guia pràctica | Altitud Digital",
     description:
       "Què has de mirar abans de contractar una agència de màrqueting digital a Andorra: resultats, equip, idiomes, preus, contractes i preguntes clau per no equivocar-te.",
-    h1: "Com triar una agència de màrqueting digital a Andorra",
+    h1: "Què has de preguntar abans de contractar una agència: guia pràctica",
     date: "2026-11-26",
     minuts: 6,
     categoria: "Agència",

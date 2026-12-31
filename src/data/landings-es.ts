@@ -122,7 +122,7 @@ export const landingsEs: LandingEs[] = [
     description:
       "Diseño de páginas web y tiendas online en Andorra: rápidas, bonitas y pensadas para vender. WordPress, Shopify, WooCommerce o a medida, con SEO incluido.",
     eyebrow: "Diseño web · Tiendas online",
-    h1: "Diseño y desarrollo web en Andorra.",
+    h1: "Diseño web en Andorra: páginas web que venden.",
     intro:
       "Diseñamos y programamos webs y tiendas online para empresas de Andorra: rápidas, fáciles de actualizar y pensadas para que la visita acabe en una llamada, una reserva o una venta. Trabajamos con WordPress, WooCommerce, Shopify, PrestaShop o desarrollo a medida.",
     image: `${A}/serveis/foto-web-ecommerce.jpg`,
@@ -424,7 +424,7 @@ export const landingsEs: LandingEs[] = [
     slug: "inteligencia-artificial-empresas-andorra",
     ca: "/serveis/ia-automatitzacions",
     nom: "IA y automatizaciones",
-    title: "Agencia de inteligencia artificial en Andorra: IA y automatizaciones para empresas | Altitud Digital",
+    title: "Inteligencia artificial para empresas en Andorra: automatizaciones con IA | Altitud Digital",
     description:
       "Implantamos inteligencia artificial en empresas de Andorra: automatizaciones, chatbots, stock con IA, vídeo con IA y formaciones. Casos reales y ayuda PDE del 50%.",
     eyebrow: "Inteligencia artificial",

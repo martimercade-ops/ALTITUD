@@ -106,3 +106,11 @@ test("limita las páginas por minuto y por IP", () => {
   assert.equal(respuesta.headers.get("cache-control"), "no-store");
   assert.equal(estado(filtrarPeticion(peticion("/", cabeceras))), 200);
 });
+
+test("no frena a Google aunque rastree muchas páginas seguidas", () => {
+  const ip = ipNueva();
+  const ua = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  for (let i = 0; i < 300; i++) {
+    assert.equal(estado(filtrarPeticion(peticion("/", { "user-agent": ua }, ip))), 200, `petición ${i + 1}`);
+  }
+});

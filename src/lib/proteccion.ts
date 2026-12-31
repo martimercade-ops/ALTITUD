@@ -98,11 +98,13 @@ const IP_INTERNA = /^(?:10\.|127\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.|::1$)/
 const VENTANA_MS = 60_000;
 const MAX_PAGINAS = 60;
 const MAX_RECURSOS = 600;
+/** Google, Bing i els assistents d'IA rastregen moltes pàgines de cop: amb un 429 frenen la indexació */
+const MAX_CONFIANZA = 3_000;
 
 type Cuenta = { desde: number; paginas: number; recursos: number };
 const cuentas = new Map<string, Cuenta>();
 
-const superaElLimite = (ip: string, esRecurso: boolean) => {
+const superaElLimite = (ip: string, esRecurso: boolean, deConfianza: boolean) => {
   const ahora = Date.now();
   let cuenta = cuentas.get(ip);
   if (!cuenta || ahora - cuenta.desde > VENTANA_MS) {
@@ -111,8 +113,8 @@ const superaElLimite = (ip: string, esRecurso: boolean) => {
     cuentas.set(ip, cuenta);
   }
   return esRecurso
-    ? ++cuenta.recursos > MAX_RECURSOS
-    : ++cuenta.paginas > MAX_PAGINAS;
+    ? ++cuenta.recursos > (deConfianza ? MAX_CONFIANZA : MAX_RECURSOS)
+    : ++cuenta.paginas > (deConfianza ? MAX_CONFIANZA : MAX_PAGINAS);
 };
 
 const recursoPedidoDesdeElSitio = ({ headers }: NextRequest) => {
@@ -165,5 +167,5 @@ export const filtrarPeticion = (request: NextRequest) => {
 
   const destino = headers.get("sec-fetch-dest");
   const cuentaComoRecurso = esRecurso || (!!destino && destino !== "document");
-  return superaElLimite(ip, cuentaComoRecurso) ? rechazar(429) : null;
+  return superaElLimite(ip, cuentaComoRecurso, deConfianza) ? rechazar(429) : null;
 };

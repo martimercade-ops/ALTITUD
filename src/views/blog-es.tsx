@@ -1,3 +1,4 @@
+import { articlesRelacionats } from "@/utils/articles-relacionats";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { SiteNav } from "@/views/site-nav";
@@ -123,7 +124,7 @@ export const ArticleEsView = ({ a }: { a: ArticleEs }) => {
         }]
       : []),
   ];
-  const altres = articlesEs.filter((x) => x.slug !== a.slug).slice(0, 3);
+  const altres = articlesRelacionats(articlesEs, a);
   return (
     <Marc>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />

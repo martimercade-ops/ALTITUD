@@ -8,8 +8,9 @@ import { Reveal } from "@/components/common/reveal";
 import { footerContent } from "@/data/mocks/contact";
 import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { projectHref, projects } from "@/data/mocks/projects";
-import { SERVICE_GROUP_LABEL, serviceHref, services, type Service } from "@/data/mocks/services";
+import { serviceHref, services, type Service } from "@/data/mocks/services";
 
+import { Molles } from "@/views/molles";
 import { CasAdvantia } from "@/views/cas-advantia";
 import { MaquetaPagina } from "@/views/maqueta/pagina";
 import { ServiceCompare, ServiceFaqs, ServicePlans } from "@/views/service-plans";
@@ -21,12 +22,14 @@ export interface ServiceViewProps {
   service: Service;
 }
 
+const A_ANDORRA = { ca: "a Andorra", es: "en Andorra", fr: "en Andorre", en: "in Andorra" } as const;
+
 const pad = (n: number) => String(n).padStart(2, "0");
 
 export const ServiceView = ({ service }: ServiceViewProps) => (service.slug === "maqueta-3d-interactiva" ? <MaquetaPagina service={service} /> : <ServeiGeneral service={service} />);
 
 const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
-  const { t, T, h } = getI18n();
+  const { t, T, h, lang } = getI18n();
   const service = T(serviceCa);
   const related = serviceCa.projectTags
     ? projects.filter((p) => p.services.some((s) => serviceCa.projectTags!.includes(s))).slice(0, 3)
@@ -46,15 +49,16 @@ const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
           <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(60%_80%_at_85%_10%,rgb(43_114_226/0.35),transparent_70%)]" />
           <div aria-hidden="true" className="logo-vidre logo-vidre--dreta opacity-40" />
           <div className="relative z-10 mx-auto max-w-6xl">
-            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.35em] text-white/70">
-              <span className="h-1.5 w-1.5 rounded-full bg-accent-lime" />
-              {t(SERVICE_GROUP_LABEL[service.group])} · {service.name}
-            </p>
-            <h1
-              id="service-title"
-              className="mt-6 max-w-[18ch] text-[2.5rem] font-light leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.5rem]"
-            >
-              {service.headline}
+            <Molles nom={service.name} url={h(serviceHref(serviceCa.slug))} />
+            {/* El nom del servei i el lloc formen part del títol: és el que busca la gent a Google */}
+            <h1 id="service-title">
+              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.35em] text-white/70">
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent-lime" />
+                {service.name} {A_ANDORRA[lang]}
+              </span>{" "}
+              <span className="mt-6 block max-w-[18ch] text-[2.5rem] font-light leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.5rem]">
+                {service.headline}
+              </span>
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-white/80">{service.intro}</p>
             <div className="mt-10 flex flex-wrap items-center gap-4">

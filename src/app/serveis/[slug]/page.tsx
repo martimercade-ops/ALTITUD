@@ -20,7 +20,7 @@ const TITOLS: Record<string, string> = {
   audiovisual: "Producció audiovisual a Andorra: vídeo, pòdcast, YouTube i TikTok | Altitud Digital",
   ciberseguretat: "Ciberseguretat a Andorra: protegim el teu WordPress, la web i els teus sistemes | Altitud Digital",
   "crm-erp-a-mida": "CRM i ERP a mida a Andorra: programari de gestió per a empreses | Altitud Digital",
-  "ia-automatitzacions": "Agència d'intel·ligència artificial a Andorra: IA i automatitzacions | Altitud Digital",
+  "ia-automatitzacions": "Automatitzacions amb IA a Andorra: menys feina repetitiva per a la teva empresa | Altitud Digital",
   "xarxes-socials": "Agència de xarxes socials a Andorra: Instagram, TikTok i reels | Altitud Digital",
   "branding": "Branding, logotips i disseny gràfic a Andorra | Altitud Digital",
   "consultoria": "Consultoria de màrqueting digital a Andorra | Altitud Digital",

@@ -7,6 +7,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { services } from "@/data/mocks/services";
 import { ServiceCompare, ServicePlans } from "@/views/service-plans";
+import { Molles } from "@/views/molles";
 import { CasAdvantia } from "@/views/cas-advantia";
 import { FormEs } from "@/views/form-es";
 import { projectHref, projects } from "@/data/mocks/projects";
@@ -61,6 +62,7 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
           <div aria-hidden="true" className="logo-vidre logo-vidre--dreta opacity-40" />
           <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1fr_26rem]">
             <div>
+              {lang === "es" && lEs.servei && <Molles nom={lEs.nom} url={landingEsHref(lEs.slug)} />}
               <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.35em] text-white/70">
                 <span className="h-1.5 w-1.5 rounded-full bg-accent-lime" />
                 {l.eyebrow}
