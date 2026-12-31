@@ -20,6 +20,7 @@ import { homeContent, preloaderContent, type HomeContent } from "@/data/mocks/ho
 import { Preloader } from "@/components/common/preloader";
 import { RobotProvider, RobotView } from "@/components/common/robot-view";
 import { getI18n } from "@/i18n/server";
+import { VideoCinema } from "@/views/video-cinema";
 import { HomeReferent } from "@/views/home-referent";
 
 export interface HomeViewProps {
@@ -46,6 +47,7 @@ export const HomeView = ({ content = homeContent, robot = false }: HomeViewProps
       <CtaFranja titol="No saps per on començar?" text="Explica'ns què necessites en 1 minut. Et responem en menys de 24 h, sense compromís." />
       <Eines />
       <Diferencial />
+      <VideoCinema fons="bg-white" />
       <Works content={works} />
       <CtaFranja titol="El pròxim projecte pot ser el teu." text="Et direm què faríem nosaltres i quant costaria, amb un pressupost clar." />
       <Method content={T(methodContent)} />

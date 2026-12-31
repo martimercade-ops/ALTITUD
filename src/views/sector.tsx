@@ -1,3 +1,4 @@
+import { VideoCinema } from "@/views/video-cinema";
 import Image from "next/image";
 import Link from "next/link";
 import { SiteNav } from "@/views/site-nav";
@@ -160,6 +161,8 @@ export const SectorView = ({ s }: { s: Sector }) => {
         </section>}
 
         {/* Reels del sector */}
+        {s.slug === "marqueting-construccio-reformes-andorra" && <VideoCinema fons="" />}
+
         {videos.length > 1 && <section aria-labelledby="sector-reels" className="bg-white">
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
             <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
