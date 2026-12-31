@@ -22,7 +22,7 @@ export const HOME: Entrades = {
   "Entitats i institucions": ["Entidades e instituciones", "Associations et institutions", "Associations and institutions"],
   "Veure tots els sectors": ["Ver todos los sectores", "Voir tous les secteurs", "View all sectors"],
   "Projectes": ["Proyectos", "Projets", "Projects"],
-  "PDE": ["Ayudas PDE", "Aides PDE", "PDE grants"],
+  "Ajuts": ["Ayudas", "Aides", "Grants"],
   "Parlem": ["Hablemos", "Parlons-en", "Let's talk"],
 
   // Capçalera

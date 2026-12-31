@@ -52,7 +52,7 @@ const siteNav: SiteNavContent = {
     { label: "Per sector", href: "/sectors", children: sectorsMenu },
     { label: "Projectes", href: "/projectes" },
     { label: "Blog", href: "/blog" },
-    { label: "PDE", href: "/ajuts-pde" },
+    { label: "Ajuts", href: "/ajuts-pde" },
   ],
   cta: contacte,
 };

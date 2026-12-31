@@ -681,9 +681,10 @@ const Arquitectura = ({ p, c }: { p: Project; c: string[] }) => {
           <div className="relative mx-auto grid max-w-6xl items-center gap-12 overflow-hidden rounded-[2rem] px-6 py-16 md:grid-cols-[1fr_1.4fr] md:px-14 md:py-20" style={{ background: c[1] }}>
             <div>
               <p className={`${EYEBROW} text-black/50`}>Mòbil</p>
-              <h2 id="mobil" className="mt-4 text-[2rem] font-light leading-tight tracking-tight sm:text-[2.5rem]">Pensat primer per a la pantalla petita</h2>
+              <h2 id="mobil" className="mt-4 text-[2rem] font-light leading-tight tracking-tight sm:text-[2.5rem]">{p.textMobil?.titol ?? "Pensat primer per a la pantalla petita"}</h2>
               <p className="mt-5 max-w-md text-lg leading-relaxed text-black/60">
-                Qui arriba des d&apos;Instagram ho fa amb el telèfon a la mà. Per això cada secció es va dissenyar primer en vertical: l&apos;índex es converteix en una llista de fotos i els camins, en targetes grans fàcils de tocar.
+                {p.textMobil?.text ??
+                  "Qui arriba des d'Instagram ho fa amb el telèfon a la mà. Per això cada secció es va dissenyar primer en vertical: l'índex es converteix en una llista de fotos i els camins, en targetes grans fàcils de tocar."}
               </p>
             </div>
             <div className="flex justify-center gap-5 md:gap-8">

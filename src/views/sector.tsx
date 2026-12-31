@@ -46,7 +46,7 @@ const OFICI_ES: Record<string, string> = {
   "Centre d'estètica": "Centro de estética", "Nutrició i esport": "Nutrición y deporte", "Gestoria": "Gestoría", "Assegurances": "Seguros", "Vidres d'automòbil": "Lunas de automóvil", "Jardineria": "Jardinería",
   "Descans i matalassos": "Descanso y colchones", "Ferreteria": "Ferretería", "Partit polític": "Partido político", "Cosmètica professional": "Cosmética profesional", "Tennista": "Tenista", "Esport": "Deporte",
   "Arquitectura": "Arquitectura", "Cuines i interiorisme": "Cocinas e interiorismo", "Salut i benestar": "Salud y bienestar", "Farmàcia": "Farmacia", "Fitness i benestar": "Fitness y bienestar", "Cafeteria": "Cafetería",
-  "Restaurant": "Restaurante", "Medicina estètica": "Medicina estética", "Assessoria": "Asesoría", "Gimnàs i salut": "Gimnasio y salud", "Pastisseria": "Pastelería",
+  "Restaurant": "Restaurante", "Medicina estètica": "Medicina estética", "Assessoria": "Asesoría", "Gimnàs i salut": "Gimnasio y salud", "Pastisseria": "Pastelería", "Càmeres i tecnologia": "Cámaras y tecnología",
 };
 
 const H2 = "text-balance text-[2.1rem] font-light leading-[1.06] tracking-tight md:text-[3.25rem]";
@@ -171,7 +171,7 @@ export const SectorView = ({ s }: { s: Sector }) => {
             </div>
             <ul className="-mx-5 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-8 pt-2 md:-mx-10 md:gap-6 md:px-10">
               {videos.map((r) => (
-                <li key={r.slug} className="w-[15.5rem] shrink-0 snap-center md:w-[17rem]"><ReelCard r={r} /></li>
+                <li key={r.slug} className="w-[15.5rem] shrink-0 snap-center md:w-[17rem]"><ReelCard r={r} etiquetaIa={lang === "es" ? "Hecho con IA" : undefined} /></li>
               ))}
             </ul>
           </div>

@@ -199,7 +199,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-comercos-andorra",
-    reels: ["tribeca", "ferreteria-principat", "balanzen", "farmacia-guitart"],
+    reels: ["galaxy-andorra", "tribeca", "ferreteria-principat", "balanzen", "farmacia-guitart"],
     pde: "comerc",
     imatge: `${P}/plexifoto.jpg`,
     text: {
@@ -757,7 +757,10 @@ export const sectors: Sector[] = [
           ["seo-sem", "Google Ads per intenció", "Anuncis per a qui ja busca «cuina a mida» o «canapè 150», amb una zona i un pressupost controlats."],
           ["fotografia-producte-ia", "Ambients amb IA", "El teu producte real en diferents ambients, sense haver de muntar cada habitació."],
         ],
-        projectes: [["henkan", "Web, fotografia i SEO per a un estudi d'interiorisme de la Massana."]],
+        projectes: [
+          ["relaxia", "Toques un coixí i canvia el sofà. Web i reels per a una botiga de sofàs i matalassos d'Andorra la Vella."],
+          ["henkan", "Web, fotografia i SEO per a un estudi d'interiorisme de la Massana."],
+        ],
         faqs: [
           ["He de vendre en línia si venc mobles o cuines?", "No sempre. En productes a mida, el més útil és un bon catàleg i demanar cita. En parament, tèxtil o ferreteria, la botiga online té més sentit."],
           ["Qui surt als vídeos?", "Preferiblement algú de l'equip, perquè dona confiança. L'ajudem amb el guió i a deixar-se anar. Si no hi ha ningú que vulgui, ho resolem amb veu en off i imatges del producte."],
@@ -788,7 +791,10 @@ export const sectors: Sector[] = [
           ["seo-sem", "Google Ads por intención", "Anuncios para quien ya busca «cocina a medida» o «canapé 150», con una zona y un presupuesto controlados."],
           ["fotografia-producte-ia", "Ambientes con IA", "Tu producto real en distintos ambientes, sin tener que montar cada habitación."],
         ],
-        projectes: [["henkan", "Web, fotografía y SEO para un estudio de interiorismo de La Massana."]],
+        projectes: [
+          ["relaxia", "Tocas un cojín y cambia el sofá. Web y reels para una tienda de sofás y colchones de Andorra la Vella."],
+          ["henkan", "Web, fotografía y SEO para un estudio de interiorismo de La Massana."],
+        ],
         faqs: [
           ["¿Tengo que vender en línea si vendo muebles o cocinas?", "No siempre. En productos a medida, lo más útil es un buen catálogo y pedir cita. En menaje, textil o ferretería, la tienda online tiene más sentido."],
           ["¿Quién sale en los vídeos?", "Preferiblemente alguien del equipo, porque da confianza. Le ayudamos con el guion y a soltarse. Si no hay nadie que quiera, lo resolvemos con voz en off e imágenes del producto."],

@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import type { Reel } from "@/data/mocks/reels";
 
 /** Targeta de reel: mòbil dibuixat amb el millor fotograma; en passar-hi el cursor es reprodueix el reel sencer */
-export const ReelCard = ({ r }: { r: Reel }) => {
+export const ReelCard = ({ r, etiquetaIa = "Fet amb IA" }: { r: Reel; etiquetaIa?: string }) => {
   const video = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
@@ -65,6 +65,12 @@ export const ReelCard = ({ r }: { r: Reel }) => {
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" /></svg>
           )}
         </button>
+      )}
+
+      {r.ia && (
+        <span className={`pointer-events-none absolute left-4 top-4 z-[3] rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-black backdrop-blur transition-opacity duration-500 ${playing ? "opacity-0" : "opacity-100"}`}>
+          {etiquetaIa}
+        </span>
       )}
 
       <div className={`pointer-events-none absolute inset-x-0 bottom-0 z-[3] flex items-center gap-3 bg-gradient-to-t from-black/80 via-black/40 to-transparent px-4 pb-4 pt-16 transition-opacity duration-500 ${playing ? "opacity-0" : "opacity-100"}`}>

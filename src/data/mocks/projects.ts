@@ -49,6 +49,8 @@ export interface Project {
   tipografies?: { nom: string; us: string; serif?: boolean }[];
   /** Captures de mòbil (es mostren dins d'un telèfon) */
   mobils?: { src: string; alt: string }[];
+  /** Títol i text propis per a la secció de mòbil */
+  textMobil?: { titol: string; text: string };
 }
 
 const P = "/assets/altitud/projectes";
@@ -679,11 +681,87 @@ const llista: Project[] = [
     links: [web("https://olympusrace.com/")],
     image: `${P}/olympus-race.jpg`,
   },
+  {
+    slug: "relaxia",
+    lloc: "Andorra la Vella",
+    any: "2026",
+    color: "#b98d37",
+    paleta: ["#faf9f5", "#f3eee2", "#e3c27a", "#b98d37", "#11110d"],
+    name: "Relaxia",
+    sector: "Mobles i descans",
+    summary: "Web i xarxes socials.",
+    about: "Botiga de sofàs, matalassos i mobles al carrer de la Sardana, al centre d'Andorra la Vella.",
+    repte: "Un sofà es tria tocant-lo. El repte era que la web fes venir ganes de seure-hi i portés la gent a la botiga, sense semblar un altre catàleg de mobles.",
+    enfoc: "Hem deixat parlar les peces: fotos grans dels sofàs de la botiga, molt d'espai, el negre i l'or del logotip i una idea senzilla per jugar-hi. Toques un coixí i canvia el sofà.",
+    seo: {
+      titol: "Relaxia, botiga de sofàs i matalassos a Andorra: cas d'èxit | Altitud Digital",
+      descripcio: "Com hem fet la web de Relaxia, la botiga de sofàs, matalassos i mobles d'Andorra la Vella: coixins que canvien el sofà, catàleg amb consulta per WhatsApp i reels.",
+    },
+    visita: [
+      "Per provar els coixins tu mateix, entra a la web de ",
+      { text: "Relaxia", url: "https://relaxiandorra.com/" },
+      ", fes una ullada al ",
+      { text: "catàleg de matalassos a Andorra", url: "https://relaxiandorra.com/cataleg/" },
+      " o mira ",
+      { text: "les marques que hi trobaràs", url: "https://relaxiandorra.com/marques/" },
+      ".",
+    ],
+    services: ["Web", "Xarxes socials"],
+    capitols: {
+      Web: "Una portada amb el vídeo de la botiga i tres paraules: «Seu. Respira. Queda't.» A partir d'aquí, tot és fàcil de trobar: què venen, quines marques tenen, l'horari i com arribar-hi. I sempre a un toc de WhatsApp.",
+      "Xarxes socials": "Reels gravats a la mateixa botiga, amb els sofàs i els matalassos que hi pots provar. Vídeo vertical, proper i sense decorats.",
+    },
+    clip: { src: `${P}/relaxia-clip.mp4`, poster: `${P}/relaxia-clip-poster.webp`, fons: "#faf9f5" },
+    destacats: [
+      {
+        etiqueta: "Els coixins",
+        titol: "Toca un coixí i canvia el sofà",
+        text: "Verd molsa, blau nit, cru, grafit o sorra. Cada coixí porta el teixit d'un sofà de la botiga: el toques i apareix en gran. Si t'agrada, el botó obre WhatsApp amb el color ja escrit.",
+        imatge: `${P}/relaxia-coixins.webp`,
+        alt: "Sofà de color cru amb un mostrari de teixits i cinc coixins per triar el color, a la web de Relaxia",
+        punts: ["Cinc sofàs reals", "Missatge ja escrit", "Mòbil i ordinador"],
+      },
+      {
+        etiqueta: "La portada",
+        titol: "Les peces, en gran",
+        text: "Sofàs, matalassos, taules i mobles, cadascun amb la seva foto. Poques paraules i imatges prou grans per veure la trama del teixit.",
+        imatge: `${P}/relaxia-colleccions.webp`,
+        alt: "Portada de Relaxia amb un sofà blau, un llit, una taula de menjador i un moble de fusta amb llum",
+        punts: ["Fotos grans", "Molt d'espai", "Fàcil de recórrer"],
+      },
+      {
+        etiqueta: "El catàleg",
+        titol: "Del matalàs a la conversa",
+        text: "Els models s'ordenen per tipus i per marca. Al costat de cada un hi ha «Demanar informació», que obre WhatsApp amb el nom del producte. Així la botiga sap de què parla el client abans de respondre.",
+        imatge: `${P}/relaxia-cataleg.webp`,
+        alt: "Catàleg de matalassos de Relaxia amb filtres per marca i un enllaç per demanar informació de cada model",
+        punts: ["Per tipus i per marca", "Consulta per WhatsApp"],
+      },
+      {
+        etiqueta: "El detall",
+        titol: "Un sofà dibuixat amb fil d'or",
+        text: "Quan arribes al final, una línia daurada dibuixa un sofà amb els seus botons i coixins. Surt de l'or del logotip, com la corba que l'abraça al menú.",
+        imatge: `${P}/relaxia-sofa.webp`,
+        alt: "Peu de la web de Relaxia amb un sofà clàssic dibuixat amb una línia daurada",
+        punts: ["Il·lustració a mida", "Es dibuixa en baixar"],
+      },
+    ],
+    mobils: [
+      { src: `${P}/relaxia-mobil-inici.webp`, alt: "Portada de Relaxia al mòbil amb el vídeo de la botiga i el lema «Seu. Respira. Queda't.»" },
+      { src: `${P}/relaxia-mobil-qui-som.webp`, alt: "Pàgina Qui som de Relaxia al mòbil amb un sofà verd" },
+    ],
+    textMobil: {
+      titol: "També es mira des del sofà",
+      text: "Molta gent busca sofà amb el telèfon a la mà. Al mòbil, el vídeo omple la pantalla, els coixins es toquen amb el dit i el WhatsApp sempre queda a prop.",
+    },
+    links: [web("https://relaxiandorra.com/")],
+    image: `${P}/relaxia.jpg`,
+  },
 ];
 
 /** Projectes per ordre alfabètic */
 /** Projectes que van primer (en aquest ordre); la resta, per ordre alfabètic */
-const PRIMERS = ["federacio-andorrana-d-esqui"];
+const PRIMERS = ["federacio-andorrana-d-esqui", "relaxia"];
 
 export const projects: Project[] = [...llista].sort((a, b) => {
   const pa = PRIMERS.indexOf(a.slug), pb = PRIMERS.indexOf(b.slug);

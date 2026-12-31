@@ -8,11 +8,14 @@ export type Reel = {
   poster: string;
   /** logo en color (public/assets/altitud/clients/color) */
   logo?: string;
+  /** fet amb intel·ligència artificial (surt una etiqueta a la targeta) */
+  ia?: boolean;
 };
 
 const R = "/assets/altitud/reels";
 
 export const reels: Reel[] = [
+  { slug: "galaxy-andorra", client: "Galaxy Andorra", sector: "Càmeres i tecnologia", video: `${R}/galaxy-andorra.mp4`, poster: `${R}/galaxy-andorra.webp`, logo: "galaxy-andorra-g", ia: true },
   { slug: "la-llotja", client: "La Llotja", sector: "Restaurant i peixateria", video: `${R}/la-llotja.mp4`, poster: `${R}/la-llotja.webp`, logo: "restaurante-la-llotja" },
   { slug: "ice-car-center", client: "Ice Car Center", sector: "Estudi de detailing", video: `${R}/ice-car-center.mp4`, poster: `${R}/ice-car-center.webp`, logo: "ice-car-center" },
   { slug: "maisons-du-monde", client: "Maisons du Monde", sector: "Decoració i mobiliari", video: `${R}/maisons-du-monde.mp4`, poster: `${R}/maisons-du-monde.webp`, logo: "maisons-du-monde" },
