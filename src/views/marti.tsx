@@ -20,7 +20,7 @@ const TX = {
       "Vaig fundar Altitud Digital amb una idea clara: que les empreses d'Andorra tinguessin al costat un equip jove, proper i al dia, capaç de fer-ho tot (web, xarxes, SEO, publicitat, vídeo, IA i CRM a mida) sense haver de buscar fora.",
     trajH: "Trajectòria",
     traj: [
-      "Doble grau en Màrqueting i Negocis Digitals a ESIC (5 anys), amb diversos premis en projectes universitaris.",
+      "Doble grau en Màrqueting i Negocis Digitals a ESIC Barcelona (5 anys), amb diversos premis en projectes universitaris.",
       "Campanyes a Havas Media per a marques com UNICEF, JDE i Banca March, gestionant pressupostos importants.",
       "Més de 6 anys d'experiència en màrqueting i més de 100 empreses d'Andorra acompanyades, de totes les parròquies.",
       "Formador d'intel·ligència artificial per a empreses: diagnòstics i tallers presencials amb Claude i ChatGPT.",
@@ -50,7 +50,7 @@ const TX = {
       "Fundé Altitud Digital con una idea clara: que las empresas de Andorra tuvieran al lado un equipo joven, cercano y al día, capaz de hacerlo todo (web, redes, SEO, publicidad, vídeo, IA y CRM a medida) sin tener que buscar fuera.",
     trajH: "Trayectoria",
     traj: [
-      "Doble grado en Marketing y Negocios Digitales en ESIC (5 años), con varios premios en proyectos universitarios.",
+      "Doble grado en Marketing y Negocios Digitales en ESIC Barcelona (5 años), con varios premios en proyectos universitarios.",
       "Campañas en Havas Media para marcas como UNICEF, JDE y Banca March, gestionando presupuestos importantes.",
       "Más de 6 años de experiencia en marketing y más de 100 empresas de Andorra acompañadas, de todas las parroquias.",
       "Formador de inteligencia artificial para empresas: diagnósticos y talleres presenciales con Claude y ChatGPT.",

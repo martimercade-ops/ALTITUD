@@ -128,6 +128,17 @@ export const HOME: Entrades = {
   "Formació en vídeo": ["Formación en vídeo", "Formation en vidéo", "Trained in video"],
   "Curs d'il·luminació": ["Curso de iluminación", "Formation en éclairage", "Lighting course"],
 
+  // Formació de l'equip
+  "Talent amb formació.": ["Talento con formación.", "Du talent et des diplômes.", "Talent, properly trained."],
+  "I ofici de cada dia.": ["Y oficio de cada día.", "Et du métier au quotidien.", "And hands-on every day."],
+  "Màrqueting, negocis digitals, sociologia i fotografia: tot el que hem estudiat, al servei del teu projecte.": ["Marketing, negocios digitales, sociología y fotografía: todo lo que hemos estudiado, al servicio de tu proyecto.", "Marketing, business digital, sociologie et photographie : tout ce que nous avons étudié, au service de votre projet.", "Marketing, digital business, sociology and photography: everything we've studied, put to work on your project."],
+  "Doble grau en Màrqueting i Negocis Digitals": ["Doble grado en Marketing y Negocios Digitales", "Double diplôme en Marketing et Business digital", "Double degree in Marketing and Digital Business"],
+  "5 anys de formació": ["5 años de formación", "5 ans de formation", "5 years of study"],
+  "Universitat de Barcelona": ["Universidad de Barcelona", "Université de Barcelone", "University of Barcelona"],
+  "A més, graduada en Sociologia": ["Además, graduada en Sociología", "Également diplômée en sociologie", "Also a graduate in Sociology"],
+  "Fotografia i edició fotogràfica": ["Fotografía y edición fotográfica", "Photographie et retouche photo", "Photography and photo editing"],
+  "A més, curs de Meta Ads a l'Institut Màrqueting": ["Además, curso de Meta Ads en el Institut Màrqueting", "Également formée à Meta Ads à l'Institut Màrqueting", "Also trained in Meta Ads at Institut Màrqueting"],
+
   // El que ens fa diferents
   "al centre": ["en el centro", "au centre", "at the core"],
   "Un equip jove, nascut amb l'algoritme, que va": ["Un equipo joven, nacido con el algoritmo, que va", "Une équipe jeune, née avec l'algorithme, qui a", "A young team, born with the algorithm, that's"],
