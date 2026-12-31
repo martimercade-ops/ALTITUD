@@ -1476,3 +1476,10 @@ body:has(.panell-app) [role="dialog"][aria-live="polite"] { display: none !impor
 @media (max-width: 1023px) {
   html:has(.lletra-gran), html:has(.lletra-llegible) { font-size: 16px; }
 }
+
+/* Rellotge de la videotrucada (ajuts PDE): s'il·lumina el quart d'hora */
+.vt-marca { stroke: rgb(255 255 255 / 0.22); transition: stroke 260ms ease; }
+.is-in .vt-marca--on { stroke: var(--accent-lime); }
+@media (prefers-reduced-motion: reduce) {
+  .vt-marca { transition: none; }
+}

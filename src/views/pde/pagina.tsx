@@ -8,6 +8,7 @@ import { PDE_GRUPS } from "@/data/mocks/pde";
 import { CalculadoraPde } from "@/views/pde/calculadora";
 import { TriaMida } from "@/views/pde/mida";
 import { Preparat } from "@/views/pde/preparat";
+import { Videotrucada } from "@/views/pde/videotrucada";
 import { TEXTOS_PDE, URL_CATALEG, URL_SOLUCIONS, URL_TANCAMENT, euros } from "@/views/pde/textos";
 
 /** Ressenyes reals de Google de clients de web, SEO i continguts */
@@ -166,6 +167,8 @@ export const PdePagina = () => {
             </div>
           </div>
         </section>
+
+        <Videotrucada x={x} />
 
         {/* Tancament */}
         <section className="bg-[#2f5bff] text-white">

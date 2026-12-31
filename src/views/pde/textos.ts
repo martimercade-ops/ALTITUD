@@ -50,6 +50,10 @@ const ca = {
     ["Puc començar la feina abans de demanar-lo?", "No t'ho recomanem. Espera a tenir la sol·licitud presentada i les bases del 2027 publicades, i així no et jugues l'ajut."],
     ["Per què ha de ser un proveïdor homologat?", "Perquè el programa funciona amb els proveïdors del catàleg d'Andorra Digital. Altitud Digital hi surt a les 19 solucions, i ho pots comprovar tu mateix."],
   ],
+  vtH1: "Et queden dubtes?", vtH2: "Parla'n amb l'Andrea.", vtP: "Demana una videotrucada de 15 minuts per correu i ens posarem en contacte amb tu per coordinar el dia i l'hora.",
+  vtSabras: "En 15 minuts sabràs:", vtLlista: ["Si la teva empresa pot demanar l'ajut", "Quines solucions t'encaixen", "Què has de tenir a punt abans que obri"],
+  vtQuan: "Quan et va millor?", vtMoments: ["Al matí", "A la tarda", "M'és igual"], vtB: "Demana la videotrucada", vtO: "O escriu-li a", vtCopia: "Copia el correu", vtCopiat: "Copiat", vtMin: "15 minuts", vtRol: "Project Manager",
+  vtAssumpte: "Videotrucada de 15 minuts: ajut PDE", vtCos: "Hola Andrea,\n\nM'agradaria fer una videotrucada de 15 minuts per resoldre dubtes sobre l'ajut PDE.\n\nQuan em va millor: {m}\nEmpresa: \nTelèfon: \nEl meu dubte: \n\nGràcies!",
   fiH: "Quan obri, que t'agafi amb la feina feta.", fiP: "Una trucada i sabràs què pots demanar i què et falta.", fiB: "Calcula el teu ajut", truca: "Truca'ns", fonts: "Fonts: Andorra Digital i Govern d'Andorra. Revisat el 27 de desembre de 2026.",
 };
 export type TextosPde = typeof ca;
@@ -92,6 +96,10 @@ const es: TextosPde = {
     ["¿Puedo empezar el trabajo antes de pedirla?", "No te lo recomendamos. Espera a tener la solicitud presentada y las bases de 2027 publicadas, y así no te juegas la ayuda."],
     ["¿Por qué tiene que ser un proveedor homologado?", "Porque el programa funciona con los proveedores del catálogo de Andorra Digital. Altitud Digital aparece en las 19 soluciones, y lo puedes comprobar tú mismo."],
   ],
+  vtH1: "¿Te quedan dudas?", vtH2: "Háblalo con Andrea.", vtP: "Pide una videollamada de 15 minutos por correo y nos pondremos en contacto contigo para coordinar el día y la hora.",
+  vtSabras: "En 15 minutos sabrás:", vtLlista: ["Si tu empresa puede pedir la ayuda", "Qué soluciones te encajan", "Qué tienes que tener listo antes de que abra"],
+  vtQuan: "¿Cuándo te va mejor?", vtMoments: ["Por la mañana", "Por la tarde", "Me da igual"], vtB: "Pide la videollamada", vtO: "O escríbele a", vtCopia: "Copiar el correo", vtCopiat: "Copiado", vtMin: "15 minutos", vtRol: "Project Manager",
+  vtAssumpte: "Videollamada de 15 minutos: ayuda PDE", vtCos: "Hola Andrea:\n\nMe gustaría hacer una videollamada de 15 minutos para resolver dudas sobre la ayuda PDE.\n\nCuándo me va mejor: {m}\nEmpresa: \nTeléfono: \nMi duda: \n\n¡Gracias!",
   fiH: "Cuando abra, que te pille con el trabajo hecho.", fiP: "Una llamada y sabrás qué puedes pedir y qué te falta.", fiB: "Calcula tu ayuda", truca: "Llámanos", fonts: "Fuentes: Andorra Digital y Govern d'Andorra. Revisado el 27 de diciembre de 2026.",
 };
 
@@ -133,6 +141,10 @@ const fr: TextosPde = {
     ["Puis-je commencer avant de déposer la demande ?", "Nous vous le déconseillons. Attendez d'avoir déposé la demande et que les règles de 2027 soient publiées, pour ne pas mettre l'aide en jeu."],
     ["Pourquoi un prestataire homologué ?", "Parce que le programme fonctionne avec les prestataires du catalogue d'Andorra Digital. Altitud Digital y figure pour les 19 solutions, et vous pouvez le vérifier vous-même."],
   ],
+  vtH1: "Encore des questions ?", vtH2: "Parlez-en avec Andrea.", vtP: "Demandez un appel vidéo de 15 minutes par e-mail et nous vous contacterons pour fixer le jour et l'heure.",
+  vtSabras: "En 15 minutes, vous saurez :", vtLlista: ["Si votre entreprise peut demander l'aide", "Quelles solutions vous conviennent", "Ce qu'il faut préparer avant l'ouverture"],
+  vtQuan: "Quand préférez-vous ?", vtMoments: ["Le matin", "L'après-midi", "Peu importe"], vtB: "Demander l'appel vidéo", vtO: "Ou écrivez-lui à", vtCopia: "Copier l'adresse", vtCopiat: "Copié", vtMin: "15 minutes", vtRol: "Project Manager",
+  vtAssumpte: "Appel vidéo de 15 minutes : aide PDE", vtCos: "Bonjour Andrea,\n\nJe souhaiterais un appel vidéo de 15 minutes pour poser mes questions sur l'aide PDE.\n\nMoment préféré : {m}\nEntreprise : \nTéléphone : \nMa question : \n\nMerci !",
   fiH: "À l'ouverture, soyez déjà prêt.", fiP: "Un appel suffit pour savoir ce que vous pouvez demander et ce qu'il vous manque.", fiB: "Calculer mon aide", truca: "Appelez-nous", fonts: "Sources : Andorra Digital et gouvernement d'Andorre. Vérifié le 27 décembre 2026.",
 };
 
@@ -174,6 +186,10 @@ const en: TextosPde = {
     ["Can I start the work before applying?", "We don't recommend it. Wait until the application is in and the 2027 rules are published, so you don't put the grant at risk."],
     ["Why does it have to be an approved supplier?", "Because the programme works with the suppliers in Andorra Digital's catalogue. Altitud Digital is listed for all 19 solutions, and you can check it yourself."],
   ],
+  vtH1: "Still have questions?", vtH2: "Talk to Andrea.", vtP: "Request a 15-minute video call by email and we'll get in touch to arrange the day and time.",
+  vtSabras: "In 15 minutes you'll know:", vtLlista: ["Whether your company can apply for the grant", "Which solutions suit you", "What to have ready before it opens"],
+  vtQuan: "When suits you best?", vtMoments: ["Morning", "Afternoon", "Any time"], vtB: "Request the video call", vtO: "Or write to her at", vtCopia: "Copy the address", vtCopiat: "Copied", vtMin: "15 minutes", vtRol: "Project Manager",
+  vtAssumpte: "15-minute video call: PDE grant", vtCos: "Hi Andrea,\n\nI'd like a 15-minute video call to ask some questions about the PDE grant.\n\nBest time for me: {m}\nCompany: \nPhone: \nMy question: \n\nThank you!",
   fiH: "When it opens, be ready.", fiP: "One call and you'll know what you can apply for and what's missing.", fiB: "Work out your grant", truca: "Call us", fonts: "Sources: Andorra Digital and the Government of Andorra. Checked on 27 December 2026.",
 };
 
