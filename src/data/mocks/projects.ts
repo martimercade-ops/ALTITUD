@@ -765,10 +765,10 @@ const llista: Project[] = [
     paleta: ["#f4efe6", "#f2b8d3", "#d97757", "#d9006c", "#1f1e1b"],
     name: "Advantia Assessors",
     sector: "Assessoria",
-    summary: "Formació pràctica i teòrica de Claude.",
+    summary: "Formació de Claude per a 19 persones.",
     about: "Assessoria d'Andorra la Vella especialitzada en fiscalitat, comptabilitat, laboral i creació d'empreses.",
     repte: "Una assessoria treballa amb normes que canvien i amb dades molt delicades. L'equip volia guanyar temps amb la IA, però fent-la servir bé i sense posar en risc la informació dels clients.",
-    enfoc: "Vam començar per la teoria i la protecció de dades, vam continuar amb tallers petits per àrees i vam acabar amb l'equip presentant els seus propis projectes.",
+    enfoc: "Vam començar per la teoria i la protecció de dades, vam continuar amb tallers petits per àrees i vam acabar amb l'equip presentant els seus propis projectes. Tot, en col·laboració amb Westlabs.",
     seo: {
       titol: "Formació de Claude a Advantia Assessors, Andorra: cas d'èxit | Altitud Digital",
       descripcio: "Com vam formar l'equip d'Advantia, assessoria d'Andorra la Vella, en l'ús de Claude: teoria, protecció de dades, tallers per àrees i projectes propis.",
@@ -780,7 +780,7 @@ const llista: Project[] = [
     ],
     services: ["Formació d'IA"],
     capitols: {
-      "Formació d'IA": "Una primera sessió en línia amb tot l'equip, tallers presencials en grups petits i una jornada final tots junts. L'objectiu: millorar els seus processos i crear automatitzacions per al dia a dia. Ara, gairebé tot l'equip fa servir Claude cada dia.",
+      "Formació d'IA": "Dinou persones, de zero a treballar amb Claude. Una primera sessió en línia amb tot l'equip, tallers presencials en grups petits i una jornada final tots junts. L'objectiu: millorar els seus processos i crear automatitzacions per al dia a dia. Ara, gairebé tot l'equip fa servir Claude cada dia.",
     },
     destacats: [
       {

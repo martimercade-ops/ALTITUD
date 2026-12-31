@@ -76,7 +76,7 @@ export const BlogIndexCa = () => (
       }}
       stats={[
         { n: String(articlesCa.length), l: "Guies" },
-        { n: "+100", l: "Clients" },
+        { n: "+150", l: "Clients" },
         { n: "4,9★", l: "Google" },
       ]}
     />

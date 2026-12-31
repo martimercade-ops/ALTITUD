@@ -56,7 +56,7 @@ export const HOME: Entrades = {
 
   // Logos
   "Marques que confien en Altitud Digital": ["Marcas que confían en Altitud Digital", "Ils font confiance à Altitud Digital", "Brands that trust Altitud Digital"],
-  "clients satisfets": ["clientes satisfechos", "clients satisfaits", "happy clients"],
+  "clients a Andorra, França, Espanya i Llatinoamèrica": ["clientes en Andorra, Francia, España y Latinoamérica", "clients en Andorre, France, Espagne et Amérique latine", "clients in Andorra, France, Spain and Latin America"],
   "Empreses que ja creixen amb la nostra agència de": ["Empresas que ya crecen con nuestra agencia de", "Des entreprises qui grandissent déjà avec notre agence de", "Businesses already growing with our"],
   "màrqueting digital": ["marketing digital", "marketing digital", "digital marketing agency"],
 
@@ -66,7 +66,7 @@ export const HOME: Entrades = {
   "compromès amb el teu creixement": ["comprometido con tu crecimiento", "engagée dans votre croissance", "committed to your growth"],
   "Resultats": ["Resultados", "Résultats", "Results"],
   "L'agència nº1 d'Andorra": ["La agencia nº1 de Andorra", "L'agence n°1 en Andorre", "Andorra's no. 1 agency"],
-  "Més de 100 clients a Andorra ja confien en nosaltres.": ["Más de 100 clientes en Andorra ya confían en nosotros.", "Plus de 100 clients en Andorre nous font déjà confiance.", "Over 100 clients in Andorra already trust us."],
+  "Més de 150 clients a Andorra, França, Espanya i Llatinoamèrica ja confien en nosaltres.": ["Más de 150 clientes en Andorra, Francia, España y Latinoamérica ya confían en nosotros.", "Plus de 150 clients en Andorre, France, Espagne et Amérique latine nous font déjà confiance.", "Over 150 clients in Andorra, France, Spain and Latin America already trust us."],
   "Ressenyes a Google": ["Reseñas en Google", "Avis Google", "Google reviews"],
   "A Andorra, França, Espanya i Llatinoamèrica.": ["En Andorra, Francia, España y Latinoamérica.", "En Andorre, en France, en Espagne et en Amérique latine.", "In Andorra, France, Spain and Latin America."],
   "Màrqueting": ["Marketing", "Marketing", "Marketing"],

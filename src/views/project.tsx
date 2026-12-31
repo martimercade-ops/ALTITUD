@@ -8,6 +8,7 @@ import { contactContent, footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { projectHref, projects, type Project } from "@/data/mocks/projects";
 import { reels } from "@/data/mocks/reels";
+import { EinesClaude } from "@/views/eines-claude";
 import { sectorDeProjecte } from "@/data/sectors";
 import { logoDe, REEL_DE } from "@/data/mocks/project-logos";
 import paletes from "@/data/mocks/paletes.json";
@@ -947,6 +948,7 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
 
         <Arquitectura p={p} c={c} />
 
+        {p.slug === "advantia" && <EinesClaude />}
         <Destacats p={p} c={c} />
 
         {/* ── Galeria a sang (si hi ha fotos i no s'han fet servir al capítol de foto) ── */}

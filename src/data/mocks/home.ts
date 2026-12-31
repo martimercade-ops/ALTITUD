@@ -84,7 +84,7 @@ export const homeContent: HomeContent = {
   },
   logos: {
     label: "Marques que confien en Altitud Digital",
-    badge: { strong: "+100", text: "clients satisfets" },
+    badge: { strong: "+150", text: "clients a Andorra, França, Espanya i Llatinoamèrica" },
     heading: { text: "Empreses que ja creixen amb la nostra agència de", strong: "màrqueting digital" },
     items: [
       { name: "Maisons du Monde", src: `${A}/clients/mono/maisons-du-monde.webp`, width: 804, height: 240 },
@@ -142,8 +142,8 @@ export const homeContent: HomeContent = {
     image: `${A}/oficina-altitud.jpg`,
     imagePosition: "object-[22%_50%]",
     collab: {
-      value: "+100",
-      desc: "Més de 100 clients a Andorra ja confien en nosaltres.",
+      value: "+150",
+      desc: "Més de 150 clients a Andorra, França, Espanya i Llatinoamèrica ja confien en nosaltres.",
     },
     commitment: {
       eyebrow: "Ressenyes a Google",

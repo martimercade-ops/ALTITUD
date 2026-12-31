@@ -103,8 +103,8 @@ export const LogoMarquee = ({ content }: LogoMarqueeProps) => {
       className="bg-[#0b1424] py-20 text-white md:py-28"
     >
       <div className="mx-auto flex max-w-3xl flex-col items-center px-6 text-center">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2f5bff] px-4 py-1.5 text-xs uppercase tracking-wide text-white shadow-[0_0_30px_rgb(47_91_255/0.35)] md:text-sm">
-          <strong className="font-bold">{badge.strong}</strong>
+        <span className="inline-block text-balance rounded-[1.4rem] bg-[#2f5bff] px-4 py-1.5 text-xs uppercase tracking-wide text-white shadow-[0_0_30px_rgb(47_91_255/0.35)] md:text-sm">
+          <strong className="font-bold">{badge.strong}</strong>{" "}
           <span className="font-light">{badge.text}</span>
         </span>
         <h2

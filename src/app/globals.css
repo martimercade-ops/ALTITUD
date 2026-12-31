@@ -1487,3 +1487,12 @@ body:has(.panell-app) [role="dialog"][aria-live="polite"] { display: none !impor
 .sector-cursor { animation: sector-cursor 1s steps(1) infinite; }
 @keyframes sector-cursor { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .sector-cursor { animation: none; } }
+
+/* Eines de Claude (cas d'Advantia) */
+.ec-equip > li { opacity: 0; transform: translateY(12px) scale(0.6); }
+.ec-equip--on > li { opacity: 1; transform: none; transition: opacity 0.4s, transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1.2); transition-delay: calc(var(--i) * 45ms); }
+.ec-gira { transform-origin: 50px 50px; animation: ec-gira 60s linear infinite; }
+.ec-batec { animation: ec-batec 4.5s ease-in-out infinite; }
+@keyframes ec-gira { to { transform: rotate(360deg); } }
+@keyframes ec-batec { 50% { transform: rotate(40deg) scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .ec-gira, .ec-batec { animation: none; } .ec-equip > li { opacity: 1; transform: none; transition: none; } }

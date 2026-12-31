@@ -32,6 +32,9 @@ export const ProjectesView = () => (
                 créixer.
               </span>
           </h1>
+          <p className="max-w-[24rem] text-lg leading-snug text-white/75">
+            <strong className="font-medium text-white">Més de 150 clients</strong> a Andorra, França, Espanya i Llatinoamèrica.
+          </p>
         </div>
       </section>
 

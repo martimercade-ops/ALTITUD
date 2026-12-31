@@ -120,7 +120,7 @@ export const CasAdvantia = ({ parlem }: { parlem: string }) => {
               {t("Advantia ja treballa amb Claude.")}
             </h2>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-black/70">
-              {t("Vam formar l'equip d'aquesta assessoria d'Andorra la Vella per millorar els seus processos i crear automatitzacions per al dia a dia. Primer la teoria, després la pràctica i, al final, els seus propis projectes.")}
+              {t("Vam formar les 19 persones d'aquesta assessoria d'Andorra la Vella per millorar els seus processos i crear automatitzacions per al dia a dia. Primer la teoria, després la pràctica i, al final, els seus propis projectes.")}
             </p>
           </Reveal>
           <Video />
@@ -151,7 +151,7 @@ export const CasAdvantia = ({ parlem }: { parlem: string }) => {
             <span aria-hidden="true" className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black">→</span>
           </Link>
         </div>
-        <p className="mt-6 text-xs text-black/60">{t("Claude és una marca d'Anthropic.")}</p>
+        <p className="mt-6 text-xs text-black/60">{t("Formació feta en col·laboració amb Westlabs.")} {t("Claude és una marca d'Anthropic.")}</p>
       </div>
     </section>
   );
