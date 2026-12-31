@@ -84,7 +84,7 @@ export const SiteNav = ({
                           <Tx>{GROUP_LABEL[g.key] ?? g.key}</Tx>
                         </p>
                       )}
-                      <ul>
+                      <ul className={!g.key && g.links.length > 10 ? "grid w-[33rem] grid-cols-2" : undefined}>
                         {g.links.map((child) => (
                           <li key={child.href}>
                             <a

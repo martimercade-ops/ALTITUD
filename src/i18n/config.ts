@@ -46,6 +46,9 @@ export const SECTOR_ES: Record<string, string> = {
   "marqueting-assegurances-gestories-andorra": "marketing-seguros-gestorias-andorra",
   "marqueting-construccio-reformes-andorra": "marketing-construccion-reformas-andorra",
   "marqueting-esport-gimnasos-andorra": "marketing-deporte-gimnasios-andorra",
+  "marqueting-automocio-andorra": "marketing-talleres-automocion-andorra",
+  "marqueting-llar-decoracio-andorra": "marketing-hogar-decoracion-andorra",
+  "comunicacio-entitats-institucions-andorra": "comunicacion-entidades-instituciones-andorra",
 };
 
 const SERVEIS_PREFIX: Record<LangAlt, string> = { es: "/es/servicios", fr: "/fr/services", en: "/en/services" };

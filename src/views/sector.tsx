@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SiteNav } from "@/views/site-nav";
 import { SiteFooter } from "@/views/site-footer";
 import { CercaViva } from "@/views/cerca-viva";
+import { ReelCard } from "@/views/reel-card";
 import { Reveal } from "@/components/common/reveal";
 import { getI18n } from "@/i18n/server";
 import { siteConfig } from "@/lib/site";
@@ -10,6 +11,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { GOOGLE_REVIEWS, homeNav } from "@/data/mocks/home";
 import { PDE_GRUPS, PDE_HREF } from "@/data/mocks/pde";
 import { projectHref, projects } from "@/data/mocks/projects";
+import { reels } from "@/data/mocks/reels";
 import { serviceHref } from "@/data/mocks/services";
 import { IMMOBILIARIES, sectorHref, sectors, type Sector, type SectorLang } from "@/data/sectors";
 import { euros } from "@/views/pde/textos";
@@ -18,25 +20,34 @@ import { euros } from "@/views/pde/textos";
 export const TEXTOS_SECTORS = {
   ca: {
     title: "Màrqueting per sectors a Andorra: restaurants, hotels, comerços i més | Altitud Digital",
-    description: "Màrqueting digital adaptat al teu sector a Andorra: restaurants, hotels, immobiliàries, comerços, clíniques, estètica, despatxos, construcció i esport. Amb projectes reals de cadascun.",
+    description: "Màrqueting digital adaptat al teu sector a Andorra: restaurants, hotels, immobiliàries, comerços, salut, estètica, despatxos, construcció, esport, motor i entitats. Amb projectes reals de cadascun.",
     inici: "Inici", index: "Per sector",
     h1: "Cada sector es ven d'una manera.", sub: "Un restaurant necessita reserves aquesta nit; una constructora, un client que decidirà d'aquí a tres mesos. Tria el teu i mira què hi fem.",
-    veure: "Veure què hi fem", busquen: "Exemples de com busca el teu client", negoci: "El teu negoci, aquí dalt", frase: "Amb horaris, fotos, ressenyes i un botó per contactar.",
+    veure: "Veure què hi fem", busquen: "Exemples de com busca el teu client", negoci: "El teu negoci, aquí dalt", entitat: "La vostra entitat, aquí dalt", frase: "Amb horaris, fotos, ressenyes i un botó per contactar.",
     demana: "Demana pressupost", whats: "Escriu-nos per WhatsApp", waMsg: "Hola! Vinc de la pàgina de màrqueting per sectors:", google: "4,9 a Google · +100 empreses d'Andorra",
-    projH: "Qui ja ho ha fet amb nosaltres", projL: "Veure el projecte", pdeH: "Una part te la pot pagar el Govern", pdeP: "Amb les condicions del 2026, l'ajut PDE cobria aquestes solucions. La convocatòria del 2027 encara no té data i les condicions poden canviar.", pdeL: "Calcula el teu ajut", finsA: "fins a",
+    projH: "Qui ja ho ha fet amb nosaltres", projL: "Veure el projecte", reelH: "Reels del sector", reelP: "Passa-hi el ratolí o toca'ls per veure'ls.", reelL: "Veure tots els projectes", pdeH: "Una part te la pot pagar el Govern", pdeP: "Amb les condicions del 2026, l'ajut PDE cobria aquestes solucions. La convocatòria del 2027 encara no té data i les condicions poden canviar.", pdeL: "Calcula el teu ajut", finsA: "fins a",
     faqH: "Preguntes que ens fan", fiH: "Parlem del teu {x}?", fiP: "Explica'ns què tens i què et falta. Et direm per on començaríem nosaltres.", altresH: "Altres sectors",
   },
   es: {
     title: "Marketing por sectores en Andorra: restaurantes, hoteles, tiendas y más | Altitud Digital",
-    description: "Marketing digital adaptado a tu sector en Andorra: restaurantes, hoteles, inmobiliarias, comercios, clínicas, estética, despachos, construcción y deporte. Con proyectos reales de cada uno.",
+    description: "Marketing digital adaptado a tu sector en Andorra: restaurantes, hoteles, inmobiliarias, comercios, salud, estética, despachos, construcción, deporte, motor y entidades. Con proyectos reales de cada uno.",
     inici: "Inicio", index: "Por sector",
     h1: "Cada sector se vende de una manera.", sub: "Un restaurante necesita reservas esta noche; una constructora, un cliente que decidirá dentro de tres meses. Elige el tuyo y mira qué hacemos.",
-    veure: "Ver qué hacemos", busquen: "Ejemplos de cómo busca tu cliente", negoci: "Tu negocio, aquí arriba", frase: "Con horarios, fotos, reseñas y un botón para contactar.",
+    veure: "Ver qué hacemos", busquen: "Ejemplos de cómo busca tu cliente", negoci: "Tu negocio, aquí arriba", entitat: "Vuestra entidad, aquí arriba", frase: "Con horarios, fotos, reseñas y un botón para contactar.",
     demana: "Pide presupuesto", whats: "Escríbenos por WhatsApp", waMsg: "¡Hola! Vengo de la página de marketing por sectores:", google: "4,9 en Google · +100 empresas de Andorra",
-    projH: "Quién ya lo ha hecho con nosotros", projL: "Ver el proyecto", pdeH: "Una parte te la puede pagar el Govern", pdeP: "Con las condiciones de 2026, la ayuda PDE cubría estas soluciones. La convocatoria de 2027 todavía no tiene fecha y las condiciones pueden cambiar.", pdeL: "Calcula tu ayuda", finsA: "hasta",
+    projH: "Quién ya lo ha hecho con nosotros", projL: "Ver el proyecto", reelH: "Reels del sector", reelP: "Pasa el ratón o tócalos para verlos.", reelL: "Ver todos los proyectos", pdeH: "Una parte te la puede pagar el Govern", pdeP: "Con las condiciones de 2026, la ayuda PDE cubría estas soluciones. La convocatoria de 2027 todavía no tiene fecha y las condiciones pueden cambiar.", pdeL: "Calcula tu ayuda", finsA: "hasta",
     faqH: "Preguntas que nos hacen", fiH: "¿Hablamos de tu {x}?", fiP: "Cuéntanos qué tienes y qué te falta. Te diremos por dónde empezaríamos nosotros.", altresH: "Otros sectores",
   },
 } as const;
+
+/** Oficis dels clients dels reels, en castellà */
+const OFICI_ES: Record<string, string> = {
+  "Restaurant i peixateria": "Restaurante y pescadería", "Estudi de detailing": "Estudio de detailing", "Decoració i mobiliari": "Decoración y mobiliario", "Rendiment i recuperació": "Rendimiento y recuperación",
+  "Centre d'estètica": "Centro de estética", "Nutrició i esport": "Nutrición y deporte", "Gestoria": "Gestoría", "Assegurances": "Seguros", "Vidres d'automòbil": "Lunas de automóvil", "Jardineria": "Jardinería",
+  "Descans i matalassos": "Descanso y colchones", "Ferreteria": "Ferretería", "Partit polític": "Partido político", "Cosmètica professional": "Cosmética profesional", "Tennista": "Tenista", "Esport": "Deporte",
+  "Arquitectura": "Arquitectura", "Cuines i interiorisme": "Cocinas e interiorismo", "Salut i benestar": "Salud y bienestar", "Farmàcia": "Farmacia", "Fitness i benestar": "Fitness y bienestar", "Cafeteria": "Cafetería",
+  "Restaurant": "Restaurante", "Medicina estètica": "Medicina estética", "Assessoria": "Asesoría", "Gimnàs i salut": "Gimnasio y salud", "Pastisseria": "Pastelería",
+};
 
 const H2 = "text-balance text-[2.1rem] font-light leading-[1.06] tracking-tight md:text-[3.25rem]";
 const ld = (o: object) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(o).replace(/</g, "\\u003c") }} />;
@@ -62,6 +73,11 @@ export const SectorView = ({ s }: { s: Sector }) => {
   const casos = c.projectes.flatMap(([slug, text]) => {
     const p = projects.find((q) => q.slug === slug);
     return p ? [{ p, text }] : [];
+  });
+
+  const videos = s.reels.flatMap((slug) => {
+    const r = reels.find((q) => q.slug === slug);
+    return r ? [lang === "es" ? { ...r, sector: OFICI_ES[r.sector] ?? r.sector } : r] : [];
   });
 
   return (
@@ -91,7 +107,7 @@ export const SectorView = ({ s }: { s: Sector }) => {
                 <span aria-hidden="true" className="text-accent-lime">★★★★★</span>{x.google}
               </a>
             </div>
-            <CercaViva cerques={c.cerques} etiqueta={x.busquen} negoci={x.negoci} frase={x.frase} />
+            <CercaViva cerques={c.cerques} etiqueta={x.busquen} negoci={s.sensePde ? x.entitat : x.negoci} frase={x.frase} />
           </div>
         </section>
 
@@ -127,9 +143,9 @@ export const SectorView = ({ s }: { s: Sector }) => {
         </section>
 
         {/* Projectes del sector */}
-        <section aria-labelledby="sector-proj" className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
+        {casos.length > 0 && <section aria-labelledby="sector-proj" className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
           <h2 id="sector-proj" className={H2}>{x.projH}</h2>
-          <div className={`mt-14 grid gap-x-8 gap-y-14 ${casos.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
+          <div className={`mt-14 grid gap-x-8 gap-y-14 ${casos.length === 1 ? "max-w-[44rem]" : casos.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
             {casos.map(({ p, text }) => (
               <Link key={p.slug} href={projectHref(p.slug)} className="group block">
                 <span className="relative block aspect-[16/11] overflow-hidden rounded-3xl bg-card-gray">
@@ -141,10 +157,28 @@ export const SectorView = ({ s }: { s: Sector }) => {
               </Link>
             ))}
           </div>
-        </section>
+        </section>}
+
+        {/* Reels del sector */}
+        {videos.length > 1 && <section aria-labelledby="sector-reels" className="bg-white">
+          <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
+            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+              <div>
+                <h2 id="sector-reels" className={H2}>{x.reelH}</h2>
+                <p className="mt-4 text-[17px] text-black/65">{x.reelP}</p>
+              </div>
+              <Link href={h("/projectes")} className="text-[16px] font-semibold text-[#2f5bff] underline-offset-4 hover:underline">{x.reelL} →</Link>
+            </div>
+            <ul className="-mx-5 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-8 pt-2 md:-mx-10 md:gap-6 md:px-10">
+              {videos.map((r) => (
+                <li key={r.slug} className="w-[15.5rem] shrink-0 snap-center md:w-[17rem]"><ReelCard r={r} /></li>
+              ))}
+            </ul>
+          </div>
+        </section>}
 
         {/* Ajuts */}
-        <section aria-labelledby="sector-pde" className="bg-[#0b1424] text-white">
+        {!s.sensePde && <section aria-labelledby="sector-pde" className="bg-[#0b1424] text-white">
           <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 md:px-10 md:py-28 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
             <div>
               <h2 id="sector-pde" className={`max-w-[14ch] ${H2}`}>{x.pdeH}</h2>
@@ -160,7 +194,7 @@ export const SectorView = ({ s }: { s: Sector }) => {
               ))}
             </ul>
           </div>
-        </section>
+        </section>}
 
         {/* Preguntes */}
         <section aria-labelledby="sector-faq" className="mx-auto max-w-5xl px-5 py-24 md:px-10 md:py-32">
@@ -213,8 +247,8 @@ export const SectorsView = () => {
   const { t, T, h, lang: l } = getI18n();
   const lang: SectorLang = l === "es" ? "es" : "ca";
   const x = TEXTOS_SECTORS[lang];
-  const fitxes = sectors.map((s) => ({ nom: s.text[lang].nom, text: s.text[lang].intro.split(/(?<=\.) /)[0], href: sectorHref(s.slug, lang), imatge: s.imatge }));
-  fitxes.splice(2, 0, { nom: IMMOBILIARIES.nom[lang], text: IMMOBILIARIES.text[lang], href: h(IMMOBILIARIES.href), imatge: IMMOBILIARIES.imatge });
+  const fitxes = sectors.map((s) => ({ nom: s.text[lang].nom, text: s.text[lang].intro.split(/(?<=\.) /)[0], href: sectorHref(s.slug, lang), imatge: s.imatge, pos: s.pos }));
+  fitxes.splice(2, 0, { nom: IMMOBILIARIES.nom[lang], text: IMMOBILIARIES.text[lang], href: h(IMMOBILIARIES.href), imatge: IMMOBILIARIES.imatge, pos: undefined });
   return (
     <div lang={lang}>
       {ld(molles(lang))}
@@ -233,7 +267,7 @@ export const SectorsView = () => {
               <li key={f.href}>
                 <Link href={f.href} className="group block">
                   <span className="relative block aspect-[4/3] overflow-hidden rounded-3xl bg-card-gray">
-                    <Image src={f.imatge} alt="" fill priority={i < 3} sizes="(max-width: 640px) 92vw, 30vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]" />
+                    <Image src={f.imatge} alt="" fill priority={i < 3} sizes="(max-width: 640px) 92vw, 30vw" style={{ objectPosition: f.pos ?? "top" }} className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
                   </span>
                   <h2 className="mt-6 text-[1.7rem] font-light leading-tight tracking-tight">{f.nom}</h2>
                   <p className="mt-2.5 text-[16px] leading-relaxed text-black/65">{f.text}</p>

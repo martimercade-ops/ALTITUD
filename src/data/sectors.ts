@@ -30,14 +30,22 @@ export interface Sector {
   slug: string;
   pde?: SectorId;
   imatge: string;
+  /** Enquadrament de la imatge a l'índex */
+  pos?: string;
+  /** Reels del portfolio (slug) fets per a clients del sector */
+  reels: string[];
+  /** Sectors que no poden demanar l'ajut PDE a empreses */
+  sensePde?: boolean;
   text: Record<SectorLang, SectorText>;
 }
 
 const P = "/assets/altitud/projectes";
+const R = "/assets/altitud/reels";
 
 export const sectors: Sector[] = [
   {
     slug: "marqueting-restaurants-andorra",
+    reels: ["la-llotja", "maison-carne", "el-rollo", "munchies", "the-fucking-cheesecake"],
     pde: "restaurant",
     imatge: `${P}/arrosseria.jpg`,
     text: {
@@ -115,6 +123,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-hotels-andorra",
+    reels: ["hotel-niu"],
     pde: "hotel",
     imatge: `${P}/hotel-niu.jpg`,
     text: {
@@ -190,6 +199,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-comercos-andorra",
+    reels: ["tribeca", "ferreteria-principat", "balanzen", "farmacia-guitart"],
     pde: "comerc",
     imatge: `${P}/plexifoto.jpg`,
     text: {
@@ -267,6 +277,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-cliniques-salut-andorra",
+    reels: ["brainworks", "farmacia-guitart", "ara"],
     imatge: `${P}/brainworks.jpg`,
     text: {
       ca: {
@@ -343,6 +354,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-centres-estetica-andorra",
+    reels: ["medic-estetic", "bellacenter", "tribeca"],
     imatge: `${P}/medic-estetic.jpg`,
     text: {
       ca: {
@@ -417,6 +429,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-assegurances-gestories-andorra",
+    reels: ["sicoris-gestoria", "erf-assegurances", "mca-assessors"],
     pde: "despatx",
     imatge: `${P}/erf-assegurances.jpg`,
     text: {
@@ -492,6 +505,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-construccio-reformes-andorra",
+    reels: ["magnesi-arquitectes", "auro-jardiners", "mobalpa"],
     imatge: `${P}/kett-projectes.jpg`,
     text: {
       ca: {
@@ -568,6 +582,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-esport-gimnasos-andorra",
+    reels: ["fah", "el-rato", "pedro-martinez", "princesport", "balanzen"],
     imatge: `${P}/olympus-race.jpg`,
     text: {
       ca: {
@@ -642,6 +657,223 @@ export const sectors: Sector[] = [
       },
     },
   },
+  {
+    slug: "marqueting-automocio-andorra",
+    imatge: `${R}/ice-car-center.webp`,
+    pos: "50% 38%",
+    reels: ["ice-car-center", "tass-glass"],
+    text: {
+      ca: {
+        nom: "Automoció i tallers",
+        curt: "negoci",
+        title: "Màrqueting per a tallers i concessionaris a Andorra | Altitud Digital",
+        description: "Màrqueting per a tallers, concessionaris, detailing i vidres d'automòbil a Andorra: reels del procés, Google Maps, cita en línia i catàleg de vehicles. Clients: Ice Car Center i Tass Glass.",
+        h1: "Màrqueting per a tallers, concessionaris i detailing a Andorra.",
+        intro: "Quan s'encén un pilot o es trenca una lluna, la gent agafa el mòbil i truca al primer que li sembla de fiar. Fem que siguis tu, i que la resta de l'any també es recordin de tu.",
+        cerques: ["taller mecànic andorra la vella", "canviar lluna cotxe andorra", "detailing andorra", "coches segunda mano andorra", "pneus neige andorre"],
+        reptesH: "Per què truquen a un altre taller",
+        reptes: [
+          ["La urgència es resol al mapa", "Si la fitxa de Google no diu l'horari real, el telèfon i què repares, la trucada se l'emporta el següent de la llista."],
+          ["La feina bona no es veu", "Un poliment o una lluna ben posada costen d'explicar amb paraules. En vídeo s'entenen en deu segons."],
+          ["Tot arriba la mateixa setmana", "Amb la primera nevada tothom vol canviar pneumàtics. Avisar abans reparteix la feina i t'omple els dies fluixos."],
+        ],
+        feinaH: "Què fem per al sector del motor",
+        feina: [
+          ["xarxes-socials", "Reels del procés", "Abans i després, detalls i explicacions curtes amb la gent del taller. És el contingut que més costa deixar de mirar."],
+          ["seo-sem", "Google Maps i cerques urgents", "Fitxa al dia i anuncis per a lluna, bateria, pneumàtics o el servei que t'interessi més."],
+          ["web-ecommerce", "Web amb cita o catàleg", "Demanar hora amb el model i la matrícula, o un catàleg de vehicles que puguis actualitzar tu."],
+          ["crm-erp-a-mida", "Avisos de revisió i ITV", "Cada client amb el seu cotxe, l'última visita i un recordatori quan toca tornar."],
+          ["chatbots-ia", "Respostes fora d'horari", "Preus orientatius, disponibilitat i cita, encara que tinguis les mans plenes de greix."],
+          ["publicitat-exterior", "Rètols i vehicles retolats", "El teu cotxe de cortesia ja circula per tot el país. Que es vegi de qui és."],
+        ],
+        projectes: [],
+        faqs: [
+          ["Es pot demanar hora indicant el cotxe i l'avaria?", "Sí. Fem un formulari curt amb model, matrícula i què li passa, i si cal una foto. Així saps què t'arriba abans que entri per la porta."],
+          ["Podeu connectar el meu estoc de vehicles amb la web?", "Si el teu programa permet exportar o connectar les dades, sí. Si no, fem un catàleg senzill on puges el cotxe amb fotos, quilòmetres i preu."],
+          ["Molesteu gaire quan veniu a gravar?", "No. Seguim una feina que ja tinguis prevista i gravem mentre treballes. Normalment en una sessió surt material per a diversos vídeos."],
+          ["Funciona fer anuncis per al canvi de pneumàtics?", "Funciona millor si es comença unes setmanes abans del fred. Preparem la campanya a la tardor i ajustem la inversió segons la previsió de neu."],
+        ],
+      },
+      es: {
+        nom: "Automoción y talleres",
+        curt: "negocio",
+        title: "Marketing para talleres y concesionarios en Andorra | Altitud Digital",
+        description: "Marketing para talleres, concesionarios, detailing y lunas de automóvil en Andorra: reels del proceso, Google Maps, cita en línea y catálogo de vehículos. Clientes: Ice Car Center y Tass Glass.",
+        h1: "Marketing para talleres, concesionarios y detailing en Andorra.",
+        intro: "Cuando se enciende un piloto o se rompe una luna, la gente coge el móvil y llama al primero que le parece de fiar. Hacemos que seas tú, y que el resto del año también se acuerden de ti.",
+        cerques: ["taller mecánico andorra la vella", "cambiar luna coche andorra", "detailing andorra", "coches segunda mano andorra", "pneus neige andorre"],
+        reptesH: "Por qué llaman a otro taller",
+        reptes: [
+          ["La urgencia se resuelve en el mapa", "Si la ficha de Google no dice el horario real, el teléfono y qué reparas, la llamada se la lleva el siguiente de la lista."],
+          ["El buen trabajo no se ve", "Un pulido o una luna bien puesta cuestan de explicar con palabras. En vídeo se entienden en diez segundos."],
+          ["Todo llega la misma semana", "Con la primera nevada todo el mundo quiere cambiar neumáticos. Avisar antes reparte el trabajo y te llena los días flojos."],
+        ],
+        feinaH: "Qué hacemos para el sector del motor",
+        feina: [
+          ["xarxes-socials", "Reels del proceso", "Antes y después, detalles y explicaciones cortas con la gente del taller. Es el contenido que más cuesta dejar de mirar."],
+          ["seo-sem", "Google Maps y búsquedas urgentes", "Ficha al día y anuncios para luna, batería, neumáticos o el servicio que más te interese."],
+          ["web-ecommerce", "Web con cita o catálogo", "Pedir hora con el modelo y la matrícula, o un catálogo de vehículos que puedas actualizar tú."],
+          ["crm-erp-a-mida", "Avisos de revisión e ITV", "Cada cliente con su coche, la última visita y un recordatorio cuando toca volver."],
+          ["chatbots-ia", "Respuestas fuera de horario", "Precios orientativos, disponibilidad y cita, aunque tengas las manos llenas de grasa."],
+          ["publicitat-exterior", "Rótulos y vehículos rotulados", "Tu coche de cortesía ya circula por todo el país. Que se vea de quién es."],
+        ],
+        projectes: [],
+        faqs: [
+          ["¿Se puede pedir hora indicando el coche y la avería?", "Sí. Hacemos un formulario corto con modelo, matrícula y qué le pasa, y si hace falta una foto. Así sabes qué te llega antes de que entre por la puerta."],
+          ["¿Podéis conectar mi stock de vehículos con la web?", "Si tu programa permite exportar o conectar los datos, sí. Si no, hacemos un catálogo sencillo donde subes el coche con fotos, kilómetros y precio."],
+          ["¿Molestáis mucho cuando venís a grabar?", "No. Seguimos un trabajo que ya tengas previsto y grabamos mientras trabajas. Normalmente de una sesión sale material para varios vídeos."],
+          ["¿Funciona hacer anuncios para el cambio de neumáticos?", "Funciona mejor si se empieza unas semanas antes del frío. Preparamos la campaña en otoño y ajustamos la inversión según la previsión de nieve."],
+        ],
+      },
+    },
+  },
+  {
+    slug: "marqueting-llar-decoracio-andorra",
+    pde: "comerc",
+    imatge: `${R}/maisons-du-monde.webp`,
+    pos: "50% 45%",
+    reels: ["maisons-du-monde", "relaxia", "mobalpa", "ferreteria-principat"],
+    text: {
+      ca: {
+        nom: "Llar i decoració",
+        curt: "comerç",
+        title: "Màrqueting per a botigues de mobles i decoració a Andorra | Altitud Digital",
+        description: "Màrqueting per a mobles, cuines, matalassos, decoració i ferreteries d'Andorra: reels a la botiga, catàleg, campanyes i cita a l'exposició. Clients: Maisons du Monde, Mobalpa i Relaxia.",
+        h1: "Màrqueting per a llar, mobles i decoració a Andorra.",
+        intro: "Un sofà, una cuina o un matalàs no es compren per impuls. La gent hi dona voltes durant setmanes, i nosaltres fem que hi pensi amb la teva botiga al cap.",
+        cerques: ["botiga mobles andorra", "matalassos andorra", "cocinas a medida andorra", "decoració nadal andorra", "magasin meubles andorre"],
+        reptesH: "Una compra lenta amb molts dubtes pel mig",
+        reptes: [
+          ["Primer miren, després visiten", "Desen idees al mòbil i comparen mides. Si no poden veure què tens, passen per l'exposició d'un altre."],
+          ["El producte necessita context", "Un moble sobre fons blanc no diu res. En una habitació de veritat, amb algú que l'explica, sí."],
+          ["Entre la visita i la compra passen dies", "Qui se'n va amb un «m'ho penso» sovint no torna perquè ningú no li ha escrit."],
+        ],
+        feinaH: "Què fem per a botigues de llar i decoració",
+        feina: [
+          ["audiovisual", "Vídeo a l'exposició", "Recorreguts, consells de l'equip i novetats de temporada, gravats a la teva botiga."],
+          ["xarxes-socials", "Instagram i reels amb idees", "Com triar un matalàs, com aprofitar una cuina petita. Contingut que la gent es desa."],
+          ["web-ecommerce", "Catàleg amb mides i cita", "Fitxes clares, disponibilitat i un botó per reservar una visita amb un assessor."],
+          ["email-marketing", "Seguiment del pressupost", "Un correu a temps amb el que van mirar, i un altre quan hi ha una bona ocasió."],
+          ["seo-sem", "Google Ads per intenció", "Anuncis per a qui ja busca «cuina a mida» o «canapè 150», amb una zona i un pressupost controlats."],
+          ["fotografia-producte-ia", "Ambients amb IA", "El teu producte real en diferents ambients, sense haver de muntar cada habitació."],
+        ],
+        projectes: [["henkan", "Web, fotografia i SEO per a un estudi d'interiorisme de la Massana."]],
+        faqs: [
+          ["He de vendre en línia si venc mobles o cuines?", "No sempre. En productes a mida, el més útil és un bon catàleg i demanar cita. En parament, tèxtil o ferreteria, la botiga online té més sentit."],
+          ["Qui surt als vídeos?", "Preferiblement algú de l'equip, perquè dona confiança. L'ajudem amb el guió i a deixar-se anar. Si no hi ha ningú que vulgui, ho resolem amb veu en off i imatges del producte."],
+          ["Formo part d'una cadena. Podeu adaptar-vos a la seva imatge?", "Sí. Treballem amb el manual de marca que tinguis i fem contingut local: la teva botiga, el teu equip i les teves dates."],
+          ["Quines campanyes funcionen durant l'any?", "Nadal, rebaixes, canvi d'armari i l'època de mudances d'estiu solen ser bons moments. Preparem un calendari anual i decidim on val la pena invertir."],
+        ],
+      },
+      es: {
+        nom: "Hogar y decoración",
+        curt: "comercio",
+        title: "Marketing para tiendas de muebles y decoración en Andorra | Altitud Digital",
+        description: "Marketing para muebles, cocinas, colchones, decoración y ferreterías de Andorra: reels en la tienda, catálogo, campañas y cita en la exposición. Clientes: Maisons du Monde, Mobalpa y Relaxia.",
+        h1: "Marketing para hogar, muebles y decoración en Andorra.",
+        intro: "Un sofá, una cocina o un colchón no se compran por impulso. La gente le da vueltas durante semanas, y nosotros hacemos que lo piense con tu tienda en la cabeza.",
+        cerques: ["tienda muebles andorra", "colchones andorra", "cocinas a medida andorra", "decoración navidad andorra", "magasin meubles andorre"],
+        reptesH: "Una compra lenta con muchas dudas por medio",
+        reptes: [
+          ["Primero miran, después visitan", "Guardan ideas en el móvil y comparan medidas. Si no pueden ver lo que tienes, pasan por la exposición de otro."],
+          ["El producto necesita contexto", "Un mueble sobre fondo blanco no dice nada. En una habitación de verdad, con alguien que lo explica, sí."],
+          ["Entre la visita y la compra pasan días", "Quien se va con un «me lo pienso» muchas veces no vuelve porque nadie le ha escrito."],
+        ],
+        feinaH: "Qué hacemos para tiendas de hogar y decoración",
+        feina: [
+          ["audiovisual", "Vídeo en la exposición", "Recorridos, consejos del equipo y novedades de temporada, grabados en tu tienda."],
+          ["xarxes-socials", "Instagram y reels con ideas", "Cómo elegir un colchón, cómo aprovechar una cocina pequeña. Contenido que la gente se guarda."],
+          ["web-ecommerce", "Catálogo con medidas y cita", "Fichas claras, disponibilidad y un botón para reservar una visita con un asesor."],
+          ["email-marketing", "Seguimiento del presupuesto", "Un correo a tiempo con lo que miraron, y otro cuando hay una buena ocasión."],
+          ["seo-sem", "Google Ads por intención", "Anuncios para quien ya busca «cocina a medida» o «canapé 150», con una zona y un presupuesto controlados."],
+          ["fotografia-producte-ia", "Ambientes con IA", "Tu producto real en distintos ambientes, sin tener que montar cada habitación."],
+        ],
+        projectes: [["henkan", "Web, fotografía y SEO para un estudio de interiorismo de La Massana."]],
+        faqs: [
+          ["¿Tengo que vender en línea si vendo muebles o cocinas?", "No siempre. En productos a medida, lo más útil es un buen catálogo y pedir cita. En menaje, textil o ferretería, la tienda online tiene más sentido."],
+          ["¿Quién sale en los vídeos?", "Preferiblemente alguien del equipo, porque da confianza. Le ayudamos con el guion y a soltarse. Si no hay nadie que quiera, lo resolvemos con voz en off e imágenes del producto."],
+          ["Formo parte de una cadena. ¿Podéis adaptaros a su imagen?", "Sí. Trabajamos con el manual de marca que tengas y hacemos contenido local: tu tienda, tu equipo y tus fechas."],
+          ["¿Qué campañas funcionan durante el año?", "Navidad, rebajas, cambio de armario y la época de mudanzas de verano suelen ser buenos momentos. Preparamos un calendario anual y decidimos dónde vale la pena invertir."],
+        ],
+      },
+    },
+  },
+  {
+    slug: "comunicacio-entitats-institucions-andorra",
+    imatge: `${P}/projecte-vida.jpg`,
+    sensePde: true,
+    reels: ["fah", "ciutadans-compromesos"],
+    text: {
+      ca: {
+        nom: "Entitats i institucions",
+        curt: "projecte",
+        title: "Comunicació per a entitats, associacions i institucions a Andorra | Altitud Digital",
+        description: "Comunicació per a associacions, federacions, institucions i partits d'Andorra: campanyes de carrer, vídeo, web i xarxes. Hem treballat amb Projecte Vida, la FAE, la FAH i Ciutadans Compromesos.",
+        h1: "Comunicació per a entitats i institucions d'Andorra.",
+        intro: "Quan el missatge és per a tot un país, ha de ser clar per a tothom: l'avi, l'adolescent i qui acaba d'arribar. L'ordenem i el portem al carrer, al mòbil i a la premsa.",
+        cerques: ["associacions andorra", "fer-se voluntari andorra", "ajuda addiccions andorra", "federació andorrana inscripcions", "eleccions comunals andorra"],
+        reptesH: "Missatges importants que passen desapercebuts",
+        reptes: [
+          ["Massa informació en un sol cartell", "Logotips, dates, lemes i telèfons competint. Al carrer hi ha dos segons, i només hi cap una idea."],
+          ["Molts públics i un sol pressupost", "Cal decidir a qui es parla primer. Intentar arribar a tothom amb la mateixa peça acostuma a no arribar a ningú."],
+          ["Quan s'acaba la campanya, no en queda res", "Sense una pàgina, un vídeo i dades, l'any següent es torna a començar de zero."],
+        ],
+        feinaH: "Què fem per a entitats i institucions",
+        feina: [
+          ["publicitat-exterior", "Campanyes de carrer", "Concepte, lema i disseny de cartells i marquesines, pensats per llegir-se caminant."],
+          ["audiovisual", "Vídeo i entrevistes", "Testimonis, actes i peces curtes, amb subtítols per a qui mira sense so."],
+          ["web-ecommerce", "Web clara i accessible", "Tràmits, actes i documents fàcils de trobar, amb bon contrast i textos entenedors."],
+          ["xarxes-socials", "Xarxes amb criteri", "Un calendari compartit, aprovació prèvia i un protocol per als comentaris delicats."],
+          ["crm-erp-a-mida", "Socis, llicències i quotes", "Un programa a mida per deixar enrere els fulls de càlcul, com el de la Federació d'Esquí."],
+          ["formacions-ia", "Formació per a l'equip", "Sessions pràctiques perquè pugueu mantenir els canals vosaltres mateixos."],
+        ],
+        projectes: [
+          ["projecte-vida", "Dues campanyes de cartells al carrer: «El temps vola» i «L'addicció no té una cara concreta»."],
+          ["federacio-andorrana-d-esqui", "Web i programa de gestió de llicències per a la federació que impulsa els esports de neu."],
+        ],
+        faqs: [
+          ["Treballeu amb partits polítics?", "Sí, com a professionals de la comunicació. Hi posem el vídeo, el disseny i l'estratègia de canals; el contingut i les idees són del client."],
+          ["Podeu adaptar-vos als nostres tràmits de contractació?", "Sí. Preparem pressupostos detallats per partides, amb terminis i responsables, perquè els pugueu presentar a junta o a l'administració."],
+          ["Teniu en compte l'accessibilitat?", "Sí: contrast, mida de lletra, subtítols, textos alternatius i llenguatge entenedor. Si necessiteu complir una norma concreta, digueu-nos-ho a l'inici i ho treballem des del disseny."],
+          ["Tenim poc pressupost. Per on comencem?", "Per una sola idea ben dita i un sol lloc on enviar la gent. Després decidim si el millor canal és el carrer, les xarxes o els mitjans."],
+        ],
+      },
+      es: {
+        nom: "Entidades e instituciones",
+        curt: "proyecto",
+        title: "Comunicación para entidades, asociaciones e instituciones en Andorra | Altitud Digital",
+        description: "Comunicación para asociaciones, federaciones, instituciones y partidos de Andorra: campañas de calle, vídeo, web y redes. Hemos trabajado con Projecte Vida, la FAE, la FAH y Ciutadans Compromesos.",
+        h1: "Comunicación para entidades e instituciones de Andorra.",
+        intro: "Cuando el mensaje es para todo un país, tiene que ser claro para todos: el abuelo, el adolescente y quien acaba de llegar. Lo ordenamos y lo llevamos a la calle, al móvil y a la prensa.",
+        cerques: ["asociaciones andorra", "hacerse voluntario andorra", "ayuda adicciones andorra", "federació andorrana inscripcions", "eleccions comunals andorra"],
+        reptesH: "Mensajes importantes que pasan desapercibidos",
+        reptes: [
+          ["Demasiada información en un solo cartel", "Logotipos, fechas, lemas y teléfonos compitiendo. En la calle hay dos segundos, y solo cabe una idea."],
+          ["Muchos públicos y un solo presupuesto", "Hay que decidir a quién se habla primero. Intentar llegar a todos con la misma pieza suele no llegar a nadie."],
+          ["Cuando acaba la campaña, no queda nada", "Sin una página, un vídeo y datos, al año siguiente se vuelve a empezar de cero."],
+        ],
+        feinaH: "Qué hacemos para entidades e instituciones",
+        feina: [
+          ["publicitat-exterior", "Campañas de calle", "Concepto, lema y diseño de carteles y marquesinas, pensados para leerse caminando."],
+          ["audiovisual", "Vídeo y entrevistas", "Testimonios, actos y piezas cortas, con subtítulos para quien mira sin sonido."],
+          ["web-ecommerce", "Web clara y accesible", "Trámites, actos y documentos fáciles de encontrar, con buen contraste y textos comprensibles."],
+          ["xarxes-socials", "Redes con criterio", "Un calendario compartido, aprobación previa y un protocolo para los comentarios delicados."],
+          ["crm-erp-a-mida", "Socios, licencias y cuotas", "Un programa a medida para dejar atrás las hojas de cálculo, como el de la Federació d'Esquí."],
+          ["formacions-ia", "Formación para el equipo", "Sesiones prácticas para que podáis mantener los canales vosotros mismos."],
+        ],
+        projectes: [
+          ["projecte-vida", "Dos campañas de carteles en la calle: «El temps vola» y «L'addicció no té una cara concreta»."],
+          ["federacio-andorrana-d-esqui", "Web y programa de gestión de licencias para la federación que impulsa los deportes de nieve."],
+        ],
+        faqs: [
+          ["¿Trabajáis con partidos políticos?", "Sí, como profesionales de la comunicación. Ponemos el vídeo, el diseño y la estrategia de canales; el contenido y las ideas son del cliente."],
+          ["¿Podéis adaptaros a nuestros trámites de contratación?", "Sí. Preparamos presupuestos detallados por partidas, con plazos y responsables, para que los podáis presentar en junta o en la administración."],
+          ["¿Tenéis en cuenta la accesibilidad?", "Sí: contraste, tamaño de letra, subtítulos, textos alternativos y lenguaje comprensible. Si tenéis que cumplir una norma concreta, decídnoslo al principio y lo trabajamos desde el diseño."],
+          ["Tenemos poco presupuesto. ¿Por dónde empezamos?", "Por una sola idea bien dicha y un solo sitio al que enviar a la gente. Después decidimos si el mejor canal es la calle, las redes o los medios."],
+        ],
+      },
+    },
+  },
 ];
 
 /** Les immobiliàries ja tenen pàgina pròpia dins de serveis: hi enllacem en lloc de duplicar-la */
@@ -660,6 +892,8 @@ export const findSector = (slug: string) => sectors.find((s) => s.slug === slug)
 export const findSectorEs = (slugEs: string) => sectors.find((s) => SECTOR_ES[s.slug] === slugEs);
 /** Projectes que no surten a les targetes però que també són d'un sector */
 const ALTRES_PROJECTES: Record<string, string> = {
+  "federacio-andorrana-d-esqui": "marqueting-esport-gimnasos-andorra",
+  "henkan": "marqueting-construccio-reformes-andorra",
   "la-casa": "marqueting-restaurants-andorra",
   "enzo-poulat": "marqueting-esport-gimnasos-andorra",
   "paula-ayet": "marqueting-esport-gimnasos-andorra",
@@ -669,7 +903,7 @@ const ALTRES_PROJECTES: Record<string, string> = {
 /** Pàgina de sector d'un projecte (per enllaçar-hi des de la seva fitxa) */
 export const sectorDeProjecte = (projecte: string): string | null => {
   if (["global-house", "perfect-home"].includes(projecte)) return IMMOBILIARIES.href;
-  const s = findSector(ALTRES_PROJECTES[projecte] ?? "") ?? sectors.find((q) => q.text.ca.projectes[0][0] === projecte) ?? sectors.find((q) => q.text.ca.projectes.some(([slug]) => slug === projecte));
+  const s = findSector(ALTRES_PROJECTES[projecte] ?? "") ?? sectors.find((q) => q.text.ca.projectes[0]?.[0] === projecte) ?? sectors.find((q) => q.text.ca.projectes.some(([slug]) => slug === projecte));
   return s ? sectorHref(s.slug) : null;
 };
 
