@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Reel } from "@/data/mocks/reels";
 
 /** Targeta de reel: mòbil dibuixat amb el millor fotograma; en passar-hi el cursor es reprodueix el reel sencer */
@@ -8,6 +8,19 @@ export const ReelCard = ({ r, etiquetaIa = "Fet amb IA" }: { r: Reel; etiquetaIa
   const video = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
+
+  // A l'ordinador, quan la targeta es veu, es llegeix la capçalera del vídeo (pocs KB) perquè arrenqui de seguida
+  useEffect(() => {
+    const v = video.current;
+    if (!v || !window.matchMedia("(hover: hover)").matches) return;
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      v.preload = "metadata";
+      io.disconnect();
+    });
+    io.observe(v);
+    return () => io.disconnect();
+  }, []);
 
   const play = () => {
     const v = video.current;

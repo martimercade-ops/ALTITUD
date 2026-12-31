@@ -36,7 +36,8 @@ function ScrollController() {
     ).matches;
     const lenis = new Lenis({
       smoothWheel: !reduceMotion,
-      lerp: 0.08,
+      // Més alt = respon abans a la roda (0.08 es notava pesat)
+      lerp: 0.14,
     });
     (window as typeof window & { lenis: Lenis }).lenis = lenis;
     setLenis(lenis);

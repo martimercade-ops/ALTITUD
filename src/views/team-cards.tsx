@@ -4,7 +4,7 @@ import Image from "next/image";
 import type { TeamMember } from "@/views/team";
 
 /** Targeta d'una persona: s'inclina seguint el ratolí i la foto s'apropa */
-export const TeamCard = ({ m }: { m: TeamMember }) => {
+export const TeamCard = ({ m, priority = false }: { m: TeamMember; priority?: boolean }) => {
   const move = (e: React.PointerEvent<HTMLElement>) => {
     const r = e.currentTarget.getBoundingClientRect();
     e.currentTarget.style.setProperty("--tx", (((e.clientX - r.left) / r.width - 0.5) * 2).toFixed(3));
@@ -23,6 +23,7 @@ export const TeamCard = ({ m }: { m: TeamMember }) => {
           fill
           sizes="(max-width: 640px) 92vw, (max-width: 1280px) 30vw, 18vw"
           quality={90}
+          priority={priority}
           className="membre-foto object-cover"
         />
         <span aria-hidden="true" className="membre-brill" />

@@ -36,19 +36,20 @@ export interface PreloaderProps {
 }
 
 const HOLD_AT = 0.72;
-const MAX_WAIT = 1800;
+/** Espera màxima: la introducció no ha de fer esperar ningú (en total, cap a 1 segon) */
+const MAX_WAIT = 450;
 const WARM_BUDGET = 3000;
 
-const CARD_LEAD = 60;
-const CARD_INTERVAL = 120;
-const FINALE_HOLD = 160;
+const CARD_LEAD = 0;
+const CARD_INTERVAL = 50;
+const FINALE_HOLD = 60;
 
 const FILL_CONFIG = { tension: 90, friction: 30 };
-const FINISH_CONFIG = { tension: 220, friction: 30, clamp: true };
-const HANDOFF_CONFIG = { tension: 210, friction: 34, clamp: true };
-const CARD_CONFIG = { tension: 190, friction: 24 };
-const EXPAND_CONFIG = { tension: 120, friction: 18, clamp: true };
-const LEAVE_CONFIG = { tension: 320, friction: 30, clamp: true };
+const FINISH_CONFIG = { tension: 700, friction: 40, clamp: true };
+const HANDOFF_CONFIG = { tension: 520, friction: 44, clamp: true };
+const CARD_CONFIG = { tension: 420, friction: 30 };
+const EXPAND_CONFIG = { tension: 420, friction: 36, clamp: true };
+const LEAVE_CONFIG = { tension: 700, friction: 40, clamp: true };
 const RELEASE_AT = 0.35;
 
 const DECORATIVE_TEXT = "before:content-[attr(data-text)]";
@@ -84,7 +85,9 @@ export const Preloader = ({
       vist = sessionStorage.getItem("altitud-intro") === "1";
       sessionStorage.setItem("altitud-intro", "1");
     } catch {}
-    if (!isRobotView() && !vist && !introLleugera()) return;
+    // Connexió lenta: qui ja ha esperat més d'un segon veu la web directament
+    const tard = performance.now() > 1200;
+    if (!isRobotView() && !vist && !tard && !introLleugera()) return;
     markHandoff();
     setGone(true);
   }, []);
@@ -215,8 +218,8 @@ export const Preloader = ({
   useEffect(() => {
     let cancelled = false;
     const creep = window.setInterval(() => {
-      setTarget((value) => (value >= HOLD_AT ? value : value + 0.12));
-    }, 240);
+      setTarget((value) => (value >= HOLD_AT ? value : value + 0.18));
+    }, 80);
 
     const finish = () => {
       if (!cancelled) setLoaded(true);

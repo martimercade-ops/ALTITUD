@@ -239,7 +239,7 @@ export const ProjectsList = ({ projects }: { projects: Project[] }) => {
       {tag !== XARXES && (
       <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
         {shown.map((p, i) => (
-          <Reveal key={p.slug} as="li" className="reveal-up" style={{ transitionDelay: `${(i % 4) * 80}ms` }}>
+          <Reveal key={p.slug} as="li" className={i < 3 ? "" : "reveal-up"} style={i < 3 ? undefined : { transitionDelay: `${(i % 3) * 60}ms` }}>
             <ProjectCard p={p} priority={i < 3} ux={tag === "UX/UI"} />
           </Reveal>
         ))}

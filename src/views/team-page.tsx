@@ -37,7 +37,7 @@ export const TeamPageView = () => {
 
         {/* L'equip en una fila */}
         <section aria-label={t("Membres de l'equip")} className="mx-auto max-w-[88rem] px-5 pb-24 pt-10 md:px-8 md:pt-14">
-          <TeamGrid members={members} />
+          <TeamGrid members={members} priority />
         </section>
 
         <Formacio />

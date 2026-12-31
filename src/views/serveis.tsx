@@ -73,7 +73,7 @@ export const ServeisView = () => {
                   {list.map((s, i) => {
                     n += 1;
                     return (
-                      <Reveal key={s.slug} as="li" className="reveal-up" style={{ transitionDelay: `${(i % 3) * 80}ms` }}>
+                      <Reveal key={s.slug} as="li" className={n <= 3 ? "" : "reveal-up"} style={n <= 3 ? undefined : { transitionDelay: `${(i % 3) * 60}ms` }}>
                         <Link
                           href={h(serviceHref(s.slug))}
                           className="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl bg-[#0b1424] p-6 text-white"
