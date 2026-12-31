@@ -36,7 +36,7 @@ export const MobileMenu = ({ items, cta, label }: MobileMenuProps) => {
   const close = () => setOpen(false);
 
   return (
-    <div className="md:hidden">
+    <div className="min-[1260px]:hidden">
       <button
         type="button"
         aria-expanded={open}
@@ -113,7 +113,7 @@ export const MobileMenu = ({ items, cta, label }: MobileMenuProps) => {
                               tabIndex={isOpen ? 0 : -1}
                               className="flex items-center justify-between rounded-2xl bg-accent-lime px-4 py-3 text-[15px] font-medium text-black"
                             >
-                              <Tx>Veure tots els serveis</Tx> <span aria-hidden="true">→</span>
+                              <Tx>{item.label === t("Per sector") ? "Veure tots els sectors" : "Veure tots els serveis"}</Tx> <span aria-hidden="true">→</span>
                             </a>
                           </li>
                           {item.children!.map((child) => (

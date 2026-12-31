@@ -7,6 +7,7 @@ import { projectHref, projects } from "@/data/mocks/projects";
 import { serviceHref, services } from "@/data/mocks/services";
 import { landingEsHref, landingsEs } from "@/data/landings-es";
 import { alternates } from "@/i18n/config";
+import { sectorHref, sectors } from "@/data/sectors";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -70,6 +71,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.8,
     },
+    ...["/sectors", "/es/sectores", ...sectors.flatMap((s) => [sectorHref(s.slug), sectorHref(s.slug, "es")])].map((u) => ({
+      url: `${siteConfig.url}${u}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     ...services.map((s) => ({
       url: `${siteConfig.url}${serviceHref(s.slug)}`,
       lastModified: new Date(),

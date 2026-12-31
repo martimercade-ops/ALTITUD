@@ -21,6 +21,8 @@ import { setLang, getI18n } from "@/i18n/server";
 import { generateMetadata as pageMetadata } from "@/utils/seo/generate-page-metadata";
 import { META_SERVEI, META } from "@/i18n/meta";
 import type { ReactNode } from "react";
+import { SectorView, SectorsView, TEXTOS_SECTORS } from "@/views/sector";
+import { findSectorEs, sectorHref } from "@/data/sectors";
 
 const Wrap = ({ lang, children }: { lang: Lang; children: ReactNode }) => (
   <LangProvider lang={lang} dict={dictFor(lang)}>
@@ -130,4 +132,20 @@ export const metaFinancaEs = (): Metadata => pageMetadata({ ...financaMeta("es")
 export const PaginaFinancaEs = () => {
   setLang("es");
   return <Wrap lang="es"><FinancaPage lang="es" /></Wrap>;
+};
+
+export const metaSectorsEs = (): Metadata => meta("es", "/sectors", TEXTOS_SECTORS.es.title, TEXTOS_SECTORS.es.description);
+export const metaSectorEs = (slugEs: string): Metadata => {
+  const s = findSectorEs(slugEs);
+  return s ? meta("es", sectorHref(s.slug), s.text.es.title, s.text.es.description) : {};
+};
+export const PaginaSectorsEs = () => {
+  setLang("es");
+  return <Wrap lang="es"><SectorsView /></Wrap>;
+};
+export const PaginaSectorEs = ({ slug }: { slug: string }) => {
+  const s = findSectorEs(slug);
+  if (!s) notFound();
+  setLang("es");
+  return <Wrap lang="es"><SectorView s={s} /></Wrap>;
 };

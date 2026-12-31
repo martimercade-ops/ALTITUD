@@ -77,6 +77,7 @@ export const footerContent: FooterContent = {
       { label: "Qui som", href: "/equip" },
       { label: "Metodologia", href: "/metodologia" },
       { label: "Serveis", href: "/serveis" },
+      { label: "Per sector", href: "/sectors" },
       { label: "Projectes", href: "/projectes" },
       { label: "Ajuts PDE", href: "/ajuts-pde" },
       { label: "Blog", href: "/blog" },

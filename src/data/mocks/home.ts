@@ -10,6 +10,7 @@ import type { ReviewsContent } from "@/views/reviews";
 import type { TeamContent } from "@/views/team";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { serviceHref, services } from "@/data/mocks/services";
+import { sectorsMenu } from "@/data/sectors";
 
 export interface HomeContent {
   nav: SiteNavContent;
@@ -48,6 +49,7 @@ const siteNav: SiteNavContent = {
       href: "/serveis",
       children: services.map((s) => ({ label: s.name, href: serviceHref(s.slug), group: s.group })),
     },
+    { label: "Per sector", href: "/sectors", children: sectorsMenu },
     { label: "Projectes", href: "/projectes" },
     { label: "Blog", href: "/blog" },
     { label: "PDE", href: "/ajuts-pde" },

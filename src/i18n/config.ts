@@ -16,6 +16,7 @@ const BASE: Record<string, Partial<Record<LangAlt, string>>> = {
   "/marti-mercade": { es: "/es/marti-mercade" },
   "/financament": { es: "/es/financiacion" },
   "/agencia-ia-andorra": { es: "/es/blog/agencia-ia-andorra" },
+  "/sectors": { es: "/es/sectores" },
   "/botigues-online-andorra": { es: "/es/tienda-online-andorra" },
 };
 
@@ -33,6 +34,20 @@ export const SERVEI_ES: Record<string, string> = {
   "ia-automatitzacions": "inteligencia-artificial-empresas-andorra",
 };
 
+/** Pàgines per sector (en català i castellà) */
+export const SECTORS_CA = "/sectors";
+export const SECTORS_ES_BASE = "/es/sectores";
+export const SECTOR_ES: Record<string, string> = {
+  "marqueting-restaurants-andorra": "marketing-restaurantes-andorra",
+  "marqueting-hotels-andorra": "marketing-hoteles-andorra",
+  "marqueting-comercos-andorra": "marketing-tiendas-andorra",
+  "marqueting-cliniques-salut-andorra": "marketing-clinicas-salud-andorra",
+  "marqueting-centres-estetica-andorra": "marketing-centros-estetica-andorra",
+  "marqueting-assegurances-gestories-andorra": "marketing-seguros-gestorias-andorra",
+  "marqueting-construccio-reformes-andorra": "marketing-construccion-reformas-andorra",
+  "marqueting-esport-gimnasos-andorra": "marketing-deporte-gimnasios-andorra",
+};
+
 const SERVEIS_PREFIX: Record<LangAlt, string> = { es: "/es/servicios", fr: "/fr/services", en: "/en/services" };
 
 /** Ruta catalana → ruta en l'idioma (o null si no està traduïda) */
@@ -43,6 +58,8 @@ export const rutaTraduida = (ruta: string, lang: LangAlt): string | null => {
     if (lang === "es" && SERVEI_ES[m[1]]) return `/es/${SERVEI_ES[m[1]]}`;
     return `${SERVEIS_PREFIX[lang]}/${m[1]}`;
   }
+  const sec = ruta.match(/^\/sectors\/([a-z0-9-]+)$/);
+  if (sec && lang === "es" && SECTOR_ES[sec[1]]) return `${SECTORS_ES_BASE}/${SECTOR_ES[sec[1]]}`;
   return null;
 };
 
@@ -77,6 +94,7 @@ export const caFromPath = (path: string): string | null => {
   if (langFromPath(p) === "ca") return p;
   for (const [ca, alt] of Object.entries(BASE)) if (Object.values(alt).includes(p)) return ca;
   for (const [slug, es] of Object.entries(SERVEI_ES)) if (p === `/es/${es}`) return `/serveis/${slug}`;
+  for (const [slug, es] of Object.entries(SECTOR_ES)) if (p === `${SECTORS_ES_BASE}/${es}`) return `${SECTORS_CA}/${slug}`;
   const m = p.match(/^\/(?:es\/servicios|fr\/services|en\/services)\/([a-z0-9-]+)$/);
   if (m) return `/serveis/${m[1]}`;
   return null;

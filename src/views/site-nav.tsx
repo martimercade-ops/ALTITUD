@@ -57,14 +57,14 @@ export const SiteNav = ({
       <a href={homeHref} aria-label={brand} className={`${PILL} relative z-[60] gap-2 px-[22px] font-medium md:px-[26px]`}>
         <img src="/assets/altitud/altitud-logo-h.svg" alt="" width={128} height={16} fetchPriority="high" className="block h-[19px] w-auto md:h-[21px]" />
       </a>
-      <nav aria-label={navLabel} className={`${PILL} hidden px-2 md:flex`}>
+      <nav aria-label={navLabel} className={`${PILL} hidden whitespace-nowrap px-2 min-[1260px]:flex`}>
         {items.map((item) =>
           item.children?.length ? (
             <div key={item.href} className="group relative">
               <a
                 href={item.href}
                 aria-haspopup="true"
-                className="flex items-center gap-1.5 rounded-full px-[18px] py-[12px] text-[15px] text-white/80 hover:text-white group-focus-within:text-white"
+                className="flex items-center gap-1.5 rounded-full px-[12px] py-[12px] text-[15px] text-white/80 hover:text-white group-focus-within:text-white min-[1460px]:px-[18px]"
               >
                 {item.label}
                 <svg
@@ -105,9 +105,9 @@ export const SiteNav = ({
             <a
               key={item.href}
               href={item.href}
-              className={`flex items-center gap-2 rounded-full px-[18px] py-[12px] text-[15px] hover:text-white ${
-                item.highlight ? "text-white" : "text-white/80"
-              }`}
+              className={`items-center gap-2 rounded-full px-[12px] py-[12px] text-[15px] hover:text-white min-[1460px]:px-[18px] ${
+                item.href === homeHref ? "hidden min-[1580px]:flex" : "flex"
+              } ${item.highlight ? "text-white" : "text-white/80"}`}
             >
               {item.highlight && (
                 <span aria-hidden="true" className="relative flex h-[7px] w-[7px]">

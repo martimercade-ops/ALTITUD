@@ -4,6 +4,7 @@ import { projects, projectHref } from "@/data/mocks/projects";
 import { services, serviceHref } from "@/data/mocks/services";
 import { landingsEs, landingEsHref } from "@/data/landings-es";
 import { articlesEs, articleEsHref } from "@/data/blog-es";
+import { sectorHref, sectors } from "@/data/sectors";
 
 /**
  * /llms.txt: resum en text pla perquè els assistents d'IA (ChatGPT, Claude, Perplexity,
@@ -51,6 +52,10 @@ ${landingsEs.filter((l) => l.slug).map((l) => `- [${l.h1.replace(/\.$/, "")}](${
 ## Todos los servicios (catalán)
 
 ${services.map((s) => `- [${s.name}](${u(serviceHref(s.slug))}): ${s.short}`).join("\n")}
+
+## Marketing por sector
+
+${sectors.map((s) => `- [${s.text.es.h1.replace(/\.$/, "")}](${u(sectorHref(s.slug, "es"))}): ${s.text.es.description}`).join("\n")}
 
 ## Proyectos y clientes
 

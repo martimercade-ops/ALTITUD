@@ -1483,3 +1483,8 @@ body:has(.panell-app) [role="dialog"][aria-live="polite"] { display: none !impor
 @media (prefers-reduced-motion: reduce) {
   .vt-marca { transition: none; }
 }
+
+/* Cursor del cercador de les pàgines per sector */
+.sector-cursor { animation: sector-cursor 1s steps(1) infinite; }
+@keyframes sector-cursor { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sector-cursor { animation: none; } }

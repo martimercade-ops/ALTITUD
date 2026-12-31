@@ -8,6 +8,7 @@ import { contactContent, footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { projectHref, projects, type Project } from "@/data/mocks/projects";
 import { reels } from "@/data/mocks/reels";
+import { sectorDeProjecte } from "@/data/sectors";
 import { logoDe, REEL_DE } from "@/data/mocks/project-logos";
 import paletes from "@/data/mocks/paletes.json";
 
@@ -891,7 +892,11 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
             ].map(([k, v]) => (
               <div key={k}>
                 <dt className={`${EYEBROW} text-muted-small`}>{k}</dt>
-                <dd className="mt-2 text-base font-light">{v}</dd>
+                <dd className="mt-2 text-base font-light">
+                  {k === "Sector" && sectorDeProjecte(p.slug) ? (
+                    <a href={sectorDeProjecte(p.slug)!} className="underline decoration-black/30 underline-offset-4 hover:decoration-black">{v}</a>
+                  ) : v}
+                </dd>
               </div>
             ))}
           </dl>
