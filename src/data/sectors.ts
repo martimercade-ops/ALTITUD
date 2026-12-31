@@ -536,7 +536,7 @@ export const sectors: Sector[] = [
         projectes: [
           ["kett-projectes", "Una grua treballa a la portada i una casa de pedra s'aixeca totxo a totxo mentre baixes. En quatre idiomes."],
           ["auro-jardiners", "Biblioteca de plantes amb fitxa per espècie i obres explicades fase a fase."],
-          ["henkan", "Web, fotografia i SEO per a un estudi d'interiorisme de la Massana."],
+          ["henkan", "Web, fotografia, vídeo i SEO per a un estudi d'interiorisme de la Massana."],
         ],
         faqs: [
           ["No tinc bones fotos de les obres. Podem començar?", "Sí. Fem una selecció i millorem el que tens, i fotografiem dues o tres obres acabades. Amb pocs projectes ben explicats n'hi ha prou per sortir."],
@@ -571,7 +571,7 @@ export const sectors: Sector[] = [
         projectes: [
           ["kett-projectes", "Una grúa trabaja en la portada y una casa de piedra se levanta ladrillo a ladrillo mientras bajas. En cuatro idiomas."],
           ["auro-jardiners", "Biblioteca de plantas con ficha por especie y obras explicadas fase a fase."],
-          ["henkan", "Web, fotografía y SEO para un estudio de interiorismo de La Massana."],
+          ["henkan", "Web, fotografía, vídeo y SEO para un estudio de interiorismo de La Massana."],
         ],
         faqs: [
           ["No tengo buenas fotos de las obras. ¿Podemos empezar?", "Sí. Hacemos una selección y mejoramos lo que tienes, y fotografiamos dos o tres obras acabadas. Con pocos proyectos bien explicados basta para salir."],
@@ -761,7 +761,7 @@ export const sectors: Sector[] = [
         ],
         projectes: [
           ["relaxia", "Toques un coixí i canvia el sofà. Web i reels per a una botiga de sofàs i matalassos d'Andorra la Vella."],
-          ["henkan", "Web, fotografia i SEO per a un estudi d'interiorisme de la Massana."],
+          ["henkan", "Web, fotografia, vídeo i SEO per a un estudi d'interiorisme de la Massana."],
         ],
         faqs: [
           ["He de vendre en línia si venc mobles o cuines?", "No sempre. En productes a mida, el més útil és un bon catàleg i demanar cita. En parament, tèxtil o ferreteria, la botiga online té més sentit."],
@@ -795,7 +795,7 @@ export const sectors: Sector[] = [
         ],
         projectes: [
           ["relaxia", "Tocas un cojín y cambia el sofá. Web y reels para una tienda de sofás y colchones de Andorra la Vella."],
-          ["henkan", "Web, fotografía y SEO para un estudio de interiorismo de La Massana."],
+          ["henkan", "Web, fotografía, vídeo y SEO para un estudio de interiorismo de La Massana."],
         ],
         faqs: [
           ["¿Tengo que vender en línea si vendo muebles o cocinas?", "No siempre. En productos a medida, lo más útil es un buen catálogo y pedir cita. En menaje, textil o ferretería, la tienda online tiene más sentido."],
