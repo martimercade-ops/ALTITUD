@@ -20,6 +20,52 @@ export interface ArticleCa {
 
 export const articlesCa: ArticleCa[] = [
   {
+    slug: "claude-assessoria-andorra-cas-real",
+    title: "Claude en una assessoria d'Andorra: cas real i 8 tasques per començar | Altitud Digital",
+    description: "Com vam formar les 19 persones d'Advantia en Claude, 8 tasques on una assessoria o gestoria guanya temps i què no s'ha de fer mai amb les dades dels clients.",
+    h1: "Claude en una assessoria: un cas real a Andorra i 8 tasques per començar",
+    date: "2026-12-31",
+    minuts: 7,
+    categoria: "IA",
+    intro: "Entre el novembre i el desembre del 2026 vam formar les 19 persones d'[Advantia Assessors](/projectes/advantia), a Andorra la Vella, perquè treballessin amb Claude, en col·laboració amb Westlabs. Aquí expliquem com ho vam organitzar i per quines tasques començaríem en qualsevol assessoria o gestoria.",
+    seccions: [
+      { h2: "Com vam organitzar la formació", p: ["Una assessoria té tres problemes que no té una botiga: normes que canvien, dades molt delicades i ben poc temps lliure. Per això no vam fer un curs de tot un dia, sinó quatre passos curts:"], li: ["Una sessió en línia amb tot l'equip: què és la IA, què pot fer i què no.", "Protecció de dades abans de tocar res.", "Tallers presencials en grups petits, per àrees: fiscal i comptable, laboral i legal.", "Una jornada final on cadascú va presentar un projecte pensat per a la seva feina."] },
+      { h2: "Primer de tot: què no s'ha de fer", p: ["La IA s'equivoca amb molta seguretat. En una assessoria, això vol dir que hi ha línies que no es creuen:"], li: ["No enviar res a un client sense que una persona ho hagi revisat.", "No donar per bona una norma, un termini o un percentatge sense comprovar-ho a la font oficial.", "No fer servir comptes personals amb dades de clients: calen comptes d'empresa i saber on van les dades.", "No enganxar-hi més dades de les necessàries. Sovint el nom i el número de document no fan cap falta."] },
+      { h2: "8 tasques per on començar", p: ["Són exemples de feines repetitives, fàcils de revisar i amb poc risc. Tria'n dues i deixa la resta per més endavant."], li: ["Convertir un correu llarg d'un client en una llista de què demana i què falta.", "Escriure el primer esborrany d'una resposta, amb el to del despatx.", "Explicar una carta de l'Administració en paraules que el client entengui.", "Fer la llista de documents que cal demanar per a cada tràmit.", "Passar notes d'una reunió a acta, amb tasques i responsables.", "Traduir comunicacions entre català, castellà, francès i anglès.", "Comparar dues versions d'un contracte i marcar què ha canviat.", "Preparar la guia interna d'una tasca que ara només sap fer una persona."] },
+      { h2: "Les eines que més ajuden un equip", p: ["Claude no és només un xat. Per a un equip, el que marca la diferència és el que hi ha al voltant: els projectes, amb les instruccions i els documents de cada àrea; les skills, que desen la manera de fer del despatx perquè tothom treballi igual; i les tasques programades, que preparen un resum el dia que toca.", "A la [fitxa del projecte](/projectes/advantia) hi ha les nou eines que es van treballar, amb un exemple de cadascuna."] },
+      { h2: "Com saber si val la pena", p: ["Abans de començar, apunta quant de temps us porten avui dues o tres tasques. Torna-ho a mirar al cap d'un mes. Si no baixa, o la tasca no era la bona o ningú ho està fent servir, i totes dues coses es poden arreglar.", "L'altra senyal és més senzilla: si l'equip l'obre cada dia sense que ningú li ho demani, funciona."] },
+    ],
+    crida: { href: "/serveis/formacions-ia", label: "Veure les formacions d'IA" },
+    faqs: [
+      { q: "Claude pot substituir un assessor?", a: "No. Pot preparar esborranys, ordenar informació i estalviar feina repetitiva, però el criteri, la revisió i la responsabilitat són de l'assessor." },
+      { q: "És segur fer servir IA amb dades de clients?", a: "Depèn de com es faci. Calen comptes d'empresa, saber on es tracten les dades, fer servir només les imprescindibles i tenir unes normes internes per escrit. Consulta-ho amb qui us porta la protecció de dades." },
+      { q: "Quant dura una formació així?", a: "A Advantia va ser una sessió en línia, tallers en grups petits i una jornada final, repartits en unes dues setmanes. S'adapta a la mida de l'equip." },
+    ],
+  },
+  {
+    slug: "canviar-web-sense-perdre-posicions-google",
+    title: "Canviar de web sense perdre posicions a Google: llista de control | Altitud Digital",
+    description: "Què has de fer abans, el dia i després de publicar una web nova perquè no perdi posicions a Google: redireccions, idiomes, títols, sitemap i Search Console.",
+    h1: "Canviar de web sense perdre posicions a Google: la llista de control",
+    date: "2026-12-31",
+    minuts: 6,
+    categoria: "SEO",
+    intro: "Una web nova pot ser més bonica, més ràpida i, tot i així, rebre menys visites que l'antiga. Gairebé sempre és perquè ningú va explicar a Google què havia canviat. Aquesta és la llista que cal repassar, i a Andorra n'hi ha un punt que se sol oblidar: els idiomes.",
+    seccions: [
+      { h2: "Abans: fes la foto del que ja funciona", p: ["No es pot protegir el que no s'ha mesurat. Abans de tocar res, desa:"], li: ["Les cerques i les pàgines que et porten visites, a Search Console (últims 12 mesos).", "La llista completa d'adreces de la web antiga.", "Els títols i els textos de les pàgines que ja surten bé.", "Les webs que t'enllacen i a quina pàgina ho fan."] },
+      { h2: "L'idioma de la portada importa més del que sembla", p: ["Moltes webs d'Andorra canvien d'idioma principal quan es renoven: la portada passa de castellà a català, o al revés. Per a Google és com canviar el tema de la pàgina més forta que tens.", "Si ho has de fer, fes-ho amb un pla: una portada pròpia per a cada idioma, les etiquetes hreflang ben posades i enllaços clars entre versions. I compta que la versió nova trigarà setmanes o mesos a agafar força."] },
+      { h2: "Una redirecció per a cada pàgina", p: ["Cada adreça antiga ha d'anar a la seva equivalent nova amb una redirecció permanent (301 o 308). Enviar-ho tot a la portada no serveix: Google ho acostuma a tractar com si la pàgina ja no existís.", "Si dues pàgines antigues parlaven del mateix, és el moment d'ajuntar-les en una de sola i més completa."] },
+      { h2: "El dia de la publicació", p: ["Deu minuts de comprovacions que estalvien molts disgustos:"], li: ["Que la web nova no porti cap «noindex» ni un robots.txt de proves.", "Que les redireccions funcionin, provant les 20 adreces més visitades.", "Que cada pàgina tingui el seu títol, la seva descripció i un sol títol principal.", "Que els formularis arribin i les visites es mesurin.", "Que el sitemap nou estigui enviat a Search Console."] },
+      { h2: "Les setmanes següents", p: ["És normal que les posicions ballin durant unes setmanes. El que no és normal és no mirar-ho. Un cop per setmana, revisa a Search Console les pàgines no indexades, els errors 404 i les cerques que han baixat.", "I evita publicar vint pàgines noves de cop: si diverses parlen del mateix, competeixen entre elles i cap no surt bé. T'ho expliquem a la [guia de posicionament SEO a Andorra](/blog/posicionament-seo-andorra)."] },
+    ],
+    crida: { href: "/serveis/web-ecommerce", label: "Veure el servei de disseny web" },
+    faqs: [
+      { q: "Quant de temps triga Google a acceptar una web nova?", a: "Sol necessitar entre unes setmanes i uns quants mesos, segons la mida de la web i els canvis. Amb redireccions ben fetes i sense canvis d'adreces innecessaris, tot va més de pressa." },
+      { q: "He perdut visites després de canviar de web. Es poden recuperar?", a: "Sovint sí. El primer és mirar quines pàgines i cerques han baixat, comprovar les redireccions i veure si algun contingut que funcionava ha desaparegut." },
+      { q: "Puc canviar el disseny sense tocar el SEO?", a: "Sí. Si mantens les adreces, els títols i els textos importants, el canvi de disseny té molt menys risc." },
+    ],
+  },
+  {
     slug: "millor-agencia-marqueting-andorra",
     ruta: "/millor-agencia-marqueting-andorra",
     title: "La millor agència de màrqueting d'Andorra: per què més de 100 empreses trien Altitud Digital",

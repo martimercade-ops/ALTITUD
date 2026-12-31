@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { ProjectView } from "@/views/project";
 import { findProject, projectHref, projectNeighbours, projects } from "@/data/mocks/projects";
+import { titolProjecte } from "@/utils/seo/titol-projecte";
 import { generateMetadata as pageMetadata } from "@/utils/seo/generate-page-metadata";
 
 export const dynamicParams = false;
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
   const project = findProject(slug);
   if (!project) return {};
   return pageMetadata({
-    title: project.seo?.titol ?? `${project.name}: cas d'èxit | Altitud Digital`,
+    title: project.seo?.titol ?? titolProjecte(project),
     description: project.seo?.descripcio ?? `${project.about} ${project.services.join(", ")}.`,
     url: projectHref(project.slug),
   });

@@ -22,6 +22,52 @@ export interface ArticleEs {
 
 export const articlesEs: ArticleEs[] = [
   {
+    slug: "claude-gestoria-andorra-caso-real",
+    title: "Claude en una gestoría de Andorra: caso real y 8 tareas para empezar | Altitud Digital",
+    description: "Cómo formamos a las 19 personas de Advantia en Claude, 8 tareas en las que una gestoría o asesoría gana tiempo y qué no hay que hacer nunca con los datos de los clientes.",
+    h1: "Claude en una gestoría: un caso real en Andorra y 8 tareas para empezar",
+    date: "2026-12-31",
+    minutos: 7,
+    categoria: "IA",
+    intro: "Entre noviembre y diciembre de 2026 formamos a las 19 personas de [Advantia Assessors](/projectes/advantia), en Andorra la Vella, para que trabajaran con Claude, en colaboración con Westlabs. Aquí contamos cómo lo organizamos y por qué tareas empezaríamos en cualquier asesoría o gestoría.",
+    secciones: [
+      { h2: "Cómo organizamos la formación", p: ["Una gestoría tiene tres problemas que no tiene una tienda: normas que cambian, datos muy delicados y muy poco tiempo libre. Por eso no hicimos un curso de un día entero, sino cuatro pasos cortos:"], li: ["Una sesión en línea con todo el equipo: qué es la IA, qué puede hacer y qué no.", "Protección de datos antes de tocar nada.", "Talleres presenciales en grupos pequeños, por áreas: fiscal y contable, laboral y legal.", "Una jornada final en la que cada persona presentó un proyecto pensado para su trabajo."] },
+      { h2: "Antes de nada: lo que no hay que hacer", p: ["La IA se equivoca con mucha seguridad. En una gestoría, eso significa que hay líneas que no se cruzan:"], li: ["No enviar nada a un cliente sin que lo haya revisado una persona.", "No dar por buena una norma, un plazo o un porcentaje sin comprobarlo en la fuente oficial.", "No usar cuentas personales con datos de clientes: hacen falta cuentas de empresa y saber adónde van los datos.", "No pegar más datos de los necesarios. Muchas veces el nombre y el número de documento no hacen ninguna falta."] },
+      { h2: "8 tareas por las que empezar", p: ["Son ejemplos de trabajos repetitivos, fáciles de revisar y con poco riesgo. Elige dos y deja el resto para más adelante."], li: ["Convertir un correo largo de un cliente en una lista de lo que pide y lo que falta.", "Escribir el primer borrador de una respuesta, con el tono del despacho.", "Explicar una carta de la Administración con palabras que el cliente entienda.", "Hacer la lista de documentos que hay que pedir para cada trámite.", "Pasar las notas de una reunión a acta, con tareas y responsables.", "Traducir comunicaciones entre catalán, castellano, francés e inglés.", "Comparar dos versiones de un contrato y marcar qué ha cambiado.", "Preparar la guía interna de una tarea que ahora solo sabe hacer una persona."] },
+      { h2: "Las herramientas que más ayudan a un equipo", p: ["Claude no es solo un chat. Para un equipo, la diferencia está en lo que hay alrededor: los proyectos, con las instrucciones y los documentos de cada área; las skills, que guardan la forma de trabajar del despacho para que todos lo hagan igual; y las tareas programadas, que preparan un resumen el día que toca.", "En la [ficha del proyecto](/projectes/advantia) están las nueve herramientas que se trabajaron, con un ejemplo de cada una."] },
+      { h2: "Cómo saber si merece la pena", p: ["Antes de empezar, apunta cuánto tiempo os llevan hoy dos o tres tareas. Vuelve a mirarlo al cabo de un mes. Si no baja, o la tarea no era la buena o nadie lo está usando, y las dos cosas tienen arreglo.", "La otra señal es más sencilla: si el equipo lo abre cada día sin que nadie se lo pida, funciona."] },
+    ],
+    landing: { href: "/es/cursos-marketing-digital-andorra", label: "Ver las formaciones de IA" },
+    faqs: [
+      { q: "¿Claude puede sustituir a un gestor?", a: "No. Puede preparar borradores, ordenar información y ahorrar trabajo repetitivo, pero el criterio, la revisión y la responsabilidad son del gestor." },
+      { q: "¿Es seguro usar IA con datos de clientes?", a: "Depende de cómo se haga. Hacen falta cuentas de empresa, saber dónde se tratan los datos, usar solo los imprescindibles y tener unas normas internas por escrito. Consúltalo con quien os lleva la protección de datos." },
+      { q: "¿Cuánto dura una formación así?", a: "En Advantia fue una sesión en línea, talleres en grupos pequeños y una jornada final, repartidos en unas dos semanas. Se adapta al tamaño del equipo." },
+    ],
+  },
+  {
+    slug: "cambiar-web-sin-perder-posiciones-google",
+    title: "Cambiar de web sin perder posiciones en Google: lista de control | Altitud Digital",
+    description: "Qué hacer antes, el día y después de publicar una web nueva para que no pierda posiciones en Google: redirecciones, idiomas, títulos, sitemap y Search Console.",
+    h1: "Cambiar de web sin perder posiciones en Google: la lista de control",
+    date: "2026-12-31",
+    minutos: 6,
+    categoria: "SEO",
+    intro: "Una web nueva puede ser más bonita, más rápida y, aun así, recibir menos visitas que la antigua. Casi siempre es porque nadie le explicó a Google qué había cambiado. Esta es la lista que hay que repasar, y en Andorra hay un punto que se suele olvidar: los idiomas.",
+    secciones: [
+      { h2: "Antes: haz la foto de lo que ya funciona", p: ["No se puede proteger lo que no se ha medido. Antes de tocar nada, guarda:"], li: ["Las búsquedas y las páginas que te traen visitas, en Search Console (últimos 12 meses).", "La lista completa de direcciones de la web antigua.", "Los títulos y los textos de las páginas que ya salen bien.", "Las webs que te enlazan y a qué página lo hacen."] },
+      { h2: "El idioma de la portada importa más de lo que parece", p: ["Muchas webs de Andorra cambian de idioma principal al renovarse: la portada pasa de castellano a catalán, o al revés. Para Google es como cambiar el tema de la página más fuerte que tienes.", "Si tienes que hacerlo, hazlo con un plan: una portada propia para cada idioma, las etiquetas hreflang bien puestas y enlaces claros entre versiones. Y cuenta con que la versión nueva tardará semanas o meses en coger fuerza."] },
+      { h2: "Una redirección para cada página", p: ["Cada dirección antigua tiene que ir a su equivalente nueva con una redirección permanente (301 o 308). Enviarlo todo a la portada no sirve: Google suele tratarlo como si la página ya no existiera.", "Si dos páginas antiguas hablaban de lo mismo, es el momento de juntarlas en una sola más completa."] },
+      { h2: "El día de la publicación", p: ["Diez minutos de comprobaciones que ahorran muchos disgustos:"], li: ["Que la web nueva no lleve ningún «noindex» ni un robots.txt de pruebas.", "Que las redirecciones funcionen, probando las 20 direcciones más visitadas.", "Que cada página tenga su título, su descripción y un solo título principal.", "Que los formularios lleguen y las visitas se midan.", "Que el sitemap nuevo esté enviado a Search Console."] },
+      { h2: "Las semanas siguientes", p: ["Es normal que las posiciones bailen durante unas semanas. Lo que no es normal es no mirarlo. Una vez por semana, revisa en Search Console las páginas no indexadas, los errores 404 y las búsquedas que han bajado.", "Y evita publicar veinte páginas nuevas de golpe: si varias hablan de lo mismo, compiten entre ellas y ninguna sale bien. Te lo explicamos en la [guía de posicionamiento SEO en Andorra](/es/blog/posicionamiento-seo-andorra)."] },
+    ],
+    landing: { href: "/es/diseno-web-andorra", label: "Ver el servicio de diseño web" },
+    faqs: [
+      { q: "¿Cuánto tarda Google en aceptar una web nueva?", a: "Suele necesitar entre unas semanas y unos meses, según el tamaño de la web y los cambios. Con redirecciones bien hechas y sin cambios de dirección innecesarios, todo va más rápido." },
+      { q: "He perdido visitas después de cambiar de web. ¿Se pueden recuperar?", a: "A menudo sí. Lo primero es mirar qué páginas y búsquedas han bajado, comprobar las redirecciones y ver si ha desaparecido algún contenido que funcionaba." },
+      { q: "¿Puedo cambiar el diseño sin tocar el SEO?", a: "Sí. Si mantienes las direcciones, los títulos y los textos importantes, el cambio de diseño tiene mucho menos riesgo." },
+    ],
+  },
+  {
     slug: "cuanto-cuesta-pagina-web-andorra",
     title: "¿Cuánto cuesta una página web en Andorra en 2027? Precios orientativos | Altitud Digital",
     description:

@@ -68,6 +68,20 @@ const tipusDe = (servei: string): Tipus => {
   return "altre";
 };
 
+/** Pàgina del servei que correspon a cada capítol */
+const SERVEI: Partial<Record<Tipus, [string, string]>> = {
+  web: ["/serveis/web-ecommerce", "Disseny web a Andorra"],
+  ux: ["/serveis/disseny-ux-ui", "Disseny UX/UI"],
+  foto: ["/serveis/audiovisual", "Producció audiovisual a Andorra"],
+  seo: ["/serveis/seo-sem", "Agència SEO a Andorra"],
+  xarxes: ["/serveis/xarxes-socials", "Agència de xarxes socials a Andorra"],
+  chatbot: ["/serveis/chatbots-ia", "Chatbots amb IA"],
+  botiga: ["/botigues-online-andorra", "Botigues online a Andorra"],
+  identitat: ["/serveis/branding", "Branding i logotips a Andorra"],
+  exterior: ["/serveis/publicitat-exterior", "Publicitat exterior a Andorra"],
+  formacio: ["/serveis/formacions-ia", "Formacions d'IA a Andorra"],
+};
+
 const TEXTOS: Record<Tipus, (n: string) => string> = {
   web: (n) =>
     `Hem dissenyat i programat el web de ${n} pensant primer en qui el visita: què busca, per on entra i on ha d'acabar. Estructura clara, textos que s'entenen, càrrega ràpida i un disseny que funciona igual de bé al mòbil que a l'ordinador.`,
@@ -940,6 +954,11 @@ export const ProjectView = ({ project: p, prev, next }: ProjectViewProps) => {
                   <span className="cas-num block text-[5rem] font-extralight leading-none tracking-tighter md:text-[7rem]">{pad(i + 1)}</span>
                   <h3 className="mt-4 text-[2rem] font-light leading-tight tracking-tight sm:text-[2.5rem]">{k.titol}</h3>
                   <p className="mt-5 max-w-md text-lg leading-relaxed text-black/60">{k.text}</p>
+                  {SERVEI[k.tipus] && (
+                    <Link href={SERVEI[k.tipus]![0]} className="mt-6 inline-flex items-center gap-2 border-b border-black/25 pb-1 text-sm font-medium transition-colors hover:border-black">
+                      {SERVEI[k.tipus]![1]} <span aria-hidden="true">→</span>
+                    </Link>
+                  )}
                 </div>
                 <div className={`cas-visual ${k.tipus !== "ux" && i % 2 ? "lg:order-1" : ""}`}>{visualDe(k.tipus, p, c)}</div>
               </article>

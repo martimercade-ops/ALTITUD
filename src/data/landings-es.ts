@@ -122,6 +122,7 @@ export const landingsEs: LandingEs[] = [
         { h2: "Qué hace diferente el SEO en Andorra", p: ["Andorra es un mercado pequeño y multilingüe: la misma persona busca en catalán, castellano o francés, y los turistas en inglés. Hay menos competencia que en Barcelona, pero también menos búsquedas, así que cada posición cuenta. El mejor SEO en Andorra trabaja los idiomas que usa tu cliente y el SEO local de cada parroquia."] },
         { h2: "Lo que debe incluir un buen posicionamiento SEO", p: ["Sin estas bases, no hay posicionamiento estable:"], li: ["Auditoría técnica: velocidad, indexación, errores y datos estructurados.", "Palabras clave reales de Andorra, en varios idiomas.", "Páginas de servicio y artículos útiles escritos por personas.", "Ficha de Google Business optimizada para salir en Google Maps.", "Informes mensuales con Search Console, con acceso a tus datos."] },
         { h2: "Qué preguntar antes de contratar una agencia SEO", p: ["Pide siempre:"], li: ["Ejemplos de webs de Andorra que haya posicionado.", "Qué hará el primer mes y qué resultados esperar a los 3 y 6 meses.", "Si tendrás acceso a Search Console y Analytics.", "Si el contrato te ata o puedes salir cuando quieras."] },
+        { h2: "Agencia GEO en Andorra: salir en ChatGPT y en la IA de Google", p: ["Cada vez más clientes preguntan a ChatGPT, a Gemini o a la IA de Google antes de mirar ninguna web. El GEO es el trabajo para que te citen a ti: textos concretos, datos estructurados, reseñas y menciones fuera de tu página. Lo incluimos en el servicio de SEO, y lo explicamos paso a paso en la [guía de GEO](/es/blog/geo-posicionamiento-ia)."] },
         { h2: "¿Quieres empezar por tu cuenta?", p: ["Lee nuestra [guía de posicionamiento SEO en Andorra](/es/blog/posicionamiento-seo-andorra). Si necesitas clientes ya, puedes combinarlo con [campañas de Google Ads y Meta Ads](/es/publicidad-online-andorra), y mira si te corresponden las [ayudas PDE](/es/ayudas-pde-andorra)."] },
       ],
     },
@@ -252,6 +253,7 @@ export const landingsEs: LandingEs[] = [
         { h2: "Estrategia antes que publicaciones", p: ["Publicar por publicar no sirve. Una buena agencia empieza analizando tu negocio, tu cliente y tu competencia en Andorra, y define qué vas a contar, a quién y con qué objetivo. Pide ver un calendario de contenidos antes de empezar."] },
         { h2: "Contenido grabado en tu negocio", p: ["El contenido que mejor funciona es el real: tu equipo, tu local, tu producto. Pregunta si la agencia viene a grabar, cuántas sesiones al mes incluye y quién edita los vídeos."] },
         { h2: "Community management de verdad", p: ["Responder comentarios y mensajes rápido y con el tono de tu marca genera confianza y ventas. Pregunta quién lo hace, en qué horario y cómo te avisan cuando un mensaje necesita tu respuesta."] },
+        { h2: "Contenido y anuncios, juntos", p: ["El contenido construye marca; los anuncios te ponen delante de gente nueva. Una buena agencia combina los dos y separa claramente lo que cobra ella de lo que se invierte en Meta. Mira cómo trabajamos la [publicidad en Google Ads y Meta Ads](/es/publicidad-online-andorra)."] },
         { h2: "Informes que se entiendan", p: ["Cada mes deberías recibir un resumen claro: alcance, interacciones, mensajes y contactos, y qué se va a cambiar para mejorar. Si solo te hablan de «likes», pregunta cómo se traduce eso en clientes."] },
       ],
     },
@@ -297,6 +299,16 @@ export const landingsEs: LandingEs[] = [
       paragraphs: [
         "Con presupuestos de Andorra, cada euro cuenta. Antes de lanzar nada, revisamos qué buscan tus clientes, cuánto cuesta cada clic y qué página van a ver cuando hagan clic. Si la web no está preparada, te lo decimos.",
         "Trabajamos con campañas pequeñas que crecen cuando demuestran que funcionan. La inversión en anuncios la pagas directamente a Google o a Meta, y tienes acceso a las cuentas en todo momento.",
+      ],
+    },
+    guia: {
+      title: "¿Google Ads o Meta Ads? Cómo decidir en Andorra",
+      seccions: [
+        { h2: "Google Ads, cuando ya te están buscando", p: ["Si alguien escribe «fontanero urgente Escaldes» o «dentista Andorra la Vella», quiere resolverlo hoy. Una agencia de Google Ads en Andorra tiene que hacer que salgas tú en ese momento, y que no pagues por búsquedas que no te traen clientes."] },
+        { h2: "Meta Ads, cuando todavía no te conocen", p: ["Instagram y Facebook sirven para que te descubran: una apertura, un producto nuevo, una promoción o una marca que empieza. Funcionan mucho mejor con buen vídeo, y por eso los coordinamos con nuestra [agencia de redes sociales](/es/redes-sociales-andorra)."] },
+        { h2: "Un país pequeño se segmenta de otra manera", p: ["En Andorra el público se agota rápido si no se trabaja bien:"], li: ["Anuncios propios para catalán, castellano y francés, no traducidos a medias.", "Zonas separadas: residentes, Alt Urgell y Cerdanya, sur de Francia y turistas que preparan el viaje.", "Varios anuncios en rotación, porque la misma gente los ve muchas veces.", "Más inversión en temporada alta y menos cuando no toca."] },
+        { h2: "La página a la que llega el clic", p: ["Enviar el tráfico a la portada es tirar parte del presupuesto. Cada campaña debe llevar a una página que hable de lo que se anuncia, con formulario o WhatsApp a la vista. Si no la tienes, la hacemos con nuestro equipo de [diseño web](/es/diseno-web-andorra)."] },
+        { h2: "¿Quieres aprender a hacerlo tú?", p: ["Tienes los pasos en la guía de [Google Ads en Andorra](/es/blog/google-ads-andorra)."] },
       ],
     },
     projectes: ["perfect-home", "olympus-race", "medic-estetic"],
