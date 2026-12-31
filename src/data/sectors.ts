@@ -429,7 +429,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-assegurances-gestories-andorra",
-    reels: ["sicoris-gestoria", "erf-assegurances", "mca-assessors"],
+    reels: ["advantia", "sicoris-gestoria", "erf-assegurances", "mca-assessors"],
     pde: "despatx",
     imatge: `${P}/erf-assegurances.jpg`,
     text: {

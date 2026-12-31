@@ -10,6 +10,7 @@ import { homeNav, PARLEM_HREF } from "@/data/mocks/home";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { SERVICE_GROUP_LABEL, serviceHref, services, type Service } from "@/data/mocks/services";
 
+import { CasAdvantia } from "@/views/cas-advantia";
 import { MaquetaPagina } from "@/views/maqueta/pagina";
 import { ServiceCompare, ServiceFaqs, ServicePlans } from "@/views/service-plans";
 
@@ -65,10 +66,10 @@ const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-black text-accent-lime">→</span>
               </Link>
               <Link
-                href={service.plans ? "#plans" : "/projectes"}
+                href={service.plans ? "#plans" : service.slug === "formacions-ia" ? "#advantia" : "/projectes"}
                 className="inline-flex h-12 items-center rounded-full border border-white/30 px-6 text-sm font-medium text-white/90 hover:border-white/70 hover:text-white"
               >
-                {service.plans ? t("Veure plans i preus") : t("Veure projectes")}
+                {service.plans ? t("Veure plans i preus") : service.slug === "formacions-ia" ? t("Veure un cas real") : t("Veure projectes")}
               </Link>
             </div>
           </div>
@@ -86,6 +87,8 @@ const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
             />
           </figure>
         </div>
+
+        {service.slug === "formacions-ia" && <div className="pt-24 md:pt-32"><CasAdvantia parlem={parlem} /></div>}
 
         {/* Què fem */}
         <section aria-labelledby="includes-title" className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">

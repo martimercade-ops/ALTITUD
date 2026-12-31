@@ -7,6 +7,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { services } from "@/data/mocks/services";
 import { ServiceCompare, ServicePlans } from "@/views/service-plans";
+import { CasAdvantia } from "@/views/cas-advantia";
 import { FormEs } from "@/views/form-es";
 import { projectHref, projects } from "@/data/mocks/projects";
 import { landingEsHref, landingsEs, type LandingEs } from "@/data/landings-es";
@@ -86,6 +87,8 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
             </div>
           </div>
         </section>
+
+        {lEs.servei === "formacions-ia" && <CasAdvantia parlem={parlem} />}
 
         {/* Què inclou */}
         <section id="servicios" aria-labelledby="incluye-title" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24 md:px-10 md:py-32">
