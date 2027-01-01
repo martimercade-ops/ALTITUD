@@ -11,6 +11,7 @@ import { projectHref, projects } from "@/data/mocks/projects";
 import { serviceHref, services, type Service } from "@/data/mocks/services";
 
 import { VideoCinema } from "@/views/video-cinema";
+import { SeoServei } from "@/views/seo-casos";
 import { Molles } from "@/views/molles";
 import { CasAdvantia } from "@/views/cas-advantia";
 import { MaquetaPagina } from "@/views/maqueta/pagina";
@@ -96,6 +97,8 @@ const ServeiGeneral = ({ service: serviceCa }: ServiceViewProps) => {
         {service.slug === "formacions-ia" && <div className="pt-24 md:pt-32"><CasAdvantia parlem={parlem} /></div>}
 
         {service.slug === "audiovisual" && <div className="pt-12"><VideoCinema fons="" /></div>}
+
+        {service.slug === "seo-sem" && <SeoServei />}
 
         {/* Què fem */}
         <section aria-labelledby="includes-title" className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">

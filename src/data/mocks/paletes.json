@@ -247,5 +247,12 @@
    "#867a79"
   ],
   "accent": null
+ },
+ "pintures-marc": {
+  "colors": [
+   "#6b6d58",
+   "#101010"
+  ],
+  "accent": null
  }
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { SeoCasos } from "./seo-casos";
 import { LOGOS, LOGOS_COLOR } from "@/data/mocks/project-logos";
 import { useState } from "react";
 import { reels } from "@/data/mocks/reels";
@@ -182,6 +183,7 @@ export const ProjectsList = ({ projects }: { projects: Project[] }) => {
   const FILTRES: Record<string, string[]> = {
     Web: ["Web"],
     [XARXES]: [],
+    SEO: ["SEO"],
     "UX/UI": ["Disseny UX/UI"],
     Identitat: ["Identitat corporativa", "Branding"],
     Ecommerce: ["Botiga online"],
@@ -230,6 +232,14 @@ export const ProjectsList = ({ projects }: { projects: Project[] }) => {
             </Reveal>
           ))}
         </ul>
+      )}
+
+      {tag === "SEO" && (
+        <section aria-labelledby="seo-primers" className="mt-10">
+          <h2 id="seo-primers" className="mb-6 text-[1.75rem] font-light leading-tight tracking-tight md:text-[2.25rem]">Primers a Google</h2>
+          <SeoCasos />
+          <h2 className="mt-16 text-[1.75rem] font-light leading-tight tracking-tight md:text-[2.25rem]">Tots els projectes amb SEO</h2>
+        </section>
       )}
 
       {tag !== XARXES && shown.length === 0 && (

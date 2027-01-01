@@ -9,6 +9,8 @@ import { homeNav } from "@/data/mocks/home";
 import { projectHref, projects, type Project } from "@/data/mocks/projects";
 import { reels } from "@/data/mocks/reels";
 import { VideoCinema } from "@/views/video-cinema";
+import { LlistaPosicions, NotaPosicions } from "@/views/seo-casos";
+import { posicionsDe } from "@/data/posicions";
 import { EinesClaude } from "@/views/eines-claude";
 import { sectorDeProjecte } from "@/data/sectors";
 import { logoDe, REEL_DE } from "@/data/mocks/project-logos";
@@ -251,6 +253,19 @@ const VisualFoto = ({ p }: { p: Project }) => {
   );
 };
 
+/** Resultats reals: cerques on el client surt primer */
+const VisualPosicions = ({ pos }: { pos: NonNullable<ReturnType<typeof posicionsDe>> }) => (
+  <div>
+    <div className="rounded-3xl bg-white p-6 shadow-[0_30px_60px_-30px_rgb(11_20_36/0.35)] ring-1 ring-black/5 md:p-8">
+      <p className="text-sm text-black/55">{pos.url}</p>
+      <p className="mb-4 mt-1 text-2xl font-light tracking-tight">Primer a Google en {pos.cerques.length} cerques</p>
+      <LlistaPosicions p={pos} />
+      {pos.extra && <p className="mt-4 border-t border-black/[0.07] pt-4 text-[15px] text-black/65">{pos.extra}</p>}
+    </div>
+    <NotaPosicions className="mt-5" />
+  </div>
+);
+
 const VisualSEO = ({ p, c }: { p: Project; c: string[] }) => (
   <div className="relative rounded-3xl bg-white p-6 shadow-[0_30px_60px_-30px_rgb(11_20_36/0.35)] ring-1 ring-black/5 md:p-8">
     <div className="flex items-center gap-3 rounded-full border border-black/10 px-5 py-3 text-sm text-black/60">
@@ -281,6 +296,7 @@ const VisualSEO = ({ p, c }: { p: Project; c: string[] }) => (
       <path d="M0 80 C40 78 60 70 90 66 S150 52 180 40 S250 14 300 6 L300 90 L0 90Z" fill="url(#seo-g)" />
       <path className="cas-traca" d="M0 80 C40 78 60 70 90 66 S150 52 180 40 S250 14 300 6" fill="none" stroke="#2b72e2" strokeWidth="2.5" />
     </svg>
+    <p className="mt-3 text-center text-xs text-black/55">Imatge d&apos;exemple, no són posicions reals</p>
   </div>
 );
 
@@ -475,7 +491,10 @@ const visualDe = (t: Tipus, p: Project, c: string[]): ReactNode => {
     case "foto":
       return <VisualFoto p={p} />;
     case "seo":
-      return <VisualSEO p={p} c={c} />;
+      {
+        const pos = posicionsDe(p.slug);
+        return pos ? <VisualPosicions pos={pos} /> : <VisualSEO p={p} c={c} />;
+      }
     case "formacio":
     case "xarxes":
       return <VisualXarxes p={p} c={c} />;

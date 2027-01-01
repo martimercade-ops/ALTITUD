@@ -95,6 +95,9 @@ const llista: Project[] = [
     summary: "Web amb botiga online, chatbot amb IA que reserva cites i SEO.",
     about: "Perruqueria, barberia i estètica a Andorra la Vella, amb botiga online i un assistent amb IA que reserva cites.",
     services: ["Web", "Botiga online", "Chatbot amb IA", "SEO"],
+    capitols: {
+      SEO: "A Andorra la Vella hi ha moltes barberies i perruqueries, i la majoria de clients nous comencen a Google. Hem treballat el títol i els textos amb les paraules que fan servir, i el web surt primer per barberia, perruqueria i balayage.",
+    },
     links: [web("https://espaidor.com/")],
     image: `${P}/espai-dor.jpg`,
   },
@@ -116,6 +119,7 @@ const llista: Project[] = [
     ],
     capitols: {
       Fotografia: "Fotografiem i gravem els seus espais. L'última, una cuina explicada en 37 segons, com si hi entressis: la llum, la fusta i la pedra en són les protagonistes.",
+      SEO: "Hem preparat el web perquè Google l'entengui bé: 184 imatges descrites en quatre idiomes, títol i descripció propis per a cada projecte, dades de l'estudi en format estructurat i mapa del web enviat a Google.",
     },
     links: [web("https://henkan-spaces.com/")],
     image: `${P}/henkan.jpg`,
@@ -445,6 +449,7 @@ const llista: Project[] = [
     enfoc: "Vam convertir el web en una eina: una biblioteca de plantes amb fitxa per a cada espècie i una secció de projectes que explica les obres, fins i tot fase a fase.",
     capitols: {
       Web: "Hem redissenyat el web d'Auró perquè faci de botiga i d'aparador alhora: biblioteca de plantes, botiga online, serveis i un portfoli d'obres reals per parròquia.",
+      SEO: "Qui necessita un jardiner no busca «Auró»: busca «jardineros andorra» o «manteniment jardins». Per això cada servei té la seva pàgina i cada idioma la seva versió. Avui el seu web és el primer resultat en set d'aquestes cerques.",
     },
     destacats: [
       {
@@ -482,6 +487,40 @@ const llista: Project[] = [
     ],
     links: [web("https://aurojardiners.com/")],
     image: `${P}/auro-jardiners.jpg`,
+  },
+  {
+    slug: "pintures-marc",
+    paleta: ["#f3eee4", "#c9a563", "#2f6f5c", "#2b4f66", "#0d0d0d"],
+    lloc: "Canillo",
+    any: "2026",
+    color: "#b08a45",
+    name: "Pintures Marc",
+    sector: "Pintura i alta decoració",
+    summary: "Web i SEO.",
+    about: "Pintor d'autor a Andorra: estucs venecians, marbres, òxids i textures fetes a mà, i pintura interior i exterior.",
+    repte: "En Marc fa parets que semblen marbre, òxid o pedra, però el web l'ensenyava com un pintor més. Calia que es veiés l'ofici i que el trobés qui busca un pintor a Andorra.",
+    enfoc: "Hem convertit els seus acabats en una col·lecció: cada obra té nom i número, com en una galeria. I hem centrat el web en la cerca que més li interessa, «pintor a Andorra».",
+    services: ["Web", "SEO"],
+    seo: {
+      titol: "Web i SEO per a Pintures Marc, pintor a Andorra | Altitud Digital",
+      descripcio: "Com hem renovat el web de Pintures Marc: galeria d'obres, pressupost en sis preguntes, quatre idiomes i primer resultat web a Google per «pintor andorra».",
+    },
+    capitols: {
+      Web: "Negre i daurat, com el seu logotip. A la portada es pinta amb el cursor, les obres es poden comparar abans i després, i un pressupostador de sis preguntes li fa arribar la petició per WhatsApp o per correu. En quatre idiomes.",
+      SEO: "El títol, la descripció i els textos parlen com busca la gent: «pintor andorra», «alta decoració». El web és el primer resultat en aquestes cerques i, al mapa, en Marc també surt primer per «pintor andorra».",
+    },
+    destacats: [
+      {
+        etiqueta: "La col·lecció",
+        titol: "Cada paret té nom",
+        text: "Esmeralda, Glaciar, Óxido Dorado… Les tretze mostres s'ensenyen com obres d'art, amb número i tècnica, i es filtren per tipus d'acabat. Des de cada una es pot demanar pressupost.",
+        imatge: "/assets/altitud/projectes/detalls/marc-obres.webp",
+        alt: "Dues obres de la galeria de Pintures Marc: Esmeralda, marbre verd, i Glaciar, marbre blanc i blau",
+        punts: ["Filtres per tècnica", "Abans i després", "Pressupost des de cada obra"],
+      },
+    ],
+    links: [web("https://pinturesmarc.es/")],
+    image: `${P}/pintures-marc.jpg`,
   },
   {
     slug: "federacio-andorrana-d-esqui",

@@ -7,6 +7,7 @@ import { footerContent } from "@/data/mocks/contact";
 import { homeNav } from "@/data/mocks/home";
 import { services } from "@/data/mocks/services";
 import { ServiceCompare, ServicePlans } from "@/views/service-plans";
+import { SeoServei } from "@/views/seo-casos";
 import { VideoCinema } from "@/views/video-cinema";
 import { Molles } from "@/views/molles";
 import { CasAdvantia } from "@/views/cas-advantia";
@@ -94,6 +95,8 @@ export const LandingEsView = ({ l: lEs }: { l: LandingEs }) => {
         {lEs.servei === "formacions-ia" && <CasAdvantia parlem={parlem} />}
 
         {lEs.servei === "audiovisual" && <VideoCinema fons="" />}
+
+        {lEs.slug === "agencia-seo-andorra" && <SeoServei />}
 
         {/* Què inclou */}
         <section id="servicios" aria-labelledby="incluye-title" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24 md:px-10 md:py-32">

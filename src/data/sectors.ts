@@ -537,6 +537,7 @@ export const sectors: Sector[] = [
           ["kett-projectes", "Una grua treballa a la portada i una casa de pedra s'aixeca totxo a totxo mentre baixes. En quatre idiomes."],
           ["auro-jardiners", "Biblioteca de plantes amb fitxa per espècie i obres explicades fase a fase."],
           ["henkan", "Web, fotografia, vídeo i SEO per a un estudi d'interiorisme de la Massana."],
+          ["pintures-marc", "Galeria d'obres, pressupost en sis preguntes i primer resultat web a Google per «pintor andorra»."],
         ],
         faqs: [
           ["No tinc bones fotos de les obres. Podem començar?", "Sí. Fem una selecció i millorem el que tens, i fotografiem dues o tres obres acabades. Amb pocs projectes ben explicats n'hi ha prou per sortir."],
@@ -572,6 +573,7 @@ export const sectors: Sector[] = [
           ["kett-projectes", "Una grúa trabaja en la portada y una casa de piedra se levanta ladrillo a ladrillo mientras bajas. En cuatro idiomas."],
           ["auro-jardiners", "Biblioteca de plantas con ficha por especie y obras explicadas fase a fase."],
           ["henkan", "Web, fotografía, vídeo y SEO para un estudio de interiorismo de La Massana."],
+          ["pintures-marc", "Galería de obras, presupuesto en seis preguntas y primer resultado web en Google por «pintor andorra»."],
         ],
         faqs: [
           ["No tengo buenas fotos de las obras. ¿Podemos empezar?", "Sí. Hacemos una selección y mejoramos lo que tienes, y fotografiamos dos o tres obras acabadas. Con pocos proyectos bien explicados basta para salir."],
