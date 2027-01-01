@@ -423,6 +423,9 @@ const llista: Project[] = [
     summary: "Web, SEO, xarxes socials i Google Ads.",
     about: "Clínica de medicina estètica avançada a Andorra.",
     services: ["Web", "SEO", "Xarxes socials", "Google Ads"],
+    capitols: {
+      SEO: "Cada tractament té la seva pàgina, amb un títol i una descripció pensats per a qui el busca a Andorra. Així la clínica surt la primera quan algú ja sap què necessita: control de pes, modelat corporal, tractaments vasculars o anticel·lulitis.",
+    },
     links: [web("https://medicestetic.com/")],
     image: `${P}/medic-estetic.jpg`,
   },

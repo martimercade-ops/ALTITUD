@@ -40,7 +40,7 @@ export const SeoCasos = () => {
   const { t } = useI18n();
   return (
     <div>
-      <div className="grid items-start gap-5 lg:grid-cols-3 lg:gap-6">
+      <div className="grid items-start gap-5 md:grid-cols-2 lg:gap-6">
         {posicions.map((p) => (
           <article key={p.slug} className="flex h-full flex-col rounded-[28px] bg-[#eceef2] p-6 md:p-7">
             <div className="flex items-center gap-4">
@@ -131,7 +131,7 @@ export const SeoServei = () => {
     <>
       <section id="casos-seo" aria-labelledby="casos-seo-title" className="mx-auto max-w-6xl scroll-mt-24 px-6 pt-24 md:px-10 md:pt-32">
         <h2 id="casos-seo-title" className={H2}>{t("Clients nostres que surten primers a Google.")}</h2>
-        <p className="mb-12 mt-5 max-w-2xl text-lg leading-relaxed text-black/60">{t("Busca-ho tu mateix. Són cerques de gent que necessita un jardiner, un barber o un pintor a Andorra.")}</p>
+        <p className="mb-12 mt-5 max-w-2xl text-lg leading-relaxed text-black/60">{t("Busca-ho tu mateix. Són cerques de gent que necessita un jardiner, un barber, un metge o un pintor a Andorra.")}</p>
         <SeoCasos />
       </section>
       <section aria-labelledby="informe-title" className="mx-auto grid max-w-6xl items-center gap-14 px-6 pt-24 md:px-10 md:pt-32 lg:grid-cols-2 lg:gap-20">

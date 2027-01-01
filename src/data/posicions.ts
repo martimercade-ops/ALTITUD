@@ -42,6 +42,14 @@ export const posicions: Posicions[] = [
     feina: "Títol i textos amb les paraules que fa servir la gent: barberia, perruqueria i balayage.",
   },
   {
+    slug: "medic-estetic",
+    nom: "Medic Estetic",
+    url: "medicestetic.com",
+    color: "#8a6f3c",
+    cerques: ["control de pes andorra", "modelat corporal andorra", "tractaments vasculars andorra", "anticel·lulitis andorra"],
+    feina: "Una pàgina per a cada tractament, amb títol i descripció pensats per a qui el busca a Andorra.",
+  },
+  {
     slug: "pintures-marc",
     nom: "Pintures Marc",
     url: "pinturesmarc.es",
