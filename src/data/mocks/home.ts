@@ -91,6 +91,7 @@ export const homeContent: HomeContent = {
       { name: "Princiesport", src: `${A}/clients/mono/princiesport.webp`, width: 2102, height: 240 },
       { name: "Advantia Assessors", src: `${A}/clients/mono/advantia.webp`, width: 467, height: 240 },
       { name: "Galaxy Andorra", src: `${A}/clients/mono/galaxy-andorra.webp`, width: 407, height: 240 },
+      { name: "Albert Llovera", src: `${A}/clients/mono/albert-llovera.webp`, width: 453, height: 240 },
       { name: "ARK Real Estate", src: `${A}/clients/mono/ark-real-estate.webp`, width: 208, height: 240 },
       { name: "ARA Performance & Recovery", src: `${A}/clients/mono/ara.webp`, width: 451, height: 240 },
       { name: "L'Arrosseria", src: `${A}/clients/mono/arrosseria.webp`, width: 1882, height: 240 },

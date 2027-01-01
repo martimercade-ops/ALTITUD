@@ -584,7 +584,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: "marqueting-esport-gimnasos-andorra",
-    reels: ["fah", "el-rato", "pedro-martinez", "princesport", "balanzen"],
+    reels: ["albert-llovera", "fah", "el-rato", "pedro-martinez", "princesport", "balanzen"],
     imatge: `${P}/olympus-race.jpg`,
     text: {
       ca: {
