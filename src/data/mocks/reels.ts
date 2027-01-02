@@ -39,7 +39,7 @@ export const reels: Reel[] = [
   { slug: "tribeca", client: "Tribeca Andorra", sector: "Cosmètica professional", video: `${R}/tribeca.mp4`, poster: `${R}/tribeca.webp` },
   { slug: "fah", client: "Federació Andorrana d'Handbol", sector: "Esport", video: `${R}/fah.mp4`, poster: `${R}/fah.webp`, logo: "fah-icon" },
   { slug: "magnesi-arquitectes", client: "Magnesi Arquitectes", sector: "Arquitectura", video: `${R}/magnesi-arquitectes.mp4`, poster: `${R}/magnesi-arquitectes.webp`, logo: "magnesi-arquitectes" },
-  { slug: "orada", client: "Orada Real Estate", sector: "Immobiliària", video: `${R}/orada.mp4`, poster: `${R}/orada.webp`, logo: "orada-o" },
+  { slug: "orada", client: "Orada Real Estate", sector: "Immobiliària", video: `${R}/orada-hd.mp4`, poster: `${R}/orada.webp`, logo: "orada-o" },
   { slug: "mobalpa", client: "Mobalpa", sector: "Cuines i interiorisme", video: `${R}/mobalpa.mp4`, poster: `${R}/mobalpa.webp`, logo: "mobalpa" },
   { slug: "brainworks", client: "Brainworks Center", sector: "Salut i benestar", video: `${R}/brainworks.mp4`, poster: `${R}/brainworks.webp`, logo: "brainworks" },
   { slug: "perfect-home", client: "Perfect Home", sector: "Immobiliària", video: `${R}/perfect-home.mp4`, poster: `${R}/perfect-home.webp`, logo: "perfect-home" },
